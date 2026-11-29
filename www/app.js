@@ -26,6 +26,12 @@ const store = {
 
 let cart = store.get("cart", {});
 for (const sku of Object.keys(cart)) if (!bySku.has(sku)) delete cart[sku]; // позиция ушла из нового прайса
+let color = ""; // фильтр по цвету на вкладках Deante, Deante кухня, KK POL
+const SWATCH = { "Хром": "linear-gradient(135deg,#f4f6f8,#aeb4ba 55%,#e3e6e9)", "Черный": "#1d1e20", "Белый": "#fff", "Титан": "#8b8d8e",
+  "Золото матовое": "#c4a465", "Золото глянцевое": "linear-gradient(135deg,#f3dc95,#c89b3c)", "Золото": "#d4af37", "Бронза": "#8a6a45",
+  "Медь": "#b87333", "Сталь": "linear-gradient(135deg,#e1e4e6,#9da3a8)", "Оружейная сталь": "#55585c", "Антрацит": "#3b3f44",
+  "Графит": "#4b4e53", "Алебастр": "#ede7db", "Серый": "#9b9ea2", "Бежевый": "#d9c7a7", "Песок": "#cdb990", "Сатин": "#cfd2d5",
+  "Шампань": "#e4d3a9", "Латунь": "#c5a253", "Платина": "#e5e4e2", "Коричневый": "#6f4e37", "Синий": "#2f5fa7", "Цемент": "#a7a39c" };
 let section = "", activeSheet; // группа внутри вкладки и сама вкладка (null — главный экран); undefined — ещё не нарисовано
 const plural = (n, f) => { const t = n % 100, o = n % 10; return f[t > 10 && t < 20 ? 2 : o === 1 ? 0 : o > 1 && o < 5 ? 1 : 2]; };
 
@@ -83,6 +89,13 @@ function renderTabs() {
   const sheet = SHEETS[activeSheet];
   const tabs = sheet ? [["", "Все группы"], ...sheet.groups.map((g) => [g.name, g.name])] : [];
   $("tabs").innerHTML = tabs.map(([v, l]) => `<button type="button" role="tab" data-tab="${esc(v)}" aria-selected="${v === section}">${esc(l)}</button>`).join("");
+  // цвета — те, что есть в выбранной группе, самые частые первыми
+  const n = {};
+  for (const g of sheet?.groups || []) if (!section || g.name === section) for (const i of g.items) if (i.color) n[i.color] = (n[i.color] || 0) + 1;
+  const colors = Object.keys(n).sort((a, b) => n[b] - n[a]);
+  if (color && !n[color]) color = ""; // в другой группе такого цвета нет — показываем все
+  $("colors").innerHTML = colors.length ? [["", "Все цвета"], ...colors.map((c) => [c, c])].map(([v, l]) =>
+    `<button type="button" data-color="${esc(v)}" aria-pressed="${v === color}">${v ? `<i style="background:${SWATCH[v] || "#ccc"}"></i>` : ""}${esc(l)}</button>`).join("") : "";
 }
 
 function renderHome() {
@@ -104,10 +117,11 @@ function renderList() {
   const searching = words.length > 0;
   $("ptitle").textContent = searching ? "Поиск по каталогу" : sheet ? sheet.name : "Каталог";
   $("tabs").hidden = !sheet || searching;
+  $("colors").hidden = $("tabs").hidden || !$("colors").innerHTML;
   $("filterline").hidden = !sheet && !searching;
   $("meta").textContent = sheet && !searching ? `${sheet.title.replace(/^Розничный прайс-лист/, "Прайс")}`.replace(/\s*\(вкл\. НДС (\d+%)\)/, ", цены с НДС $1") : "";
   if (!sheet && !searching) return renderHome();
-  const ok = (i) => (!onlyStock || stock(i.sku) > 0) && words.every((w) => (i.name + " " + i.sku).toLowerCase().includes(w));
+  const ok = (i) => (!onlyStock || stock(i.sku) > 0) && (searching || !color || i.color === color) && words.every((w) => (i.name + " " + i.sku).toLowerCase().includes(w));
   let html = "", shown = 0;
   if (searching) {
     for (const s of SHEETS) {
@@ -319,7 +333,7 @@ function route() {
   const key = (v) => "s" + v.sheet;
   if (current.view === "catalog") scrolls[key(current)] = scrollY;
   if (next.view === "catalog" && next.sheet !== activeSheet) {
-    activeSheet = next.sheet; section = "";
+    activeSheet = next.sheet; section = ""; color = "";
     renderTabs(); renderList();
   }
   if (wide.matches) {
@@ -368,6 +382,12 @@ function back() {
 // ---------- события ----------
 $("q").addEventListener("input", renderList);
 $("in-stock").addEventListener("change", renderList);
+$("colors").addEventListener("click", (e) => {
+  const t = e.target.closest("[data-color]");
+  if (!t) return;
+  const swap = () => { color = t.dataset.color; renderTabs(); renderList(); };
+  document.startViewTransition && !calm.matches ? document.startViewTransition(swap) : swap();
+});
 $("back").addEventListener("click", back);
 $("tabs").addEventListener("click", (e) => {
   const t = e.target.closest("[data-tab]");

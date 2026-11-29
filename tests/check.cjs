@@ -78,6 +78,13 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   await p.goto(url + '#s=' + kk);
   await p.waitForSelector('.tile');
   assert.ok(!(await p.textContent('#list')).includes('Ростов'), 'no TECE stores on KK POL');
+  // фильтр по цвету: только позиции выбранного цвета
+  await p.click('#colors [data-color="Черный"]');
+  await p.waitForSelector('#colors [data-color="Черный"][aria-pressed="true"]'); // смена через view transition — асинхронно
+  const shownSkus = await p.locator('.tile [data-sku]').evaluateAll((a) => a.map((x) => x.dataset.sku));
+  const black = await p.evaluate((n) => window.PRICE.sheets[n].groups.flatMap((g) => g.items).filter((i) => i.color === 'Черный').map((i) => i.sku), kk);
+  assert.deepEqual(shownSkus.sort(), black.sort());
+  await p.screenshot({ path: shot('colors') });
 
   await p.goto(url);
   await p.screenshot({ path: shot('list') });

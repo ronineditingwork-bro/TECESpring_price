@@ -25859,7 +25859,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 155.9,
        "rub": 16058.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BCB_01BT",
@@ -25867,7 +25868,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10000.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BMO_N80M",
@@ -25875,7 +25877,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11861.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "BMO_N50M",
@@ -25883,7 +25886,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12210.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "BLI_062M",
@@ -25891,7 +25895,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8710.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BLC_062M",
@@ -25899,7 +25904,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8710.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BLN_010M",
@@ -25907,7 +25913,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11158.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BLN_020M",
@@ -25915,7 +25922,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7661.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BEZ_020L",
@@ -25923,7 +25931,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7313.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BEZ_026L",
@@ -25931,7 +25940,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5213.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BEZ_051L",
@@ -25939,7 +25949,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4865.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BBH_098P",
@@ -25947,7 +25958,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14968.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BUT_050M",
@@ -25955,7 +25967,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9412.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BGE_022K",
@@ -25963,7 +25976,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13958.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BGE_022M",
@@ -25971,7 +25985,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12558.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BGE_D22K",
@@ -25979,7 +25994,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17459.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "BGE_D22M",
@@ -25987,7 +26003,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16058.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "BGE_N22K",
@@ -25995,7 +26012,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15710.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "BGE_N22M",
@@ -26003,7 +26021,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13958.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "BGA_020C",
@@ -26011,7 +26030,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10462.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BMO_020C",
@@ -26019,7 +26039,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10460.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BGA_N27M",
@@ -26027,7 +26048,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24454.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ABA_087K",
@@ -26035,7 +26057,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13551.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "ABA_C87K",
@@ -26043,7 +26066,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16950.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "ABA_D87K",
@@ -26051,7 +26075,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16950.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "ABA_F87K",
@@ -26059,7 +26084,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16950.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "ABA_N87K",
@@ -26067,7 +26093,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13551.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ABA_R87K",
@@ -26075,7 +26102,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16950.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "BQT_023D",
@@ -26083,7 +26111,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20975.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "BQT_M23D",
@@ -26091,7 +26120,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27972.0,
-       "sub": ""
+       "sub": "",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_N23D",
@@ -26099,7 +26129,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24475.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "BCH_1X3T",
@@ -26107,7 +26138,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "-"
+       "sub": "-",
+       "color": ""
       },
       {
        "sku": "BQG_010M",
@@ -26115,7 +26147,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11652.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "BQG_013M",
@@ -26123,7 +26156,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28616.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "BQG_020K",
@@ -26131,7 +26165,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13988.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "BQG_020M",
@@ -26139,7 +26174,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9317.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "BQG_030M",
@@ -26147,7 +26183,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9317.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "BQG_034M",
@@ -26155,7 +26192,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13052.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "BQG_054L",
@@ -26163,7 +26201,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15389.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_01QG",
@@ -26171,7 +26210,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30334.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_09NP",
@@ -26179,7 +26219,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 39674.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_010M",
@@ -26187,7 +26228,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 135.52,
        "rub": 13958.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_017M",
@@ -26195,7 +26237,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 746.92,
        "rub": 69932.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_020M",
@@ -26203,7 +26246,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.36,
        "rub": 9413.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_024M",
@@ -26211,7 +26255,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 128.72,
        "rub": 13262.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_027M",
@@ -26219,7 +26264,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 20954.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_030M",
@@ -26227,7 +26273,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 94.97,
        "rub": 10462.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_034M",
@@ -26235,7 +26282,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 146.9,
        "rub": 16501.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_040M",
@@ -26243,7 +26291,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.57,
        "rub": 10462.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_044P",
@@ -26251,7 +26300,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 142.32,
        "rub": 15710.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_04BT",
@@ -26259,7 +26309,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.55,
        "rub": 11855.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_054L",
@@ -26267,7 +26318,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 179.68,
        "rub": 19555.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_055L",
@@ -26275,7 +26327,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 179.69,
        "rub": 19555.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_056M",
@@ -26283,7 +26336,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 179.68,
        "rub": 18506.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BGA_N10M",
@@ -26291,7 +26345,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 17459.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N17M",
@@ -26299,7 +26354,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 814.85,
        "rub": 76929.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N20K",
@@ -26307,7 +26363,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 24455.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N20M",
@@ -26315,7 +26372,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 135.52,
        "rub": 13958.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N30M",
@@ -26323,7 +26381,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 135.52,
        "rub": 13958.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N34M",
@@ -26331,7 +26390,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.8,
        "rub": 21398.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N40M",
@@ -26339,7 +26399,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 132.14,
        "rub": 13609.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N54L",
@@ -26347,7 +26408,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 24455.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_N55L",
@@ -26355,7 +26417,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.42,
        "rub": 24455.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BGA_Z10M",
@@ -26363,7 +26426,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 20954.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_Z17M",
@@ -26371,7 +26435,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1018.64,
        "rub": 104920.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_Z20K",
@@ -26379,7 +26444,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.39,
        "rub": 29703.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_Z20M",
@@ -26387,7 +26453,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 18506.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_Z30M",
@@ -26395,7 +26462,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 18506.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_Z34M",
@@ -26403,7 +26471,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.5,
        "rub": 27570.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_Z40M",
@@ -26411,7 +26480,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 17459.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_Z54L",
@@ -26419,7 +26489,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.38,
        "rub": 27951.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BXY_ZGAM",
@@ -26427,7 +26498,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.8,
        "rub": 21483.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_01AM",
@@ -26435,7 +26507,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 452.6,
        "rub": 48950.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "BXY_0GAM",
@@ -26443,7 +26516,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.2,
        "rub": 18643.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_N1AM",
@@ -26451,7 +26525,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 480.9,
        "rub": 52009.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_Z1AM",
@@ -26459,7 +26534,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 55068.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BGA_063M",
@@ -26467,7 +26543,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.54,
        "rub": 13958.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "NGA_D41K",
@@ -26475,7 +26552,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 106.61,
        "rub": 11795.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_09LP",
@@ -26483,7 +26561,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 45887.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_N9LP",
@@ -26491,7 +26570,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52010.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "BBZ_N21K",
@@ -26499,7 +26579,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22389.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Черный"
       },
       {
        "sku": "BBZ_N21M",
@@ -26507,7 +26588,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17627.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Черный"
       },
       {
        "sku": "BBZ_N44P",
@@ -26515,7 +26597,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19588.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Черный"
       },
       {
        "sku": "BBZ_N54L",
@@ -26523,7 +26606,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25193.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N1BZ",
@@ -26531,7 +26615,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36705.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Черный"
       },
       {
        "sku": "BQA_010M",
@@ -26539,7 +26624,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 200.07,
        "rub": 20477.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_010N",
@@ -26547,7 +26633,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.46,
        "rub": 20785.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_013M",
@@ -26555,7 +26642,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 475.19,
        "rub": 48950.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_020N",
@@ -26563,7 +26651,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.67,
        "rub": 19869.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_020K",
@@ -26571,7 +26660,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 196.67,
        "rub": 19869.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_020M",
@@ -26579,7 +26669,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 149.11,
        "rub": 15276.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_024M",
@@ -26587,7 +26678,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 159.29,
        "rub": 16805.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_031M",
@@ -26595,7 +26687,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 159.29,
        "rub": 16193.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_034M",
@@ -26603,7 +26696,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 183.1,
        "rub": 19256.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_040M",
@@ -26611,7 +26705,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 176.3,
        "rub": 18335.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_044L",
@@ -26619,7 +26714,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 155.91,
        "rub": 16805.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_044P",
@@ -26627,7 +26723,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 186.48,
        "rub": 19869.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_054L",
@@ -26635,7 +26732,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 220.46,
        "rub": 22623.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_017M",
@@ -26643,7 +26741,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 848.8,
        "rub": 82619.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BQA_D10M",
@@ -26651,7 +26750,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.39,
        "rub": 29050.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D10N",
@@ -26659,7 +26759,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.39,
        "rub": 27521.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D13M",
@@ -26667,7 +26768,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 543.12,
        "rub": 55068.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D20N",
@@ -26675,7 +26777,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 264.58,
        "rub": 25991.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D21K",
@@ -26683,7 +26786,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.38,
        "rub": 27138.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D20M",
@@ -26691,7 +26795,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 200.06,
        "rub": 20173.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D24M",
@@ -26699,7 +26804,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 213.66,
        "rub": 21398.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D31M",
@@ -26707,7 +26813,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 213.66,
        "rub": 21366.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D34M",
@@ -26715,7 +26822,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.39,
        "rub": 29050.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D40M",
@@ -26723,7 +26831,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 24457.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D44L",
@@ -26731,7 +26840,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 196.65,
        "rub": 20785.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D44P",
@@ -26739,7 +26849,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 240.81,
        "rub": 25070.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D54L",
@@ -26747,7 +26858,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.39,
        "rub": 29358.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_D17M",
@@ -26755,7 +26867,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1256.41,
        "rub": 113234.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BQA_N10M",
@@ -26763,7 +26876,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.4,
        "rub": 25683.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N10N",
@@ -26771,7 +26885,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.39,
        "rub": 27216.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N13M",
@@ -26779,7 +26894,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.15,
        "rub": 52009.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N20N",
@@ -26787,7 +26903,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.19,
        "rub": 25991.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N20K",
@@ -26795,7 +26912,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.42,
        "rub": 23845.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N24M",
@@ -26803,7 +26921,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 200.07,
        "rub": 20477.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N31M",
@@ -26811,7 +26930,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 200.07,
        "rub": 20007.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N34M",
@@ -26819,7 +26939,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 24152.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N40M",
@@ -26827,7 +26948,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 213.66,
        "rub": 21398.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N44L",
@@ -26835,7 +26957,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 186.48,
        "rub": 19561.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N44P",
@@ -26843,7 +26966,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 227.22,
        "rub": 23845.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N54L",
@@ -26851,7 +26975,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 264.58,
        "rub": 26908.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_N17M",
@@ -26859,7 +26984,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1086.57,
        "rub": 100986.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BQA_Z10M",
@@ -26867,7 +26993,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 27138.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z10N",
@@ -26875,7 +27002,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.35,
        "rub": 27138.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z20N",
@@ -26883,7 +27011,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.37,
        "rub": 25440.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z20K",
@@ -26891,7 +27020,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.39,
        "rub": 25440.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z20M",
@@ -26899,7 +27029,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 230.64,
        "rub": 19666.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z24M",
@@ -26907,7 +27038,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 230.64,
        "rub": 23064.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z30M",
@@ -26915,7 +27047,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 230.64,
        "rub": 19666.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z34M",
@@ -26923,7 +27056,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 27138.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z54L",
@@ -26931,7 +27065,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 27138.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQA_Z17M",
@@ -26939,7 +27074,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1256.41,
        "rub": 43697.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BXY_0QAM",
@@ -26947,7 +27083,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 155.4,
        "rub": 20477.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BXY_NQAM",
@@ -26955,7 +27092,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.8,
        "rub": 25375.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BXYZ0QAM",
@@ -26963,7 +27101,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 679.0,
        "rub": 82619.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BXYZNQAM",
@@ -26971,7 +27110,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 763.9,
        "rub": 91805.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BXYZDQAM",
@@ -26979,7 +27119,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 933.8,
        "rub": 110171.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_01QK",
@@ -26987,7 +27128,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 543.13,
        "rub": 48950.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_09HP",
@@ -26995,7 +27137,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.15,
        "rub": 50915.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_09QP",
@@ -27003,7 +27146,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.15,
        "rub": 55068.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_D1QK",
@@ -27011,7 +27155,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 848.8,
        "rub": 76497.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_D9QP",
@@ -27019,7 +27164,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 746.92,
        "rub": 76497.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_N1QK",
@@ -27027,7 +27173,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 780.87,
        "rub": 70376.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N9QP",
@@ -27035,7 +27182,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 628.04,
        "rub": 65783.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_Z1QK",
@@ -27043,7 +27191,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 916.73,
        "rub": 65068.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z9QP",
@@ -27051,7 +27200,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 780.87,
        "rub": 78087.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_N9QA",
@@ -27059,7 +27209,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 579.84,
        "rub": 58131.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_Z9QA",
@@ -27067,7 +27218,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 576.0,
        "rub": 57600.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_D9QA",
@@ -27075,7 +27227,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 610.56,
        "rub": 61190.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_09QA",
@@ -27083,7 +27236,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 476.16,
        "rub": 48950.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BXY_DQAM",
@@ -27091,7 +27245,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 226.2,
        "rub": 28437.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BXY_RQAM",
@@ -27099,7 +27254,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.77,
        "rub": 35172.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R10M",
@@ -27107,7 +27263,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 33030.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R10N",
@@ -27115,7 +27272,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 33030.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R13M",
@@ -27123,7 +27281,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 712.93,
        "rub": 70376.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R17M",
@@ -27131,7 +27290,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1358.29,
        "rub": 122416.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R20K",
@@ -27139,7 +27299,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 322.34,
        "rub": 30580.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R20M",
@@ -27147,7 +27308,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 264.58,
        "rub": 25991.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R20N",
@@ -27155,7 +27317,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 322.34,
        "rub": 30580.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R30M",
@@ -27163,7 +27326,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 264.58,
        "rub": 26295.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R34M",
@@ -27171,7 +27335,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 33030.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R40M",
@@ -27179,7 +27344,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.37,
        "rub": 27521.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R44L",
@@ -27187,7 +27353,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.6,
        "rub": 25991.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R44P",
@@ -27195,7 +27362,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 291.76,
        "rub": 29967.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_R54L",
@@ -27203,7 +27371,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 33030.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_R1QK",
@@ -27211,7 +27380,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 916.73,
        "rub": 82619.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_R9QP",
@@ -27219,7 +27389,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 797.85,
        "rub": 81090.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_D9TP",
@@ -27227,7 +27398,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 44357.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_D6QP",
@@ -27235,7 +27407,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 645.0,
        "rub": 67313.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BXYWNQAM",
@@ -27243,7 +27416,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 933.77,
        "rub": 110171.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BXYYRQAM",
@@ -27251,7 +27425,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1103.61,
        "rub": 128538.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQA_N20M",
@@ -27259,7 +27434,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 186.47,
        "rub": 18335.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BXYWDQAM",
@@ -27267,7 +27443,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1018.69,
        "rub": 119356.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "BXYZRQAM",
@@ -27275,7 +27452,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 990.38,
        "rub": 116293.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_R6QP",
@@ -27283,7 +27461,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 78028.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_06QP",
@@ -27291,7 +27470,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_N6QP",
@@ -27299,7 +27479,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61190.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "BXYWRQAM",
@@ -27307,7 +27488,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 116293.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXYY0QAM",
@@ -27315,7 +27497,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 97927.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "BCA_064M",
@@ -27323,7 +27506,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 23743.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "BCA_N64M",
@@ -27331,7 +27515,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 30536.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Черный"
       },
       {
        "sku": "BCH_064M",
@@ -27339,7 +27524,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 22706.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "BCH_N64M",
@@ -27347,7 +27533,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 251.03,
        "rub": 27603.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Черный"
       },
       {
        "sku": "BCH_065M",
@@ -27355,7 +27542,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 193.26,
        "rub": 21655.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "BCA_A73M",
@@ -27363,7 +27551,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.39,
        "rub": 27138.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Белый"
       },
       {
        "sku": "BCA_N73M",
@@ -27371,7 +27560,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.39,
        "rub": 27138.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Черный"
       },
       {
        "sku": "BCA_062M",
@@ -27379,7 +27569,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 111.75,
        "rub": 11509.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "BCA_N61M",
@@ -27387,7 +27578,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 193.26,
        "rub": 19907.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "BEZ_062H",
@@ -27395,7 +27587,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 135.52,
        "rub": 14658.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Черный"
       },
       {
        "sku": "ANW_051B",
@@ -27403,7 +27596,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 138.3,
        "rub": 14245.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Хром"
       },
       {
        "sku": "ANW_N51B",
@@ -27411,7 +27605,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 177.95,
        "rub": 18329.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Черный"
       },
       {
        "sku": "BQL_012M",
@@ -27419,7 +27614,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.46,
        "rub": 22706.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_017M",
@@ -27427,7 +27623,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 746.9,
        "rub": 76929.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_020K",
@@ -27435,7 +27632,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 152.51,
        "rub": 16758.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_020M",
@@ -27443,7 +27641,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 94.77,
        "rub": 10462.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_030M",
@@ -27451,7 +27650,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.56,
        "rub": 11509.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_034M",
@@ -27459,7 +27659,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.46,
        "rub": 19867.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_040M",
@@ -27467,7 +27668,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.56,
        "rub": 11509.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_044P",
@@ -27475,7 +27677,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 159.29,
        "rub": 18155.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_054L",
@@ -27483,7 +27686,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 186.47,
        "rub": 20954.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_D12M",
@@ -27491,7 +27695,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 230.62,
        "rub": 25503.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D20K",
@@ -27499,7 +27704,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 189.86,
        "rub": 20954.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D20M",
@@ -27507,7 +27713,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.54,
        "rub": 13609.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D30M",
@@ -27515,7 +27722,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 125.33,
        "rub": 13958.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D34M",
@@ -27523,7 +27731,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.4,
        "rub": 24459.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D40M",
@@ -27531,7 +27740,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 128.74,
        "rub": 14658.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D44P",
@@ -27539,7 +27749,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.46,
        "rub": 22706.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D54L",
@@ -27547,7 +27758,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.42,
        "rub": 26203.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_N12M",
@@ -27555,7 +27767,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 220.44,
        "rub": 24455.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N17M",
@@ -27563,7 +27776,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 882.76,
        "rub": 90926.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N20K",
@@ -27571,7 +27785,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 179.69,
        "rub": 20258.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N20M",
@@ -27579,7 +27794,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 111.75,
        "rub": 12558.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N30M",
@@ -27587,7 +27803,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.54,
        "rub": 13609.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N34M",
@@ -27595,7 +27812,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 227.22,
        "rub": 22009.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N40M",
@@ -27603,7 +27821,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.54,
        "rub": 13609.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N44P",
@@ -27611,7 +27830,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 183.08,
        "rub": 20606.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_N54L",
@@ -27619,7 +27839,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 220.44,
        "rub": 24455.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "NQL_04XM",
@@ -27627,7 +27848,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 316.62,
        "rub": 33200.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "NQL_D4XM",
@@ -27635,7 +27857,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 336.43,
        "rub": 38449.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "NQL_N4XM",
@@ -27643,7 +27866,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 356.25,
        "rub": 34948.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "NQL_09YK",
@@ -27651,7 +27875,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 52442.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "NQL_N9YK",
@@ -27659,7 +27884,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 526.14,
        "rub": 61191.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "NQL_D9YK",
@@ -27667,7 +27893,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 611.03,
        "rub": 69932.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_D44L",
@@ -27675,7 +27902,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17459.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_044L",
@@ -27683,7 +27911,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13958.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BQL_N44L",
@@ -27691,7 +27920,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16406.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_A12M",
@@ -27699,7 +27929,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25503.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BQL_A20K",
@@ -27707,7 +27938,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20954.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BQL_A20M",
@@ -27715,7 +27947,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13609.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BQL_A30M",
@@ -27723,7 +27956,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13958.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BQL_A40M",
@@ -27731,7 +27965,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14658.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BQL_A44P",
@@ -27739,7 +27974,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22706.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BQL_A54L",
@@ -27747,7 +27983,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26203.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "NQL_A9YK",
@@ -27755,7 +27992,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61191.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "NQL_A4XM",
@@ -27763,7 +28001,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34948.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BXY_0QLM",
@@ -27771,7 +28010,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19869.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BXY_DQLM",
@@ -27779,7 +28019,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25991.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BXY_NQLM",
@@ -27787,7 +28028,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22928.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BXYZ0QLM",
@@ -27795,7 +28037,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 73432.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "BXYZDQLM",
@@ -27803,7 +28046,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 87425.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BXYZNQLM",
@@ -27811,7 +28055,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 80429.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "BQL_D17M",
@@ -27819,7 +28064,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 115413.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "BQL_A34M",
@@ -27827,7 +28073,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24459.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Белый"
       },
       {
        "sku": "BMO_010M",
@@ -27835,7 +28082,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 119.04,
        "rub": 13609.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "BMO_020M",
@@ -27843,7 +28091,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 76.8,
        "rub": 9412.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "BMO_020K",
@@ -27851,7 +28100,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 145.92,
        "rub": 16407.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "BMO_030M",
@@ -27859,7 +28109,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.18,
        "rub": 7313.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "BMO_056M",
@@ -27867,7 +28118,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 122.88,
        "rub": 13959.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "BMO_062M",
@@ -27875,7 +28127,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.32,
        "rub": 9413.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "BMO_N10M",
@@ -27883,7 +28136,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 138.24,
        "rub": 15359.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "BMO_N20M",
@@ -27891,7 +28145,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 80.64,
        "rub": 11159.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "BMO_N20K",
@@ -27899,7 +28154,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 145.92,
        "rub": 18857.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "BMO_N56M",
@@ -27907,7 +28163,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 122.88,
        "rub": 15708.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "BMO_N62M",
@@ -27915,7 +28172,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 84.48,
        "rub": 11158.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "NER_N1RK",
@@ -27923,7 +28181,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 183.7,
        "rub": 22705.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "NER_01RK",
@@ -27931,7 +28190,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.55,
        "rub": 20956.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "BMO_020N",
@@ -27939,7 +28199,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12909.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "NER_04PM",
@@ -27947,7 +28208,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26903.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "NER_N4PM",
@@ -27955,7 +28217,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30052.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "BMO_080M",
@@ -27963,7 +28226,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10109.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "BXY_X44M",
@@ -27971,7 +28235,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.8,
        "rub": 36705.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": ""
       },
       {
        "sku": "BXY_X44T",
@@ -27979,7 +28244,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 424.3,
        "rub": 48950.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": ""
       },
       {
        "sku": "BXYZ0EAT",
@@ -27987,7 +28253,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 877.2,
        "rub": 110171.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Хром"
       },
       {
        "sku": "BXYZ0EBT",
@@ -27995,7 +28262,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 848.9,
        "rub": 107112.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Хром"
       },
       {
        "sku": "BXYZ0ECT",
@@ -28003,7 +28271,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 877.2,
        "rub": 110171.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Хром"
       },
       {
        "sku": "BXYZDEBT",
@@ -28011,7 +28280,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1047.0,
        "rub": 128538.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Титан"
       },
       {
        "sku": "BXYZGEBT",
@@ -28019,7 +28289,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1047.0,
        "rub": 119356.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BXYZNEAT",
@@ -28027,7 +28298,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 905.5,
        "rub": 113234.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Черный"
       },
       {
        "sku": "BXYZNEBT",
@@ -28035,7 +28307,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 905.5,
        "rub": 113234.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Черный"
       },
       {
        "sku": "BXYZNECT",
@@ -28043,7 +28316,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 962.1,
        "rub": 119356.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Черный"
       },
       {
        "sku": "BXYZREBT",
@@ -28051,7 +28325,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1131.91,
        "rub": 137719.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXYZFEBT",
@@ -28059,7 +28334,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1131.91,
        "rub": 137719.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": "Сталь"
       },
       {
        "sku": "BXY_X44Z",
@@ -28067,7 +28343,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10683.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": ""
       },
       {
        "sku": "BXY_M44M",
@@ -28075,7 +28352,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26600.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": ""
       },
       {
        "sku": "BXY_M44T",
@@ -28083,7 +28361,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 39764.0,
-       "sub": "BOX"
+       "sub": "BOX",
+       "color": ""
       },
       {
        "sku": "BCH_01BT",
@@ -28091,7 +28370,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 279.91,
        "rub": 30141.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "BCH_04BT",
@@ -28099,7 +28379,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 217.64,
        "rub": 23436.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "BCH_D1BT",
@@ -28107,7 +28388,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 404.45,
        "rub": 43551.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "BCH_D4BT",
@@ -28115,7 +28397,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 311.03,
        "rub": 33491.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "BCH_N1BT",
@@ -28123,7 +28406,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 311.03,
        "rub": 33491.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "BCH_N4BT",
@@ -28131,7 +28415,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 248.76,
        "rub": 26787.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "BCH_Z1BT",
@@ -28139,7 +28424,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 404.45,
        "rub": 43551.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BCH_Z4BT",
@@ -28147,7 +28433,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 311.03,
        "rub": 33491.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_01HT",
@@ -28155,7 +28442,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 622.41,
        "rub": 67018.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_04HT",
@@ -28163,7 +28451,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 560.14,
        "rub": 60313.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_D1HT",
@@ -28171,7 +28460,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 871.48,
        "rub": 93842.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_D4HT",
@@ -28179,7 +28469,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 809.21,
        "rub": 87138.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_D1OT",
@@ -28187,7 +28478,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 741.66,
        "rub": 93842.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_N1HT",
@@ -28195,7 +28487,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 684.68,
        "rub": 73723.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N4HT",
@@ -28203,7 +28496,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 622.41,
        "rub": 67018.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_Z1HT",
@@ -28211,7 +28505,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 871.48,
        "rub": 93842.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z4HT",
@@ -28219,7 +28514,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 809.21,
        "rub": 87138.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BCH_F1BT",
@@ -28227,7 +28523,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 497.87,
        "rub": 53612.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "BCH_F4BT",
@@ -28235,7 +28532,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 435.6,
        "rub": 46906.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "BCH_R1BT",
@@ -28243,7 +28541,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 497.87,
        "rub": 53612.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BCH_R4BT",
@@ -28251,7 +28550,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 435.6,
        "rub": 46906.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_F1HT",
@@ -28259,7 +28559,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 933.75,
        "rub": 100548.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_F4HT",
@@ -28267,7 +28568,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 871.48,
        "rub": 93842.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_R1HT",
@@ -28275,7 +28577,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 933.75,
        "rub": 100548.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_R4HT",
@@ -28283,7 +28586,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 871.48,
        "rub": 93842.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_04OT",
@@ -28291,7 +28595,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 373.33,
        "rub": 40201.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_R1OT",
@@ -28299,7 +28604,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 933.75,
        "rub": 100547.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_R4OT",
@@ -28307,7 +28613,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 872.26,
        "rub": 93842.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_091T",
@@ -28315,7 +28622,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36059.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "BGCA010M",
@@ -28323,7 +28631,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 167.42,
        "rub": 15654.0,
-       "sub": "CHABER"
+       "sub": "CHABER",
+       "color": "Хром"
       },
       {
        "sku": "BGCB021M",
@@ -28331,7 +28640,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.82,
        "rub": 16252.0,
-       "sub": "CHABER"
+       "sub": "CHABER",
+       "color": "Хром"
       },
       {
        "sku": "BGC_010M",
@@ -28339,7 +28649,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8938.0,
-       "sub": "CHABER"
+       "sub": "CHABER",
+       "color": "Хром"
       },
       {
        "sku": "BGC_020K",
@@ -28347,7 +28658,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6418.0,
-       "sub": "CHABER"
+       "sub": "CHABER",
+       "color": "Хром"
       },
       {
        "sku": "BGC_021N",
@@ -28355,7 +28667,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8379.0,
-       "sub": "CHABER"
+       "sub": "CHABER",
+       "color": "Хром"
       },
       {
        "sku": "BRC_072M",
@@ -28363,7 +28676,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.35,
        "rub": 34948.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Хром"
       },
       {
        "sku": "BRC_C72M",
@@ -28371,7 +28685,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 47194.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Бронза"
       },
       {
        "sku": "BRC_D72M",
@@ -28379,7 +28694,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 390.27,
        "rub": 45446.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Титан"
       },
       {
        "sku": "BRC_F72M",
@@ -28387,7 +28703,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 390.27,
        "rub": 45446.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Сталь"
       },
       {
        "sku": "BRC_N72M",
@@ -28395,7 +28712,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 40197.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Черный"
       },
       {
        "sku": "BRC_R72M",
@@ -28403,7 +28721,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 47194.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_01JM",
@@ -28411,7 +28730,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 367.68,
        "rub": 39764.0,
-       "sub": "CORIANDER"
+       "sub": "CORIANDER",
+       "color": "Хром"
       },
       {
        "sku": "NAC_N1JM",
@@ -28419,7 +28739,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 480.9,
        "rub": 52009.0,
-       "sub": "CORIANDER"
+       "sub": "CORIANDER",
+       "color": "Черный"
       },
       {
        "sku": "NAC_01PM",
@@ -28427,7 +28748,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 240.31,
        "rub": 25440.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "NAC_01EM",
@@ -28435,7 +28757,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 231.81,
        "rub": 23181.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "NAC_019M",
@@ -28443,7 +28766,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 226.13,
        "rub": 23742.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "BFC_020M",
@@ -28451,7 +28775,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 93.13,
        "rub": 10161.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "BFC_020K",
@@ -28459,7 +28784,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 186.53,
        "rub": 18653.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "BFC_010M",
@@ -28467,7 +28793,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.59,
        "rub": 12709.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "BFC_026M",
@@ -28475,7 +28802,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.13,
        "rub": 10161.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "BFC_030M",
@@ -28483,7 +28811,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.13,
        "rub": 10161.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "BRE_C75M",
@@ -28491,7 +28820,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 475.19,
        "rub": 55942.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Бронза"
       },
       {
        "sku": "BRE_R75M",
@@ -28499,7 +28829,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 475.19,
        "rub": 55942.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Золото матовое"
       },
       {
        "sku": "BRE_F75M",
@@ -28507,7 +28838,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 52442.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Сталь"
       },
       {
        "sku": "BRE_D75M",
@@ -28515,7 +28847,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 52442.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Титан"
       },
       {
        "sku": "BRE_075M",
@@ -28523,7 +28856,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.35,
        "rub": 34948.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Хром"
       },
       {
        "sku": "BRE_N75M",
@@ -28531,7 +28865,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 48946.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "BQJ_062M",
@@ -28539,7 +28874,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13958.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Хром"
       },
       {
        "sku": "BQJ_A62M",
@@ -28547,7 +28883,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16058.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Белый"
       },
       {
        "sku": "BQJ_C62M",
@@ -28555,7 +28892,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19206.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Бронза"
       },
       {
        "sku": "BQJ_D62M",
@@ -28563,7 +28901,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17459.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Титан"
       },
       {
        "sku": "BQJ_F62M",
@@ -28571,7 +28910,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17459.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Сталь"
       },
       {
        "sku": "BQJ_N62M",
@@ -28579,7 +28919,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16058.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Черный"
       },
       {
        "sku": "BQJ_R62M",
@@ -28587,7 +28928,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19206.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BGB_072M",
@@ -28595,7 +28937,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.39,
        "rub": 27138.0,
-       "sub": "GERBERA"
+       "sub": "GERBERA",
+       "color": "Хром"
       },
       {
        "sku": "BGB_B720",
@@ -28603,7 +28946,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.42,
        "rub": 23742.0,
-       "sub": "GERBERA"
+       "sub": "GERBERA",
+       "color": "Хром"
       },
       {
        "sku": "BGB_N72M",
@@ -28611,7 +28955,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 33932.0,
-       "sub": "GERBERA"
+       "sub": "GERBERA",
+       "color": "Черный"
       },
       {
        "sku": "BGB_W720",
@@ -28619,7 +28964,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.42,
        "rub": 23742.0,
-       "sub": "GERBERA"
+       "sub": "GERBERA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_N1QM",
@@ -28627,7 +28973,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 780.87,
        "rub": 30064.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_010M",
@@ -28635,7 +28982,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16976.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_013M",
@@ -28643,7 +28991,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33974.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_020N",
@@ -28651,7 +29000,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 18282.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_021K",
@@ -28659,7 +29009,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15406.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_031M",
@@ -28667,7 +29018,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14619.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_054L",
@@ -28675,7 +29027,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19329.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_A10M",
@@ -28683,7 +29036,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19589.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_A13M",
@@ -28691,7 +29045,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41821.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_A20K",
@@ -28699,7 +29054,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 18282.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_A20M",
@@ -28707,7 +29063,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16976.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_A20N",
@@ -28715,7 +29072,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20896.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_A30M",
@@ -28723,7 +29081,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16976.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_A54L",
@@ -28731,7 +29090,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22206.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_N10M",
@@ -28739,7 +29099,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19589.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N13M",
@@ -28747,7 +29108,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41821.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N20N",
@@ -28755,7 +29117,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20896.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N21K",
@@ -28763,7 +29126,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19329.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N21M",
@@ -28771,7 +29135,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17759.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N31M",
@@ -28779,7 +29144,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17759.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N54L",
@@ -28787,7 +29153,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22206.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BXYZ0QHM",
@@ -28795,7 +29162,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 54462.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BXYZAQHM",
@@ -28803,7 +29171,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65365.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "BQH_028R",
@@ -28811,7 +29180,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 424.25,
        "rub": 38235.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_028V",
@@ -28819,7 +29189,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 39764.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_029R",
@@ -28827,7 +29198,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 39764.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_029V",
@@ -28835,7 +29207,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 458.19,
        "rub": 41295.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_N28R",
@@ -28843,7 +29216,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 492.18,
        "rub": 44357.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N28V",
@@ -28851,7 +29225,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 526.12,
        "rub": 47416.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N29R",
@@ -28859,7 +29234,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 526.12,
        "rub": 47416.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_N29V",
@@ -28867,7 +29243,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 543.13,
        "rub": 48950.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BQH_017M",
@@ -28875,7 +29252,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 63050.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "BQH_N17M",
@@ -28883,7 +29261,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 73204.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "BLI_010M",
@@ -28891,7 +29270,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.56,
        "rub": 11158.0,
-       "sub": "IVO"
+       "sub": "IVO",
+       "color": "Хром"
       },
       {
        "sku": "BLI_020M",
@@ -28899,7 +29279,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.59,
        "rub": 7661.0,
-       "sub": "IVO"
+       "sub": "IVO",
+       "color": "Хром"
       },
       {
        "sku": "BLI_040M",
@@ -28907,7 +29288,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 77.79,
        "rub": 8710.0,
-       "sub": "IVO"
+       "sub": "IVO",
+       "color": "Хром"
       },
       {
        "sku": "NLI_01RK",
@@ -28915,7 +29297,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29703.0,
-       "sub": "IVO"
+       "sub": "IVO",
+       "color": "Хром"
       },
       {
        "sku": "BGJ_010M",
@@ -28923,7 +29306,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11180.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "BGJ_013M",
@@ -28931,7 +29315,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27993.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "BGJ_021K",
@@ -28939,7 +29324,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15663.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "BGJ_021M",
@@ -28947,7 +29333,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8941.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "BGJ_034M",
@@ -28955,7 +29342,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13522.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "BGJ_N10M",
@@ -28963,7 +29351,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13984.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "BGJ_N13M",
@@ -28971,7 +29360,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35279.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "BGJ_N20K",
@@ -28979,7 +29369,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17627.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "BGJ_N20M",
@@ -28987,7 +29378,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10901.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "BGJ_N34M",
@@ -28995,7 +29387,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21142.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "NAC_09JP",
@@ -29003,7 +29396,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32669.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "NAC_N4GT",
@@ -29011,7 +29405,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43471.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "BOJ_04BT",
@@ -29019,7 +29414,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 119.04,
        "rub": 12910.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "NBJ_01RK",
@@ -29027,7 +29423,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 168.96,
        "rub": 17459.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "BOJ_060C",
@@ -29035,7 +29432,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.98,
        "rub": 8013.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "BOJ_010M",
@@ -29043,7 +29441,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.59,
        "rub": 7661.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "BOJ_011M",
@@ -29051,7 +29450,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 84.57,
        "rub": 9413.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "BOJ_020M",
@@ -29059,7 +29459,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 57.41,
        "rub": 6613.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "BOJ_026C",
@@ -29067,7 +29468,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.98,
        "rub": 8013.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "BOJ_026M",
@@ -29075,7 +29477,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 60.8,
        "rub": 6961.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "BBM_F72M",
@@ -29083,7 +29486,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 145.72,
        "rub": 15010.0,
-       "sub": "LIMA"
+       "sub": "LIMA",
+       "color": "Сталь"
       },
       {
        "sku": "BBM_N72M",
@@ -29091,7 +29495,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 145.72,
        "rub": 15010.0,
-       "sub": "LIMA"
+       "sub": "LIMA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_01WM",
@@ -29099,7 +29504,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.34,
        "rub": 28835.0,
-       "sub": "LOBELIA"
+       "sub": "LOBELIA",
+       "color": "Хром"
       },
       {
        "sku": "BYU_056M",
@@ -29107,7 +29513,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 84.57,
        "rub": 8457.0,
-       "sub": "LOBO"
+       "sub": "LOBO",
+       "color": "Хром"
       },
       {
        "sku": "BLC_010M",
@@ -29115,7 +29522,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.56,
        "rub": 11158.0,
-       "sub": "LOCO"
+       "sub": "LOCO",
+       "color": "Хром"
       },
       {
        "sku": "BLC_020M",
@@ -29123,7 +29531,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.59,
        "rub": 7661.0,
-       "sub": "LOCO"
+       "sub": "LOCO",
+       "color": "Хром"
       },
       {
        "sku": "BLC_040M",
@@ -29131,7 +29540,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 77.79,
        "rub": 8710.0,
-       "sub": "LOCO"
+       "sub": "LOCO",
+       "color": "Хром"
       },
       {
        "sku": "NLC_04SK",
@@ -29139,7 +29549,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27951.0,
-       "sub": "LOCO"
+       "sub": "LOCO",
+       "color": "Хром"
       },
       {
        "sku": "NLC_04ST",
@@ -29147,7 +29558,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24455.0,
-       "sub": "LOCO"
+       "sub": "LOCO",
+       "color": "Хром"
       },
       {
        "sku": "BDH_072M",
@@ -29155,7 +29567,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 193.26,
        "rub": 19907.0,
-       "sub": "LUKRECJA"
+       "sub": "LUKRECJA",
+       "color": "Хром"
       },
       {
        "sku": "BDH_A72M",
@@ -29163,7 +29576,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 220.44,
        "rub": 22706.0,
-       "sub": "LUKRECJA"
+       "sub": "LUKRECJA",
+       "color": "Белый"
       },
       {
        "sku": "BDH_N72M",
@@ -29171,7 +29585,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 220.44,
        "rub": 22706.0,
-       "sub": "LUKRECJA"
+       "sub": "LUKRECJA",
+       "color": "Черный"
       },
       {
        "sku": "BOC_B740",
@@ -29179,7 +29594,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 111.75,
        "rub": 11509.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BOC_N74M",
@@ -29187,7 +29603,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 125.33,
        "rub": 12910.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Черный"
       },
       {
        "sku": "BOC_W740",
@@ -29195,7 +29612,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 111.75,
        "rub": 11509.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BOC_S740",
@@ -29203,7 +29621,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11509.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BOC_T740",
@@ -29211,7 +29630,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11509.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BOC_5720",
@@ -29219,7 +29639,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9761.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BOC_W720",
@@ -29227,7 +29648,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9761.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BEN_762M",
@@ -29235,7 +29657,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11861.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Песок"
       },
       {
        "sku": "BOC_B800",
@@ -29243,7 +29666,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10462.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BOC_N80M",
@@ -29251,7 +29675,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12210.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Черный"
       },
       {
        "sku": "BOC_B720",
@@ -29259,7 +29684,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9761.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BOC_062M",
@@ -29267,7 +29693,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7661.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Хром"
       },
       {
        "sku": "BOC_5740",
@@ -29275,7 +29702,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11509.0,
-       "sub": "LUNO"
+       "sub": "LUNO",
+       "color": "Сталь"
       },
       {
        "sku": "BLU_F10M",
@@ -29283,7 +29711,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 134.4,
        "rub": 13958.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "BLU_F20K",
@@ -29291,7 +29720,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 103.68,
        "rub": 7661.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "BLU_F20M",
@@ -29299,7 +29729,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 72.96,
        "rub": 10462.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "BLU_F62M",
@@ -29307,7 +29738,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 99.84,
        "rub": 10462.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "NLU_F1RK",
@@ -29315,7 +29747,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.42,
        "rub": 24455.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "BLU_W240",
@@ -29323,7 +29756,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9061.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "BLU_B240",
@@ -29331,7 +29765,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9061.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "BLU_N24M",
@@ -29339,7 +29774,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10462.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Черный"
       },
       {
        "sku": "BLU_F10N",
@@ -29347,7 +29783,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10109.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "BRM_C75M",
@@ -29355,7 +29792,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 543.12,
        "rub": 59439.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Бронза"
       },
       {
        "sku": "BRM_R75M",
@@ -29363,7 +29801,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 543.12,
        "rub": 59439.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Золото матовое"
       },
       {
        "sku": "BRM_F75M",
@@ -29371,7 +29810,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.15,
        "rub": 55942.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Сталь"
       },
       {
        "sku": "BRM_D75M",
@@ -29379,7 +29819,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.15,
        "rub": 55942.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Титан"
       },
       {
        "sku": "BRM_075M",
@@ -29387,7 +29828,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 45446.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Хром"
       },
       {
        "sku": "BRM_N75M",
@@ -29395,7 +29837,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 48946.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "BRM_072M",
@@ -29403,7 +29846,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33200.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Хром"
       },
       {
        "sku": "BRM_C72M",
@@ -29411,7 +29855,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52442.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Бронза"
       },
       {
        "sku": "BRM_D72M",
@@ -29419,7 +29864,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 45446.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Титан"
       },
       {
        "sku": "BRM_F72M",
@@ -29427,7 +29873,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48946.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Сталь"
       },
       {
        "sku": "BRM_N72M",
@@ -29435,7 +29882,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38449.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "BRM_R72M",
@@ -29443,7 +29891,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52442.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Золото матовое"
       },
       {
        "sku": "BLO_010M",
@@ -29451,7 +29900,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 149.76,
        "rub": 16058.0,
-       "sub": "MARO"
+       "sub": "MARO",
+       "color": "Хром"
       },
       {
        "sku": "BLO_020M",
@@ -29459,7 +29909,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 92.16,
        "rub": 10462.0,
-       "sub": "MARO"
+       "sub": "MARO",
+       "color": "Хром"
       },
       {
        "sku": "BLO_N10M",
@@ -29467,7 +29918,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 165.12,
        "rub": 17459.0,
-       "sub": "MARO"
+       "sub": "MARO",
+       "color": "Черный"
       },
       {
        "sku": "BLO_N20M",
@@ -29475,7 +29927,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 107.52,
        "rub": 12210.0,
-       "sub": "MARO"
+       "sub": "MARO",
+       "color": "Черный"
       },
       {
        "sku": "BGM_021K",
@@ -29483,7 +29936,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 23743.0,
-       "sub": "MARUNA"
+       "sub": "MARUNA",
+       "color": "Хром"
       },
       {
        "sku": "BGM_021M",
@@ -29491,7 +29945,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 16950.0,
-       "sub": "MARUNA"
+       "sub": "MARUNA",
+       "color": "Хром"
       },
       {
        "sku": "BGM_031M",
@@ -29499,7 +29954,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14300.0,
-       "sub": "MARUNA"
+       "sub": "MARUNA",
+       "color": "Хром"
       },
       {
        "sku": "BGM_054L",
@@ -29507,7 +29963,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14300.0,
-       "sub": "MARUNA"
+       "sub": "MARUNA",
+       "color": "Хром"
       },
       {
        "sku": "BEU_B62M",
@@ -29515,7 +29972,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 125.33,
        "rub": 12910.0,
-       "sub": "MILIN"
+       "sub": "MILIN",
+       "color": "Черный"
       },
       {
        "sku": "BEN_G62M",
@@ -29523,7 +29981,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12910.0,
-       "sub": "MILIN"
+       "sub": "MILIN",
+       "color": "Графит"
       },
       {
        "sku": "BKM_073M",
@@ -29531,7 +29990,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.42,
        "rub": 27951.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Хром"
       },
       {
        "sku": "BKM_073N",
@@ -29539,7 +29999,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 257.8,
        "rub": 30752.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Хром"
       },
       {
        "sku": "BKM_C73M",
@@ -29547,7 +30008,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 47194.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Бронза"
       },
       {
        "sku": "BKM_C73N",
@@ -29555,7 +30017,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 47194.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Бронза"
       },
       {
        "sku": "BKM_D73M",
@@ -29563,7 +30026,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 40197.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Титан"
       },
       {
        "sku": "BKM_D73N",
@@ -29571,7 +30035,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 390.27,
        "rub": 45446.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Титан"
       },
       {
        "sku": "BKM_F73M",
@@ -29579,7 +30044,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 40197.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Сталь"
       },
       {
        "sku": "BKM_F73N",
@@ -29587,7 +30053,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 390.27,
        "rub": 45446.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Сталь"
       },
       {
        "sku": "BKM_N73M",
@@ -29595,7 +30062,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.37,
        "rub": 34948.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "BKM_N73N",
@@ -29603,7 +30071,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.35,
        "rub": 36700.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "BKM_R73M",
@@ -29611,7 +30080,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 47194.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Золото матовое"
       },
       {
        "sku": "BKM_R73N",
@@ -29619,7 +30089,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.25,
        "rub": 47194.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Золото матовое"
       },
       {
        "sku": "BDN_071M",
@@ -29627,7 +30098,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15010.0,
-       "sub": "Narcyz"
+       "sub": "Narcyz",
+       "color": "Хром"
       },
       {
        "sku": "BQO_D72M",
@@ -29635,7 +30107,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.46,
        "rub": 24455.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Титан"
       },
       {
        "sku": "BQO_F72M",
@@ -29643,7 +30116,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.49,
        "rub": 20954.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Сталь"
       },
       {
        "sku": "BQO_N72M",
@@ -29651,7 +30125,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.46,
        "rub": 24455.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Черный"
       },
       {
        "sku": "BQO_R72M",
@@ -29659,7 +30134,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.39,
        "rub": 31452.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQO_C72M",
@@ -29667,7 +30143,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31452.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Бронза"
       },
       {
        "sku": "BCH_098L",
@@ -29675,7 +30152,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.58,
        "rub": 7316.0,
-       "sub": "PRESS"
+       "sub": "PRESS",
+       "color": "Хром"
       },
       {
        "sku": "BBH_048L",
@@ -29683,7 +30161,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16193.0,
-       "sub": "PRESS"
+       "sub": "PRESS",
+       "color": "Хром"
       },
       {
        "sku": "BBH_048P",
@@ -29691,7 +30170,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33643.0,
-       "sub": "PRESS"
+       "sub": "PRESS",
+       "color": "Хром"
       },
       {
        "sku": "BXY_0EBT",
@@ -29699,7 +30179,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 149.7,
        "rub": 20173.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "BXY_NEBT",
@@ -29707,7 +30188,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.8,
        "rub": 25375.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "BXY_DEBT",
@@ -29715,7 +30197,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 226.2,
        "rub": 28437.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "BXY_ZEBT",
@@ -29723,7 +30206,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 226.2,
        "rub": 26600.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BXY_FEBT",
@@ -29731,7 +30215,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.77,
        "rub": 34560.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Сталь"
       },
       {
        "sku": "BXY_REBT",
@@ -29739,7 +30224,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.77,
        "rub": 34560.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXY_AEBT",
@@ -29747,7 +30233,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 226.16,
        "rub": 28437.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "BQR_P28R",
@@ -29755,7 +30242,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33643.0,
-       "sub": "SENSE"
+       "sub": "SENSE",
+       "color": "Хром"
       },
       {
        "sku": "BQR_P28V",
@@ -29763,7 +30251,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33643.0,
-       "sub": "SENSE"
+       "sub": "SENSE",
+       "color": "Хром"
       },
       {
        "sku": "BQR_P29R",
@@ -29771,7 +30260,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36705.0,
-       "sub": "SENSE"
+       "sub": "SENSE",
+       "color": "Хром"
       },
       {
        "sku": "BQR_P29V",
@@ -29779,7 +30269,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36705.0,
-       "sub": "SENSE"
+       "sub": "SENSE",
+       "color": "Хром"
       },
       {
        "sku": "BCH_029R",
@@ -29787,7 +30278,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 373.29,
        "rub": 33643.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Хром"
       },
       {
        "sku": "BCH_029V",
@@ -29795,7 +30287,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.24,
        "rub": 36705.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Хром"
       },
       {
        "sku": "BQR_F28R",
@@ -29803,7 +30296,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 341.76,
        "rub": 30580.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Сталь"
       },
       {
        "sku": "BQR_F28V",
@@ -29811,7 +30305,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 341.76,
        "rub": 30580.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Сталь"
       },
       {
        "sku": "BQR_F29R",
@@ -29819,7 +30314,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 373.29,
        "rub": 33643.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Сталь"
       },
       {
        "sku": "BQR_F29V",
@@ -29827,7 +30323,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 373.29,
        "rub": 33643.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Сталь"
       },
       {
        "sku": "BQR_N28R",
@@ -29835,7 +30332,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.24,
        "rub": 36705.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Черный"
       },
       {
        "sku": "BQR_N28V",
@@ -29843,7 +30341,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 407.24,
        "rub": 36705.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Черный"
       },
       {
        "sku": "BQR_N29R",
@@ -29851,7 +30350,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 39764.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Черный"
       },
       {
        "sku": "BQR_N29V",
@@ -29859,7 +30359,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 39764.0,
-       "sub": "SENSOR"
+       "sub": "SENSOR",
+       "color": "Черный"
       },
       {
        "sku": "BQS_073M",
@@ -29867,7 +30368,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 304.64,
        "rub": 29703.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_B730",
@@ -29875,7 +30377,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 385.28,
        "rub": 36700.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N73M",
@@ -29883,7 +30386,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 394.24,
        "rub": 36700.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_D73M",
@@ -29891,7 +30395,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 475.11,
        "rub": 43697.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_F73M",
@@ -29899,7 +30404,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 390.27,
        "rub": 43697.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_Z73M",
@@ -29907,7 +30413,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 475.11,
        "rub": 33932.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "BQS_R73M",
@@ -29915,7 +30422,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 394.24,
        "rub": 45446.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_D11M",
@@ -29923,7 +30431,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 424.22,
        "rub": 47339.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D14M",
@@ -29931,7 +30440,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 707.26,
        "rub": 80134.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D17M",
@@ -29939,7 +30449,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1521.03,
        "rub": 178532.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D18P",
@@ -29947,7 +30458,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 671.87,
        "rub": 80134.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D20K",
@@ -29955,7 +30467,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 310.99,
        "rub": 34950.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D20M",
@@ -29963,7 +30476,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 236.69,
        "rub": 27658.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D24K",
@@ -29971,7 +30485,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 36404.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D24M",
@@ -29979,7 +30494,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.38,
        "rub": 29116.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D30M",
@@ -29987,7 +30503,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 240.23,
        "rub": 28753.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D34M",
@@ -29995,7 +30512,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 353.46,
        "rub": 41872.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D41M",
@@ -30003,7 +30521,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 335.77,
        "rub": 40051.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D44P",
@@ -30011,7 +30530,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34221.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_D54L",
@@ -30019,7 +30539,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34221.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_F11M",
@@ -30027,7 +30548,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 459.6,
        "rub": 56086.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F14M",
@@ -30035,7 +30557,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 742.64,
        "rub": 87426.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F17M",
@@ -30043,7 +30566,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1591.78,
        "rub": 182174.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F18P",
@@ -30051,7 +30575,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 707.26,
        "rub": 91068.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F20K",
@@ -30059,7 +30584,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F20M",
@@ -30067,7 +30593,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 29116.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F24K",
@@ -30075,7 +30602,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 328.68,
        "rub": 40051.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F24M",
@@ -30083,7 +30611,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 265.0,
        "rub": 30941.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F30M",
@@ -30091,7 +30620,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 29116.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F34M",
@@ -30099,7 +30629,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 371.15,
        "rub": 43697.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F41M",
@@ -30107,7 +30638,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 353.46,
        "rub": 43697.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F44P",
@@ -30115,7 +30647,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 36404.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_F54L",
@@ -30123,7 +30656,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 300.39,
        "rub": 36404.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_N11M",
@@ -30131,7 +30665,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 335.77,
        "rub": 40051.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N14M",
@@ -30139,7 +30674,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 671.87,
        "rub": 80134.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N17M",
@@ -30147,7 +30683,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 145733.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N18P",
@@ -30155,7 +30692,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.49,
        "rub": 76492.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N20K",
@@ -30163,7 +30701,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 32762.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N20M",
@@ -30171,7 +30710,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 219.0,
        "rub": 25474.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N24K",
@@ -30179,7 +30719,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 293.3,
        "rub": 33854.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N24M",
@@ -30187,7 +30728,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 236.69,
        "rub": 27295.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N30M",
@@ -30195,7 +30737,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.55,
        "rub": 26203.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N34M",
@@ -30203,7 +30746,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 37863.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N41M",
@@ -30211,7 +30755,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 33854.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N44P",
@@ -30219,7 +30764,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 29845.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_N54L",
@@ -30227,7 +30773,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 265.0,
        "rub": 31666.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_R11M",
@@ -30235,7 +30782,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 494.99,
        "rub": 56086.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R14M",
@@ -30243,7 +30791,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 778.02,
        "rub": 92164.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R17M",
@@ -30251,7 +30800,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1662.56,
        "rub": 193109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R18P",
@@ -30259,7 +30809,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 813.4,
        "rub": 96173.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R20K",
@@ -30267,7 +30818,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.3,
        "rub": 40051.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R20M",
@@ -30275,7 +30827,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.38,
        "rub": 30575.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R24K",
@@ -30283,7 +30836,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 353.46,
        "rub": 41872.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R24M",
@@ -30291,7 +30845,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 272.07,
        "rub": 32033.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R30M",
@@ -30299,7 +30854,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.47,
        "rub": 31304.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R34M",
@@ -30307,7 +30863,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 388.84,
        "rub": 47339.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R41M",
@@ -30315,7 +30872,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 388.84,
        "rub": 47339.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R44P",
@@ -30323,7 +30881,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_R54L",
@@ -30331,7 +30890,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_F4XM",
@@ -30339,7 +30899,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1414.89,
        "rub": 167597.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_D4XM",
@@ -30347,7 +30908,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1308.74,
        "rub": 156667.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_N4XM",
@@ -30355,7 +30917,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 142091.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R4XM",
@@ -30363,7 +30926,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1591.78,
        "rub": 185820.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_D9XK",
@@ -30371,7 +30935,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 884.16,
        "rub": 105645.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F9XK",
@@ -30379,7 +30944,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 990.31,
        "rub": 120222.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N9XK",
@@ -30387,7 +30953,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 742.64,
        "rub": 91068.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R9XK",
@@ -30395,7 +30962,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 138444.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_D9YK",
@@ -30403,7 +30971,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 954.93,
        "rub": 116580.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F9YK",
@@ -30411,7 +30980,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1061.07,
        "rub": 127514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N9YK",
@@ -30419,7 +30989,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 813.4,
        "rub": 102003.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R9YK",
@@ -30427,7 +30998,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 145733.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_D51S",
@@ -30435,7 +31007,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 84.56,
        "rub": 11389.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F51S",
@@ -30443,7 +31016,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 95.18,
        "rub": 12611.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N51S",
@@ -30451,7 +31025,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.41,
        "rub": 9755.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R51S",
@@ -30459,7 +31034,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 13839.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXY_RQSM",
@@ -30467,7 +31043,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.32,
        "rub": 35172.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXYZRQSM",
@@ -30475,7 +31052,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1222.43,
        "rub": 125479.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXYZFQSM",
@@ -30483,7 +31061,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1222.43,
        "rub": 125479.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BXYZDQSM",
@@ -30491,7 +31070,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1086.56,
        "rub": 113234.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BXYZNQSM",
@@ -30499,7 +31079,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1018.53,
        "rub": 107112.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BXYYDQSM",
@@ -30507,7 +31088,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1154.5,
        "rub": 119356.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BXYYFQSM",
@@ -30515,7 +31097,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1290.36,
        "rub": 131600.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BXYYNQSM",
@@ -30523,7 +31106,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1120.51,
        "rub": 116293.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BXYYRQSM",
@@ -30531,7 +31115,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1290.36,
        "rub": 131600.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXY_DQSM",
@@ -30539,7 +31124,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.35,
        "rub": 31500.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BXY_NQSM",
@@ -30547,7 +31133,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.35,
        "rub": 31500.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_A11M",
@@ -30555,7 +31142,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 424.22,
        "rub": 47339.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A14M",
@@ -30563,7 +31151,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 707.26,
        "rub": 80134.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A17M",
@@ -30571,7 +31160,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1521.03,
        "rub": 178532.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A18P",
@@ -30579,7 +31169,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 671.87,
        "rub": 80134.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A20M",
@@ -30587,7 +31178,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 236.69,
        "rub": 27658.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A24K",
@@ -30595,7 +31187,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 36404.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A24M",
@@ -30603,7 +31196,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.38,
        "rub": 29116.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A34M",
@@ -30611,7 +31205,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 353.46,
        "rub": 41872.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A41M",
@@ -30619,7 +31214,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 335.77,
        "rub": 40051.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A44L",
@@ -30627,7 +31223,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 29845.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A44P",
@@ -30635,7 +31232,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34583.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_A54L",
@@ -30643,7 +31241,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34583.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_A4XM",
@@ -30651,7 +31250,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1308.74,
        "rub": 156667.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_011M",
@@ -30659,7 +31259,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 335.77,
        "rub": 40051.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_014M",
@@ -30667,7 +31268,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 671.87,
        "rub": 80134.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_017M",
@@ -30675,7 +31277,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 142091.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_018P",
@@ -30683,7 +31286,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.49,
        "rub": 76492.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_020K",
@@ -30691,7 +31295,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 31666.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_020M",
@@ -30699,7 +31304,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 219.0,
        "rub": 24378.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_024K",
@@ -30707,7 +31313,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 293.3,
        "rub": 32762.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_024M",
@@ -30715,7 +31322,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 236.69,
        "rub": 26566.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_034M",
@@ -30723,7 +31331,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_041M",
@@ -30731,7 +31340,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34221.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_044L",
@@ -30739,7 +31349,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 26203.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_054L",
@@ -30747,7 +31358,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 265.0,
        "rub": 32033.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_04XM",
@@ -30755,7 +31367,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 142091.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_D44L",
@@ -30763,7 +31376,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 29845.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_F44L",
@@ -30771,7 +31385,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 31666.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_N44L",
@@ -30779,7 +31394,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 25474.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_R44L",
@@ -30787,7 +31403,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34221.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_F4GM",
@@ -30795,7 +31412,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 2714.88,
        "rub": 262355.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_A9XK",
@@ -30803,7 +31421,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 884.16,
        "rub": 105645.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_A9YK",
@@ -30811,7 +31430,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 954.93,
        "rub": 116580.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_09XK",
@@ -30819,7 +31439,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 742.64,
        "rub": 91068.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_09YK",
@@ -30827,7 +31448,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 813.4,
        "rub": 98357.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BXY_0QSM",
@@ -30835,7 +31457,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.46,
        "rub": 31500.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BXY_AQSM",
@@ -30843,7 +31466,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.46,
        "rub": 31500.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_030M",
@@ -30851,7 +31475,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.55,
        "rub": 27295.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_051D",
@@ -30859,7 +31484,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 119.94,
        "rub": 16284.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_D46P",
@@ -30867,7 +31493,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34221.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_R46P",
@@ -30875,7 +31502,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_N46P",
@@ -30883,7 +31511,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 29845.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_F46P",
@@ -30891,7 +31520,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 31807.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_A46P",
@@ -30899,7 +31529,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34583.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BQS_046P",
@@ -30907,7 +31538,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 30208.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_02KK",
@@ -30915,7 +31547,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 884.16,
        "rub": 105645.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_R2KK",
@@ -30923,7 +31556,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1308.74,
        "rub": 156667.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_N2KK",
@@ -30931,7 +31565,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 138444.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_F2KK",
@@ -30939,7 +31574,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 145733.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_D2KK",
@@ -30947,7 +31583,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 138444.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_A2KK",
@@ -30955,7 +31592,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 138444.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_00XK",
@@ -30963,7 +31601,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 742.64,
        "rub": 91068.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_00YK",
@@ -30971,7 +31610,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 813.4,
        "rub": 98357.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_A0XK",
@@ -30979,7 +31619,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 884.16,
        "rub": 109291.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_A0YK",
@@ -30987,7 +31628,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 954.93,
        "rub": 116580.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_D0XK",
@@ -30995,7 +31637,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 884.16,
        "rub": 109291.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_D0YK",
@@ -31003,7 +31646,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 954.93,
        "rub": 116580.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F0XK",
@@ -31011,7 +31655,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 990.31,
        "rub": 120222.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_F0YK",
@@ -31019,7 +31664,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1061.07,
        "rub": 127514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N0XK",
@@ -31027,7 +31673,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 742.64,
        "rub": 94715.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_N0YK",
@@ -31035,7 +31682,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 813.4,
        "rub": 98357.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R0XK",
@@ -31043,7 +31691,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 138444.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_R0YK",
@@ -31051,7 +31700,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 145733.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BQS_C11M",
@@ -31059,7 +31709,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 38.56,
        "rub": 56086.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C14M",
@@ -31067,7 +31718,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 92164.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C17M",
@@ -31075,7 +31727,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.41,
        "rub": 193109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C18P",
@@ -31083,7 +31736,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 84879.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C20K",
@@ -31091,7 +31745,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.3,
        "rub": 40051.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C20M",
@@ -31099,7 +31754,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.38,
        "rub": 30575.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C24K",
@@ -31107,7 +31763,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 353.46,
        "rub": 41872.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C24M",
@@ -31115,7 +31772,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 272.07,
        "rub": 32033.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C2KK",
@@ -31123,7 +31781,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1308.74,
        "rub": 156667.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C30M",
@@ -31131,7 +31790,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.47,
        "rub": 31304.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C34M",
@@ -31139,7 +31799,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 388.84,
        "rub": 47339.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C41M",
@@ -31147,7 +31808,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 388.84,
        "rub": 47339.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C44L",
@@ -31155,7 +31817,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.7,
        "rub": 34221.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C44P",
@@ -31163,7 +31826,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C46P",
@@ -31171,7 +31835,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_C54L",
@@ -31179,7 +31844,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 38229.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_A30M",
@@ -31187,7 +31853,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 240.23,
        "rub": 28753.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BXY_CQSM",
@@ -31195,7 +31862,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.77,
        "rub": 35172.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BXY_CEBT",
@@ -31203,7 +31871,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 282.77,
        "rub": 34560.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C4XM",
@@ -31211,7 +31880,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1591.78,
        "rub": 193109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C9XK",
@@ -31219,7 +31889,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 138444.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C9YK",
@@ -31227,7 +31898,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 145733.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C0XK",
@@ -31235,7 +31907,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1167.22,
        "rub": 138444.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C0YK",
@@ -31243,7 +31916,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1237.98,
        "rub": 145733.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BXYZCQSM",
@@ -31251,7 +31925,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1018.69,
        "rub": 125479.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BXYYCQSM",
@@ -31259,7 +31934,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1075.3,
        "rub": 131600.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C51S",
@@ -31267,7 +31943,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 107.89,
        "rub": 13839.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_017N",
@@ -31275,7 +31952,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1273.35,
        "rub": 145733.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "BQS_D17N",
@@ -31283,7 +31961,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1556.22,
        "rub": 182174.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "BQS_C17N",
@@ -31291,7 +31970,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1273.35,
        "rub": 189462.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BQS_F17N",
@@ -31299,7 +31979,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1627.16,
        "rub": 153021.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "BQS_N17N",
@@ -31307,7 +31988,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1273.35,
        "rub": 200397.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "BQS_R17N",
@@ -31315,7 +31997,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1697.66,
        "rub": 182174.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXYYAQSM",
@@ -31323,7 +32006,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 962.08,
        "rub": 119356.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BXYZAQSM",
@@ -31331,7 +32015,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 905.47,
        "rub": 113234.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "BXYZCEBT",
@@ -31339,7 +32024,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 140781.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "BHS_F11M",
@@ -31347,7 +32033,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 56086.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F14M",
@@ -31355,7 +32042,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 87426.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F17M",
@@ -31363,7 +32051,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 182174.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F17N",
@@ -31371,7 +32060,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 189462.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F18P",
@@ -31379,7 +32069,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 91068.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F20K",
@@ -31387,7 +32078,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38229.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F20M",
@@ -31395,7 +32087,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29116.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F24K",
@@ -31403,7 +32096,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 40051.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F24M",
@@ -31411,7 +32105,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30941.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F2KK",
@@ -31419,7 +32114,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 145733.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F30M",
@@ -31427,7 +32123,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29116.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F34M",
@@ -31435,7 +32132,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43697.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F41M",
@@ -31443,7 +32141,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43697.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F44L",
@@ -31451,7 +32150,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31666.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F44P",
@@ -31459,7 +32159,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36404.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F46P",
@@ -31467,7 +32168,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36404.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_F54L",
@@ -31475,7 +32177,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36404.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "BHS_R11M",
@@ -31483,7 +32186,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 56086.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R14M",
@@ -31491,7 +32195,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 92164.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R17M",
@@ -31499,7 +32204,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 193109.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R17N",
@@ -31507,7 +32213,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 200397.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R18P",
@@ -31515,7 +32222,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 96173.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R20K",
@@ -31523,7 +32231,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 40051.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R20M",
@@ -31531,7 +32240,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30575.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R24K",
@@ -31539,7 +32249,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41872.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R24M",
@@ -31547,7 +32258,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32033.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R2KK",
@@ -31555,7 +32267,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 156667.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R30M",
@@ -31563,7 +32276,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31304.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R34M",
@@ -31571,7 +32285,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 47339.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R41M",
@@ -31579,7 +32294,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 47339.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R44L",
@@ -31587,7 +32303,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34221.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R44P",
@@ -31595,7 +32312,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38229.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R46P",
@@ -31603,7 +32321,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38229.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BHS_R54L",
@@ -31611,7 +32330,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38229.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NHS_F4XM",
@@ -31619,7 +32339,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 163951.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "NHS_R4XM",
@@ -31627,7 +32348,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 182174.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NHS_F9XK",
@@ -31635,7 +32357,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 120222.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "NHS_R9XK",
@@ -31643,7 +32366,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 138444.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NHS_F0XK",
@@ -31651,7 +32375,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 120222.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "NHS_R0XK",
@@ -31659,7 +32384,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 138444.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NHS_F9YK",
@@ -31667,7 +32393,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 127514.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "NHS_R9YK",
@@ -31675,7 +32402,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 145733.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NHS_F0YK",
@@ -31683,7 +32411,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 127514.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Сталь"
       },
       {
        "sku": "NHS_R0YK",
@@ -31691,7 +32420,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 145733.0,
-       "sub": "SILIA HEXA"
+       "sub": "SILIA HEXA",
+       "color": "Золото матовое"
       },
       {
        "sku": "BXY_0EAT",
@@ -31699,7 +32429,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 22315.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Хром"
       },
       {
        "sku": "BXY_NEAT",
@@ -31707,7 +32438,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 212.0,
        "rub": 26908.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Черный"
       },
       {
        "sku": "BXY_0ECT",
@@ -31715,7 +32447,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.8,
        "rub": 25375.0,
-       "sub": "SQUOVAL"
+       "sub": "SQUOVAL",
+       "color": "Хром"
       },
       {
        "sku": "BXY_AECT",
@@ -31723,7 +32456,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 243.1,
        "rub": 24310.0,
-       "sub": "SQUOVAL"
+       "sub": "SQUOVAL",
+       "color": "Белый"
       },
       {
        "sku": "BXY_NECT",
@@ -31731,7 +32465,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 243.1,
        "rub": 30275.0,
-       "sub": "SQUOVAL"
+       "sub": "SQUOVAL",
+       "color": "Черный"
       },
       {
        "sku": "NET_051K",
@@ -31739,7 +32474,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4072.0,
-       "sub": "SYMETRIO"
+       "sub": "SYMETRIO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_063M",
@@ -31747,7 +32483,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.38,
        "rub": 31452.0,
-       "sub": "TAMIZO"
+       "sub": "TAMIZO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_D63M",
@@ -31755,7 +32492,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.31,
        "rub": 40197.0,
-       "sub": "TAMIZO"
+       "sub": "TAMIZO",
+       "color": "Титан"
       },
       {
        "sku": "NAC_01QT",
@@ -31763,7 +32501,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 679.99,
        "rub": 70372.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "NAC_04QT",
@@ -31771,7 +32510,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 611.06,
        "rub": 63667.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_011D",
@@ -31779,7 +32519,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 28652.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_014D",
@@ -31787,7 +32528,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 441.22,
        "rub": 52443.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_020D",
@@ -31795,7 +32537,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 159.29,
        "rub": 19906.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_021K",
@@ -31803,7 +32546,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 20345.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_020M",
@@ -31811,7 +32555,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 20257.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_025D",
@@ -31819,7 +32564,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 25153.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_031D",
@@ -31827,7 +32573,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.5,
        "rub": 16950.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_044P",
@@ -31835,7 +32582,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 25153.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_054D",
@@ -31843,7 +32591,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 25153.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_M11D",
@@ -31851,7 +32600,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.31,
        "rub": 41947.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M14D",
@@ -31859,7 +32609,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 577.08,
        "rub": 69933.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M20D",
@@ -31867,7 +32618,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.19,
        "rub": 32851.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M20K",
@@ -31875,7 +32627,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 295.16,
        "rub": 36350.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M20M",
@@ -31883,7 +32636,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.19,
        "rub": 32851.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M25D",
@@ -31891,7 +32645,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 37398.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M30D",
@@ -31899,7 +32654,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.19,
        "rub": 28745.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M44P",
@@ -31907,7 +32663,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.38,
        "rub": 33900.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_M54D",
@@ -31915,7 +32672,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 37398.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_N11D",
@@ -31923,7 +32681,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 36669.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N14D",
@@ -31931,7 +32690,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 543.13,
        "rub": 62936.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N20D",
@@ -31939,7 +32699,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 227.22,
        "rub": 23743.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N20K",
@@ -31947,7 +32708,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.19,
        "rub": 31451.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N20M",
@@ -31955,7 +32717,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 27953.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N25D",
@@ -31963,7 +32726,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.38,
        "rub": 33201.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N30D",
@@ -31971,7 +32735,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 27953.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N44P",
@@ -31979,7 +32744,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.43,
        "rub": 29702.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_N54D",
@@ -31987,7 +32753,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.42,
        "rub": 33201.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "NAC_09QT",
@@ -31995,7 +32762,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 611.06,
        "rub": 75181.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "NAC_M1QT",
@@ -32003,7 +32771,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 916.73,
        "rub": 107253.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_M4QT",
@@ -32011,7 +32780,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 848.8,
        "rub": 100547.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_M9QT",
@@ -32019,7 +32789,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 746.92,
        "rub": 89526.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_N1QT",
@@ -32027,7 +32798,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 882.78,
        "rub": 93842.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N4QT",
@@ -32035,7 +32807,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 814.85,
        "rub": 87136.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N9QT",
@@ -32043,7 +32816,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 712.94,
        "rub": 86030.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_054L",
@@ -32051,7 +32825,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.45,
        "rub": 25153.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_M54L",
@@ -32059,7 +32834,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.35,
        "rub": 37398.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_N54L",
@@ -32067,7 +32843,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 271.38,
        "rub": 33201.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_M63M",
@@ -32075,7 +32852,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.31,
        "rub": 40197.0,
-       "sub": "TEMIZO"
+       "sub": "TEMIZO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_N63M",
@@ -32083,7 +32861,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 34948.0,
-       "sub": "TEMIZO"
+       "sub": "TEMIZO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_Z63M",
@@ -32091,7 +32870,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.31,
        "rub": 35630.0,
-       "sub": "TEMIZO"
+       "sub": "TEMIZO",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_C1HT",
@@ -32099,7 +32879,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 100548.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_C4HT",
@@ -32107,7 +32888,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 93842.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_A1HT",
@@ -32115,7 +32897,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 93842.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Белый"
       },
       {
        "sku": "NAC_A4HT",
@@ -32123,7 +32906,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 87138.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Белый"
       },
       {
        "sku": "BCH_C1BT",
@@ -32131,7 +32915,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43551.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Бронза"
       },
       {
        "sku": "BCH_C4BT",
@@ -32139,7 +32924,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33491.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Бронза"
       },
       {
        "sku": "BCH_A1BT",
@@ -32147,7 +32933,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43551.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Белый"
       },
       {
        "sku": "BCH_A4BT",
@@ -32155,7 +32942,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33491.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Белый"
       },
       {
        "sku": "BXY_DECT",
@@ -32163,7 +32951,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35480.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Титан"
       },
       {
        "sku": "BXYZDECT",
@@ -32171,7 +32960,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 137719.0,
-       "sub": "THERM"
+       "sub": "THERM",
+       "color": "Титан"
       },
       {
        "sku": "BUTB010M",
@@ -32179,7 +32969,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 159.97,
        "rub": 15997.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_010M",
@@ -32187,7 +32978,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.56,
        "rub": 11860.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_020K",
@@ -32195,7 +32987,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 135.52,
        "rub": 15359.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_020M",
@@ -32203,7 +32996,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.59,
        "rub": 8362.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_030M",
@@ -32211,7 +33005,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 74.39,
        "rub": 9060.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_040M",
@@ -32219,7 +33014,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 77.79,
        "rub": 9412.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_056M",
@@ -32227,7 +33023,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.38,
        "rub": 10810.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_060M",
@@ -32235,7 +33032,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 64.2,
        "rub": 7313.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "NUT_04XM",
@@ -32243,7 +33041,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 214.83,
        "rub": 26533.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "NAC_01UM",
@@ -32251,7 +33050,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 339.38,
        "rub": 41947.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BUT_057M",
@@ -32259,7 +33059,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 132.13,
        "rub": 15009.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "BQT_M34M",
@@ -32267,7 +33068,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 305.36,
        "rub": 37398.0,
-       "sub": "TemiSTO"
+       "sub": "TemiSTO",
+       "color": "Латунь"
       },
       {
        "sku": "BQT_N34M",
@@ -32275,7 +33077,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 251.02,
        "rub": 31101.0,
-       "sub": "TemiSTO"
+       "sub": "TemiSTO",
+       "color": "Черный"
       },
       {
        "sku": "BQT_034M",
@@ -32283,7 +33086,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25854.0,
-       "sub": "Temisto"
+       "sub": "Temisto",
+       "color": "Хром"
       },
       {
        "sku": "BOW_010M",
@@ -32291,7 +33095,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.59,
        "rub": 7313.0,
-       "sub": "VERO"
+       "sub": "VERO",
+       "color": "Хром"
       },
       {
        "sku": "BOW_021M",
@@ -32299,7 +33104,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 60.8,
        "rub": 6613.0,
-       "sub": "VERO"
+       "sub": "VERO",
+       "color": "Хром"
       },
       {
        "sku": "BOW_026M",
@@ -32307,7 +33113,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 60.8,
        "rub": 6613.0,
-       "sub": "VERO"
+       "sub": "VERO",
+       "color": "Хром"
       }
      ]
     },
@@ -32320,7 +33127,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 23.73,
        "rub": 3262.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "KQB_C088P",
@@ -32328,7 +33136,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 60149.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "KQB_C099P",
@@ -32336,7 +33145,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 63492.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "KQB_R088P",
@@ -32344,7 +33154,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 60149.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "KQB_R099P",
@@ -32352,7 +33163,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 63492.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "NGA_041K",
@@ -32360,7 +33172,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8938.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "NGA_A41K",
@@ -32368,7 +33181,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11795.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "XDCJ4SBS1",
@@ -32376,7 +33190,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7812.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "XDCJ4SKS1",
@@ -32384,7 +33199,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6797.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "NAC_D4OT",
@@ -32392,7 +33208,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 87176.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "NAC_F1OT",
@@ -32400,7 +33217,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 100547.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_F4OT",
@@ -32408,7 +33226,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 93842.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "NLI_051K",
@@ -32416,7 +33235,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3497.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "NLI_041K",
@@ -32424,7 +33244,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2448.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "KGJ_041B",
@@ -32432,7 +33253,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_042B",
@@ -32440,7 +33262,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31445.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_043B",
@@ -32448,7 +33271,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43255.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_044B",
@@ -32456,7 +33280,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41288.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_045B",
@@ -32464,7 +33289,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 39317.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_046B",
@@ -32472,7 +33298,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37350.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_049B",
@@ -32480,7 +33307,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_053B",
@@ -32488,7 +33316,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "KGJ_054B",
@@ -32496,7 +33325,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25794.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "NQA_C51S",
@@ -32504,7 +33334,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7495.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_077K",
@@ -32512,7 +33343,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6962.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "NAC_A77K",
@@ -32520,7 +33352,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11860.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "NAC_D77K",
@@ -32528,7 +33361,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11860.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "NAC_F77K",
@@ -32536,7 +33370,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11860.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_N77K",
@@ -32544,7 +33379,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11860.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "NAC_R77K",
@@ -32552,7 +33388,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11860.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "ANM_001K",
@@ -32560,7 +33397,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.69,
        "rub": 2769.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "XDCT0VCL0",
@@ -32568,7 +33406,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.32,
        "rub": 3132.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "XDCT0VFL0",
@@ -32576,7 +33415,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 4859.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Латунь"
       },
       {
        "sku": "XDCT0VLL0",
@@ -32584,7 +33424,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 4079.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "XNCH0PLD1",
@@ -32592,7 +33433,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 4079.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "NIV_651A",
@@ -32600,7 +33442,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 177.92,
        "rub": 15710.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "VFA_B62S",
@@ -32608,7 +33451,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 14.6,
        "rub": 1570.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "VFA_B62R",
@@ -32616,7 +33460,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 14.6,
        "rub": 1570.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "VFA_N62R",
@@ -32624,7 +33469,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.14,
        "rub": 2863.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "VFA_Z62R",
@@ -32632,7 +33478,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 30.54,
        "rub": 3216.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NGA_N41K",
@@ -32640,7 +33487,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 82.81,
        "rub": 9348.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "ADI_031K",
@@ -32648,7 +33496,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 45.65,
        "rub": 5213.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "ADI_A31K",
@@ -32656,7 +33505,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 45.65,
        "rub": 5561.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ADI_D31K",
@@ -32664,7 +33514,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5913.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Титан"
       },
       {
        "sku": "ADI_F31K",
@@ -32672,7 +33523,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5913.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_N31K",
@@ -32680,7 +33532,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 45.65,
        "rub": 5561.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "ADI_R31K",
@@ -32688,7 +33541,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5913.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "ANB_021U",
@@ -32696,7 +33550,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1744.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "ANB_N21U",
@@ -32704,7 +33559,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1922.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "NQG_051S",
@@ -32712,7 +33568,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.18,
        "rub": 4718.0,
-       "sub": "AGAWA"
+       "sub": "AGAWA",
+       "color": "Хром"
       },
       {
        "sku": "NGA_052K",
@@ -32720,7 +33577,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 147.84,
        "rub": 16284.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "NGA_051S",
@@ -32728,7 +33586,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.25,
        "rub": 4042.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "NGA_05RS",
@@ -32736,7 +33595,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.33,
        "rub": 2819.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "NGA_N51S",
@@ -32744,7 +33604,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5265.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "NGA_N5RS",
@@ -32752,7 +33613,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.26,
        "rub": 3526.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Черный"
       },
       {
        "sku": "NGA_Z41K",
@@ -32760,7 +33622,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.5,
        "rub": 12611.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NGA_D51S",
@@ -32768,7 +33631,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5675.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Титан"
       },
       {
        "sku": "NGA_R51S",
@@ -32776,7 +33640,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4383.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NCZ_N51K",
@@ -32784,7 +33649,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 23736.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Черный"
       },
       {
        "sku": "NQA_051S",
@@ -32792,7 +33658,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.26,
        "rub": 4449.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NQA_061K",
@@ -32800,7 +33667,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 22813.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NQA_D51S",
@@ -32808,7 +33676,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 6488.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NQA_D61K",
@@ -32816,7 +33685,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 27714.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NQA_N51S",
@@ -32824,7 +33694,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 6488.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "NQA_N61K",
@@ -32832,7 +33703,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 229.43,
        "rub": 26897.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "NQA_Z51K",
@@ -32840,7 +33712,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 316.61,
        "rub": 31661.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NQA_Z51S",
@@ -32848,7 +33721,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 5905.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NQA_041K",
@@ -32856,7 +33730,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 103.04,
        "rub": 8938.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NQA_D41K",
@@ -32864,7 +33739,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 161.28,
        "rub": 14245.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NQA_N41K",
@@ -32872,7 +33748,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 121.93,
        "rub": 10161.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "NQA_Z41K",
@@ -32880,7 +33757,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 135.52,
        "rub": 16284.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NQA_R41K",
@@ -32888,7 +33766,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 115.15,
        "rub": 15878.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQA_R51K",
@@ -32896,7 +33775,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 209.63,
        "rub": 24447.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQA_N51K",
@@ -32904,7 +33784,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 138.3,
        "rub": 16284.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "NQA_D51K",
@@ -32912,7 +33793,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.74,
        "rub": 22813.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "NQA_F51K",
@@ -32920,7 +33802,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.74,
        "rub": 22813.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Сталь"
       },
       {
        "sku": "NQA_051K",
@@ -32928,7 +33811,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 126.4,
        "rub": 15062.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "NQA_F41K",
@@ -32936,7 +33820,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 134.34,
        "rub": 15472.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Сталь"
       },
       {
        "sku": "NQA_R51S",
@@ -32944,7 +33829,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.0,
        "rub": 7716.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQA_F51S",
@@ -32952,7 +33838,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.0,
        "rub": 7716.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Сталь"
       },
       {
        "sku": "NQA_F61K",
@@ -32960,7 +33847,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27714.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Сталь"
       },
       {
        "sku": "NQA_R61K",
@@ -32968,7 +33856,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27714.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQA_C61K",
@@ -32976,7 +33865,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30570.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Бронза"
       },
       {
        "sku": "NGV_041K",
@@ -32984,7 +33874,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 4859.0,
-       "sub": "AVIS"
+       "sub": "AVIS",
+       "color": "Хром"
       },
       {
        "sku": "NGV_051K",
@@ -32992,7 +33883,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 6899.0,
-       "sub": "AVIS"
+       "sub": "AVIS",
+       "color": "Хром"
       },
       {
        "sku": "NGV_N41K",
@@ -33000,7 +33892,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 74.91,
        "rub": 8122.0,
-       "sub": "AVIS"
+       "sub": "AVIS",
+       "color": "Черный"
       },
       {
        "sku": "XDCA7SFA1",
@@ -33008,7 +33901,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.25,
        "rub": 6997.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "XDCA7STA1",
@@ -33016,7 +33910,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.25,
        "rub": 6997.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Титан"
       },
       {
        "sku": "XDCJ4SCS1",
@@ -33024,7 +33919,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.38,
        "rub": 5948.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Хром"
       },
       {
        "sku": "XDCJ4SFS1",
@@ -33032,7 +33928,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.13,
        "rub": 8045.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Сталь"
       },
       {
        "sku": "XDCJ4SNS1",
@@ -33040,7 +33937,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.36,
        "rub": 5948.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Черный"
       },
       {
        "sku": "XDCJ4SRS1",
@@ -33048,7 +33946,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.13,
        "rub": 8045.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ANW_071B",
@@ -33056,7 +33955,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 19.41,
        "rub": 1998.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Хром"
       },
       {
        "sku": "ANW_N71B",
@@ -33064,7 +33964,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 23.37,
        "rub": 2409.0,
-       "sub": "BIDETTA"
+       "sub": "BIDETTA",
+       "color": "Черный"
       },
       {
        "sku": "NER_041K",
@@ -33072,7 +33973,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 23.04,
        "rub": 3262.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "NER_051K",
@@ -33080,7 +33982,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 42.24,
        "rub": 6082.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Хром"
       },
       {
        "sku": "NER_N51K",
@@ -33088,7 +33991,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 121.43,
        "rub": 10156.0,
-       "sub": "BORO"
+       "sub": "BORO",
+       "color": "Черный"
       },
       {
        "sku": "NAC_000K",
@@ -33096,7 +34000,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 110.57,
        "rub": 13428.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_002K",
@@ -33104,7 +34009,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.37,
        "rub": 15472.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_003K",
@@ -33112,7 +34018,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.1,
        "rub": 18735.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_005K",
@@ -33120,7 +34027,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 102.64,
        "rub": 12611.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_006K",
@@ -33128,7 +34036,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_009K",
@@ -33136,7 +34045,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 166.03,
        "rub": 19551.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_040K",
@@ -33144,7 +34054,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.1,
        "rub": 15810.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_041K",
@@ -33152,7 +34063,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_042K",
@@ -33160,7 +34072,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.98,
        "rub": 8938.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_044K",
@@ -33168,7 +34081,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 62.99,
        "rub": 8533.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_045K",
@@ -33176,7 +34090,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.5,
        "rub": 14651.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_046K",
@@ -33184,7 +34099,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_047K",
@@ -33192,7 +34108,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_048K",
@@ -33200,7 +34117,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 9755.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_049K",
@@ -33208,7 +34126,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 126.43,
        "rub": 15472.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_052K",
@@ -33216,7 +34135,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_053K",
@@ -33224,7 +34144,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_054K",
@@ -33232,7 +34153,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 62.99,
        "rub": 7716.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_055K",
@@ -33240,7 +34162,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 62.99,
        "rub": 6299.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_056K",
@@ -33248,7 +34171,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_057K",
@@ -33256,7 +34180,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 8533.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_058K",
@@ -33264,7 +34189,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 8533.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_081K",
@@ -33272,7 +34198,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.56,
        "rub": 14651.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_082K",
@@ -33280,7 +34207,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.37,
        "rub": 11848.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_083K",
@@ -33288,7 +34216,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_084K",
@@ -33296,7 +34225,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 170.02,
        "rub": 19957.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_087K",
@@ -33304,7 +34234,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.1,
        "rub": 18735.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_095K",
@@ -33312,7 +34243,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_096K",
@@ -33320,7 +34252,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_203K",
@@ -33328,7 +34261,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 209.62,
        "rub": 24447.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_209K",
@@ -33336,7 +34270,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 209.62,
        "rub": 24447.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_600K",
@@ -33344,7 +34279,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 138.3,
        "rub": 13830.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NAC_A40K",
@@ -33352,7 +34288,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.96,
        "rub": 17396.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NAC_A51K",
@@ -33360,7 +34297,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 7092.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NAC_A81K",
@@ -33368,7 +34306,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.96,
        "rub": 17396.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NAC_D00K",
@@ -33376,7 +34315,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 253.21,
        "rub": 28937.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_D42K",
@@ -33384,7 +34324,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.5,
        "rub": 14651.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_D87K",
@@ -33392,7 +34333,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 22813.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_D81K",
@@ -33400,7 +34342,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.96,
        "rub": 18189.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_M91K",
@@ -33408,7 +34351,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 261.14,
        "rub": 29754.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Латунь"
       },
       {
        "sku": "NAC_N40K",
@@ -33416,7 +34360,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.96,
        "rub": 17396.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N42K",
@@ -33424,7 +34369,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.5,
        "rub": 14651.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N46K",
@@ -33432,7 +34378,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.37,
        "rub": 15878.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N47K",
@@ -33440,7 +34387,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 126.43,
        "rub": 15472.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N51K",
@@ -33448,7 +34396,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N53K",
@@ -33456,7 +34405,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3000.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N54K",
@@ -33464,7 +34414,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 8533.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N55K",
@@ -33472,7 +34423,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 8533.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N57K",
@@ -33480,7 +34432,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 9348.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N58K",
@@ -33488,7 +34441,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 9348.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N82K",
@@ -33496,7 +34450,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 181.89,
        "rub": 21180.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N87K",
@@ -33504,7 +34459,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 22813.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_N91K",
@@ -33512,7 +34468,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 27303.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_Z00K",
@@ -33520,7 +34477,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 277.0,
        "rub": 27700.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z42K",
@@ -33528,7 +34486,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.5,
        "rub": 11850.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z57K",
@@ -33536,7 +34495,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 8533.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z58K",
@@ -33544,7 +34504,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 7885.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z87K",
@@ -33552,7 +34513,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 21180.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z81K",
@@ -33560,7 +34522,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.96,
        "rub": 17396.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NDA_F51W",
@@ -33568,7 +34531,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NDA_R52W",
@@ -33576,7 +34540,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 62.99,
        "rub": 6899.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NDA_001W",
@@ -33584,7 +34549,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 17.79,
        "rub": 1915.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NDA_051W",
@@ -33592,7 +34558,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 15.01,
        "rub": 1628.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NDA_075W",
@@ -33600,7 +34567,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 16.63,
        "rub": 1663.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NDA_151S",
@@ -33608,7 +34576,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 23.75,
        "rub": 2374.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NDA_151W",
@@ -33616,7 +34585,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 22.94,
        "rub": 2445.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NDA_351W",
@@ -33624,7 +34594,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 25.72,
        "rub": 2649.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NDA_A51W",
@@ -33632,7 +34603,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 4449.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NDA_D51W",
@@ -33640,7 +34612,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 6488.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NDA_P51W",
@@ -33648,7 +34621,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.68,
        "rub": 3632.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Платина"
       },
       {
        "sku": "NDA_Z51W",
@@ -33656,7 +34630,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 6082.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z45K",
@@ -33664,7 +34639,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 156.8,
        "rub": 17101.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_Z02K",
@@ -33672,7 +34648,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 209.62,
        "rub": 22408.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NAC_R42K",
@@ -33680,7 +34657,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 138.3,
        "rub": 16695.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_F42K",
@@ -33688,7 +34666,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.38,
        "rub": 15878.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_F10K",
@@ -33696,7 +34675,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 138.3,
        "rub": 22002.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_N10K",
@@ -33704,7 +34684,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 142.25,
        "rub": 17512.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_R10K",
@@ -33712,7 +34693,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 150.19,
        "rub": 22408.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_R87K",
@@ -33720,7 +34702,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 205.65,
        "rub": 23635.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_D45K",
@@ -33728,7 +34711,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.11,
        "rub": 18735.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_R45K",
@@ -33736,7 +34720,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.96,
        "rub": 20368.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_F45K",
@@ -33744,7 +34729,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 162.07,
        "rub": 19140.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_R02K",
@@ -33752,7 +34738,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 179.69,
        "rub": 24447.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_F02K",
@@ -33760,7 +34747,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.49,
        "rub": 23224.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NDA_R53W",
@@ -33768,7 +34756,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.48,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NDA_F53W",
@@ -33776,7 +34765,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.48,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "ANR_F21U",
@@ -33784,7 +34774,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 9348.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_R54K",
@@ -33792,7 +34783,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 9348.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_F54K",
@@ -33800,7 +34792,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 9348.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NDA_C51W",
@@ -33808,7 +34801,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.0,
        "rub": 6899.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_N81K",
@@ -33816,7 +34810,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16603.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NDA_P81W",
@@ -33824,7 +34819,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2374.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Платина"
       },
       {
        "sku": "ANO_D21U",
@@ -33832,7 +34828,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3710.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "ANO_R21U",
@@ -33840,7 +34837,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3710.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ANO_F21U",
@@ -33848,7 +34846,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3710.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "ANO_N21U",
@@ -33856,7 +34855,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1993.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "ANO_Z21U",
@@ -33864,7 +34864,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3096.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото"
       },
       {
        "sku": "NAC_C42K",
@@ -33872,7 +34873,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16695.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_091K",
@@ -33880,7 +34882,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25264.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_D10K",
@@ -33888,7 +34891,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21591.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_D54K",
@@ -33896,7 +34900,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9348.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_202K",
@@ -33904,7 +34909,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 18329.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NAC_M45K",
@@ -33912,7 +34918,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20368.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "ANR_C21U",
@@ -33920,7 +34927,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8938.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_019K",
@@ -33928,7 +34936,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.22,
        "rub": 16949.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "NAC_01FK",
@@ -33936,7 +34945,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 177.95,
        "rub": 16407.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Хром"
       },
       {
        "sku": "NDA_D53W",
@@ -33944,7 +34954,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4449.0,
-       "sub": "Cascada"
+       "sub": "Cascada",
+       "color": "Титан"
       },
       {
        "sku": "NCD_051K",
@@ -33952,7 +34963,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 7092.0,
-       "sub": "DILL"
+       "sub": "DILL",
+       "color": "Хром"
       },
       {
        "sku": "NGF_051K",
@@ -33960,7 +34972,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 86.78,
        "rub": 10161.0,
-       "sub": "FLOCKS"
+       "sub": "FLOCKS",
+       "color": "Хром"
       },
       {
        "sku": "NQH_041K",
@@ -33968,7 +34981,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 7092.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "NQH_051S",
@@ -33976,7 +34990,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.32,
        "rub": 3132.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "NQH_A51S",
@@ -33984,7 +34999,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5112.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "XDCH2SLZ1",
@@ -33992,7 +35008,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5112.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "NGJ_N51K",
@@ -34000,7 +35017,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 86.78,
        "rub": 9471.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "NGJ_N51S",
@@ -34008,7 +35026,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.25,
        "rub": 3925.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_0561",
@@ -34016,7 +35035,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.46,
        "rub": 4897.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "NER_N41K",
@@ -34024,7 +35044,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 34.56,
        "rub": 4079.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Черный"
       },
       {
        "sku": "NBJ_051K",
@@ -34032,7 +35053,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 99.84,
        "rub": 10462.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "NBJ_051T",
@@ -34040,7 +35062,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 238.08,
        "rub": 24455.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "NBJ_05PK",
@@ -34048,7 +35071,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 46.08,
        "rub": 4608.0,
-       "sub": "JOKO"
+       "sub": "JOKO",
+       "color": "Хром"
       },
       {
        "sku": "NGK_051K",
@@ -34056,7 +35080,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9000.0,
-       "sub": "KALIA"
+       "sub": "KALIA",
+       "color": "Хром"
       },
       {
        "sku": "NBY_041K",
@@ -34064,7 +35089,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.14,
        "rub": 3145.0,
-       "sub": "LOBO"
+       "sub": "LOBO",
+       "color": "Хром"
       },
       {
        "sku": "NLU_F41K",
@@ -34072,7 +35098,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 42.24,
        "rub": 4165.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "NLU_F51K",
@@ -34080,7 +35107,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 72.96,
        "rub": 7661.0,
-       "sub": "LUPO"
+       "sub": "LUPO",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_03EK",
@@ -34088,7 +35116,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5112.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Хром"
       },
       {
        "sku": "ANO_021U",
@@ -34096,7 +35125,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 15.82,
        "rub": 1993.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ANR_021U",
@@ -34104,7 +35134,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 62.99,
        "rub": 7716.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ANR_A21U",
@@ -34112,7 +35143,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 74.91,
        "rub": 8938.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "ANR_D21U",
@@ -34120,7 +35152,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 9348.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ANR_Z21U",
@@ -34128,7 +35161,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 8533.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ANS_021U",
@@ -34136,7 +35170,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 62.99,
        "rub": 7716.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ANS_N21U",
@@ -34144,7 +35179,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 74.91,
        "rub": 8938.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "NOR_051S",
@@ -34152,7 +35188,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.32,
        "rub": 3226.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "NOR_D51S",
@@ -34160,7 +35197,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 7885.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "NOR_Z51S",
@@ -34168,7 +35206,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 7885.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "XNC16SLP1",
@@ -34176,7 +35215,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 4721.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ANR_R21U",
@@ -34184,7 +35224,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.64,
        "rub": 9348.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_D30K",
@@ -34192,7 +35233,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 162.39,
        "rub": 22813.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F30K",
@@ -34200,7 +35242,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 194.24,
        "rub": 26492.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N30K",
@@ -34208,7 +35251,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 20368.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R30K",
@@ -34216,7 +35260,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 28531.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_D41K",
@@ -34224,7 +35269,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 28120.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F41K",
@@ -34232,7 +35278,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 28120.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N41K",
@@ -34240,7 +35287,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 176.55,
        "rub": 24041.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R41K",
@@ -34248,7 +35296,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 32204.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_D81K",
@@ -34256,7 +35305,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 22002.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F81K",
@@ -34264,7 +35314,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.48,
        "rub": 23224.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N81K",
@@ -34272,7 +35323,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 19957.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R81K",
@@ -34280,7 +35332,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 187.17,
        "rub": 25264.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_D57K",
@@ -34288,7 +35341,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.72,
        "rub": 13839.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_F57K",
@@ -34296,7 +35350,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 14651.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_N57K",
@@ -34304,7 +35359,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 12611.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_R57K",
@@ -34312,7 +35368,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 116.41,
        "rub": 15878.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NAC_F00K",
@@ -34320,7 +35377,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 296.8,
        "rub": 33427.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_R00K",
@@ -34328,7 +35386,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 317.01,
        "rub": 35877.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_A30K",
@@ -34336,7 +35395,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 162.39,
        "rub": 22813.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_A41K",
@@ -34344,7 +35404,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 28120.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_A51S",
@@ -34352,7 +35413,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 84.56,
        "rub": 11389.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_A57K",
@@ -34360,7 +35422,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.72,
        "rub": 13839.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_A81K",
@@ -34368,7 +35431,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 22002.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_030K",
@@ -34376,7 +35440,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 20368.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_041K",
@@ -34384,7 +35449,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 176.55,
        "rub": 24041.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_051S",
@@ -34392,7 +35458,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.41,
        "rub": 9755.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_057K",
@@ -34400,7 +35467,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 12611.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NQS_081K",
@@ -34408,7 +35476,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 19957.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NAC_F87K",
@@ -34416,7 +35485,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 201.7,
        "rub": 23224.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_F57K",
@@ -34424,7 +35494,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 86.79,
        "rub": 10161.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NAC_D57K",
@@ -34432,7 +35503,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 9348.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NAC_R57K",
@@ -34440,7 +35512,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 90.75,
        "rub": 10572.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_F51D",
@@ -34448,7 +35521,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 144.7,
        "rub": 19140.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_R51D",
@@ -34456,7 +35530,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 20774.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_N51D",
@@ -34464,7 +35539,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 119.94,
        "rub": 16284.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_D51D",
@@ -34472,7 +35548,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 137.63,
        "rub": 18329.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_A51D",
@@ -34480,7 +35557,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 137.63,
        "rub": 18329.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_C30K",
@@ -34488,7 +35566,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 28531.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C41K",
@@ -34496,7 +35575,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 32204.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C81K",
@@ -34504,7 +35584,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 187.17,
        "rub": 25264.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C57K",
@@ -34512,7 +35593,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 116.41,
        "rub": 15878.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_C51D",
@@ -34520,7 +35602,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 176.55,
        "rub": 22813.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_C91K",
@@ -34528,7 +35611,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35877.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NAC_C54K",
@@ -34536,7 +35620,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9348.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_F80K",
@@ -34544,7 +35629,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23224.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "NQS_D80K",
@@ -34552,7 +35638,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22002.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "NQS_R80K",
@@ -34560,7 +35647,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25264.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NQS_C80K",
@@ -34568,7 +35656,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25264.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "NQS_A80K",
@@ -34576,7 +35665,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22002.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "NQS_N80K",
@@ -34584,7 +35674,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19957.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "NQS_080K",
@@ -34592,7 +35683,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19957.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "NOQ_041K",
@@ -34600,7 +35692,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 5905.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Хром"
       },
       {
        "sku": "NOQ_051S",
@@ -34608,7 +35701,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.32,
        "rub": 3226.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Хром"
       },
       {
        "sku": "XDCA5SEN1",
@@ -34616,7 +35710,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.25,
        "rub": 3925.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Белый"
       },
       {
        "sku": "XDCA5SGN1",
@@ -34624,7 +35719,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.25,
        "rub": 4859.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Черный"
       },
       {
        "sku": "NET_041K",
@@ -34632,7 +35728,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 22.38,
        "rub": 2408.0,
-       "sub": "SYMETRIO"
+       "sub": "SYMETRIO",
+       "color": "Хром"
       },
       {
        "sku": "XDCT0SCZ1",
@@ -34640,7 +35737,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.32,
        "rub": 4042.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "XDCT0SFZ1",
@@ -34648,7 +35746,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.25,
        "rub": 4859.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "XDCT0SLZ1",
@@ -34656,7 +35755,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.25,
        "rub": 4859.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "NUT_05XM",
@@ -34664,7 +35764,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 152.57,
        "rub": 18857.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Хром"
       },
       {
        "sku": "NEE_051K",
@@ -34672,7 +35773,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 40.72,
        "rub": 4192.0,
-       "sub": "VERO"
+       "sub": "VERO",
+       "color": "Хром"
       },
       {
        "sku": "NIV_451P",
@@ -34680,7 +35782,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 213.61,
        "rub": 18858.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Хром"
       }
      ]
     },
@@ -34693,7 +35796,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5561.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_0131",
@@ -34701,7 +35805,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4514.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "ZZZ_C0DD",
@@ -34709,7 +35814,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Бронза"
       },
       {
        "sku": "ADA_D111",
@@ -34717,7 +35823,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5213.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "ADA_D211",
@@ -34725,7 +35832,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.01,
        "rub": 6613.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "ADA_D421",
@@ -34733,7 +35841,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.86,
        "rub": 8013.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "ADA_D621",
@@ -34741,7 +35850,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 68.67,
        "rub": 9761.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "ADA_D711",
@@ -34749,7 +35859,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.67,
        "rub": 9761.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "ADA_D911",
@@ -34757,7 +35868,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.97,
        "rub": 6961.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Титан"
       },
       {
        "sku": "ADA_R111",
@@ -34765,7 +35877,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5213.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADA_R211",
@@ -34773,7 +35886,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.01,
        "rub": 6613.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADA_R421",
@@ -34781,7 +35895,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.86,
        "rub": 8013.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADA_R621",
@@ -34789,7 +35904,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.67,
        "rub": 9761.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADA_R711",
@@ -34797,7 +35913,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.67,
        "rub": 9761.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADA_R911",
@@ -34805,7 +35922,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.97,
        "rub": 6961.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADA_0111",
@@ -34813,7 +35931,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.23,
        "rub": 3465.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "ADA_0211",
@@ -34821,7 +35940,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 4512.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "ADA_0421",
@@ -34829,7 +35949,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.97,
        "rub": 5913.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "ADA_0621",
@@ -34837,7 +35958,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 86.78,
        "rub": 7661.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "ADA_0711",
@@ -34845,7 +35967,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.86,
        "rub": 6961.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "ADA_0911",
@@ -34853,7 +35976,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 4512.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Хром"
       },
       {
        "sku": "ADA_N111",
@@ -34861,7 +35985,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.19,
        "rub": 4512.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "ADA_N211",
@@ -34869,7 +35994,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.08,
        "rub": 5913.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "ADA_N421",
@@ -34877,7 +36003,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.93,
        "rub": 7313.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "ADA_N621",
@@ -34885,7 +36012,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 90.75,
        "rub": 9061.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "ADA_N711",
@@ -34893,7 +36021,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 90.75,
        "rub": 9061.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "ADA_N911",
@@ -34901,7 +36030,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.04,
        "rub": 6261.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_0111",
@@ -34909,7 +36039,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.35,
        "rub": 2416.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_0121",
@@ -34917,7 +36048,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.31,
        "rub": 2765.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_0211",
@@ -34925,7 +36057,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.27,
        "rub": 3113.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_0221",
@@ -34933,7 +36066,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.08,
        "rub": 4865.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_0621",
@@ -34941,7 +36075,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.04,
        "rub": 5213.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_0711",
@@ -34949,7 +36084,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.08,
        "rub": 4865.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_0911",
@@ -34957,7 +36093,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.23,
        "rub": 3465.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_N111",
@@ -34965,7 +36102,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.31,
        "rub": 2765.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_N121",
@@ -34973,7 +36111,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.27,
        "rub": 3113.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_N211",
@@ -34981,7 +36120,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.23,
        "rub": 3465.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_N221",
@@ -34989,7 +36129,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.04,
        "rub": 5213.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_N621",
@@ -34997,7 +36138,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.0,
        "rub": 5561.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_N711",
@@ -35005,7 +36147,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.04,
        "rub": 5213.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_N911",
@@ -35013,7 +36156,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.19,
        "rub": 3813.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_0421",
@@ -35021,7 +36165,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.17,
        "rub": 4165.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_N421",
@@ -35029,7 +36174,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 4512.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_0611",
@@ -35037,7 +36183,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.23,
        "rub": 5245.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_N611",
@@ -35045,7 +36192,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.19,
        "rub": 3813.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_012L",
@@ -35053,7 +36201,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 22.15,
        "rub": 1954.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_014L",
@@ -35061,7 +36210,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.59,
        "rub": 3497.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "ADJ_N12L",
@@ -35069,7 +36219,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 26.11,
        "rub": 2306.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADJ_N14L",
@@ -35077,7 +36228,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.54,
        "rub": 3844.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "ADM_A111",
@@ -35085,7 +36237,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 15.82,
        "rub": 1582.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A211",
@@ -35093,7 +36246,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 25.72,
        "rub": 2572.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A221",
@@ -35101,7 +36255,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 3961.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A231",
@@ -35109,7 +36264,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.69,
        "rub": 2769.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A411",
@@ -35117,7 +36273,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 33.65,
        "rub": 3365.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A511",
@@ -35125,7 +36282,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.41,
        "rub": 5941.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A512",
@@ -35133,7 +36291,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 3961.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A521",
@@ -35141,7 +36300,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.21,
        "rub": 7921.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A52K",
@@ -35149,7 +36309,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 190.18,
        "rub": 19018.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A531",
@@ -35157,7 +36318,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.34,
        "rub": 6734.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A541",
@@ -35165,7 +36327,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.86,
        "rub": 11886.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A54K",
@@ -35173,7 +36336,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 178.26,
        "rub": 17459.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A611",
@@ -35181,7 +36345,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.62,
        "rub": 3562.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A621",
@@ -35189,7 +36354,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.55,
        "rub": 4355.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A712",
@@ -35197,7 +36363,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.13,
        "rub": 9113.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A912",
@@ -35205,7 +36372,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.55,
        "rub": 4355.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_A922",
@@ -35213,7 +36381,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 3961.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Белый"
       },
       {
        "sku": "ADM_N111",
@@ -35221,7 +36390,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 15.82,
        "rub": 1397.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N121",
@@ -35229,7 +36399,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.69,
        "rub": 2374.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N211",
@@ -35237,7 +36408,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 25.72,
        "rub": 2204.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N221",
@@ -35245,7 +36417,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 3497.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N231",
@@ -35253,7 +36426,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 27.69,
        "rub": 2769.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N242",
@@ -35261,7 +36435,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 20258.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N411",
@@ -35269,7 +36444,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 33.65,
        "rub": 3365.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N511",
@@ -35277,7 +36453,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.41,
        "rub": 5941.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N512",
@@ -35285,7 +36462,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 3961.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N51T",
@@ -35293,7 +36471,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 20258.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N521",
@@ -35301,7 +36480,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.21,
        "rub": 7921.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N52K",
@@ -35309,7 +36489,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 190.18,
        "rub": 17459.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N531",
@@ -35317,7 +36498,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 67.34,
        "rub": 6734.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N541",
@@ -35325,7 +36507,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.86,
        "rub": 11886.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N54K",
@@ -35333,7 +36516,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 178.26,
        "rub": 17459.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N611",
@@ -35341,7 +36525,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.62,
        "rub": 3562.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N621",
@@ -35349,7 +36534,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.55,
        "rub": 4355.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N622",
@@ -35357,7 +36543,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 134.36,
        "rub": 13609.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N632",
@@ -35365,7 +36552,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 189.82,
        "rub": 18506.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N712",
@@ -35373,7 +36561,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 99.01,
        "rub": 10109.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N922",
@@ -35381,7 +36570,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.61,
        "rub": 3961.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "NHC_047B",
@@ -35389,7 +36579,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.98,
        "rub": 9154.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0111",
@@ -35397,7 +36588,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.25,
        "rub": 3813.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0121",
@@ -35405,7 +36597,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.18,
        "rub": 4512.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0211",
@@ -35413,7 +36606,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 4865.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0221",
@@ -35421,7 +36615,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 86.78,
        "rub": 8362.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0421",
@@ -35429,7 +36624,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.98,
        "rub": 6613.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0511",
@@ -35437,7 +36633,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 126.43,
        "rub": 11861.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0531",
@@ -35445,7 +36642,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 18155.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0551",
@@ -35453,7 +36651,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 74.91,
        "rub": 7313.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0621",
@@ -35461,7 +36660,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 86.78,
        "rub": 8362.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0711",
@@ -35469,7 +36669,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 7661.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0721",
@@ -35477,7 +36678,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.48,
        "rub": 11158.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0712",
@@ -35485,7 +36687,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 113.17,
        "rub": 10810.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0732",
@@ -35493,7 +36696,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 173.96,
        "rub": 16058.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0811",
@@ -35501,7 +36705,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.1,
        "rub": 14658.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0821",
@@ -35509,7 +36714,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 229.43,
        "rub": 20954.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0911",
@@ -35517,7 +36723,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 4865.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_N111",
@@ -35525,7 +36732,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 43.19,
        "rub": 4512.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N121",
@@ -35533,7 +36741,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5213.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N211",
@@ -35541,7 +36750,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.11,
        "rub": 5561.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N221",
@@ -35549,7 +36759,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.65,
        "rub": 9761.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N411",
@@ -35557,7 +36768,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 7092.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N421",
@@ -35565,7 +36777,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.92,
        "rub": 6961.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N511",
@@ -35573,7 +36786,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 142.24,
        "rub": 13609.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N531",
@@ -35581,7 +36795,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 217.55,
        "rub": 20606.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N551",
@@ -35589,7 +36804,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 86.78,
        "rub": 8710.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N621",
@@ -35597,7 +36813,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 90.77,
        "rub": 9061.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N711",
@@ -35605,7 +36822,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 90.77,
        "rub": 9061.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N712",
@@ -35613,7 +36831,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.37,
        "rub": 12558.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N721",
@@ -35621,7 +36840,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 134.34,
        "rub": 12910.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N732",
@@ -35629,7 +36849,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.75,
        "rub": 18858.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N811",
@@ -35637,7 +36858,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 185.84,
        "rub": 17459.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_N911",
@@ -35645,7 +36867,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 5913.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_R111",
@@ -35653,7 +36876,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.17,
        "rub": 4865.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R121",
@@ -35661,7 +36885,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.08,
        "rub": 5561.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R211",
@@ -35669,7 +36894,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.04,
        "rub": 5913.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R221",
@@ -35677,7 +36903,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 102.63,
        "rub": 10109.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R411",
@@ -35685,7 +36912,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 7885.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R421",
@@ -35693,7 +36921,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 74.9,
        "rub": 7661.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R511",
@@ -35701,7 +36930,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.11,
        "rub": 15358.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R531",
@@ -35709,7 +36939,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 22355.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R551",
@@ -35717,7 +36948,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 102.63,
        "rub": 10109.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R621",
@@ -35725,7 +36957,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 106.61,
        "rub": 10462.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R711",
@@ -35733,7 +36966,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 94.71,
        "rub": 9413.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R712",
@@ -35741,7 +36975,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.11,
        "rub": 15358.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R721",
@@ -35749,7 +36984,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.11,
        "rub": 15358.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R732",
@@ -35757,7 +36993,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 22706.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R811",
@@ -35765,7 +37002,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 22706.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_R911",
@@ -35773,7 +37011,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.0,
        "rub": 6613.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_N611",
@@ -35781,7 +37020,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.98,
        "rub": 6961.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "ADR_R611",
@@ -35789,7 +37029,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 8013.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_0611",
@@ -35797,7 +37038,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.04,
        "rub": 5561.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_0131",
@@ -35805,7 +37047,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 4865.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Хром"
       },
       {
        "sku": "ADR_R131",
@@ -35813,7 +37056,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.04,
        "rub": 5913.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADR_D111",
@@ -35821,7 +37065,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4865.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D121",
@@ -35829,7 +37074,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5561.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D131",
@@ -35837,7 +37083,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D211",
@@ -35845,7 +37092,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D221",
@@ -35853,7 +37101,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10109.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D531",
@@ -35861,7 +37110,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22355.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D611",
@@ -35869,7 +37119,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8013.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D621",
@@ -35877,7 +37128,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10462.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D732",
@@ -35885,7 +37137,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22706.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D421",
@@ -35893,7 +37146,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7661.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D511",
@@ -35901,7 +37155,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15358.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D551",
@@ -35909,7 +37164,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10109.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D711",
@@ -35917,7 +37173,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 9413.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D712",
@@ -35925,7 +37182,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15358.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D721",
@@ -35933,7 +37191,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15358.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D811",
@@ -35941,7 +37200,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22706.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_D911",
@@ -35949,7 +37209,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6613.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Титан"
       },
       {
        "sku": "ADR_C811",
@@ -35957,7 +37218,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22706.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_0111",
@@ -35965,7 +37227,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.02,
        "rub": 4165.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0211",
@@ -35973,7 +37236,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 52.72,
        "rub": 5913.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0511",
@@ -35981,7 +37245,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 127.01,
        "rub": 13958.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0551",
@@ -35989,7 +37254,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 123.48,
        "rub": 13609.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0531",
@@ -35997,7 +37263,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 176.55,
        "rub": 19206.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0732",
@@ -36005,7 +37272,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 26904.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0611",
@@ -36013,7 +37281,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.41,
        "rub": 8013.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0621",
@@ -36021,7 +37290,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 10109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0631",
@@ -36029,7 +37299,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 112.86,
        "rub": 12558.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0711",
@@ -36037,7 +37308,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.41,
        "rub": 8013.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0712",
@@ -36045,7 +37317,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 11861.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_0911",
@@ -36053,7 +37326,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 52.72,
        "rub": 5913.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_N111",
@@ -36061,7 +37335,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 42.11,
        "rub": 4865.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N211",
@@ -36069,7 +37344,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.8,
        "rub": 6961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N531",
@@ -36077,7 +37353,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 23403.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N511",
@@ -36085,7 +37362,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N551",
@@ -36093,7 +37371,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 134.1,
        "rub": 14658.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N732",
@@ -36101,7 +37380,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 265.0,
        "rub": 29352.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N611",
@@ -36109,7 +37389,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9413.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N621",
@@ -36117,7 +37398,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.72,
        "rub": 11158.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N631",
@@ -36125,7 +37407,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.55,
        "rub": 14310.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N711",
@@ -36133,7 +37416,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9413.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N712",
@@ -36141,7 +37425,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 119.94,
        "rub": 13262.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N812",
@@ -36149,7 +37434,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 316.61,
        "rub": 15000.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_N911",
@@ -36157,7 +37443,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.8,
        "rub": 6613.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_Z111",
@@ -36165,7 +37452,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5213.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z211",
@@ -36173,7 +37461,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 6961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z531",
@@ -36181,7 +37470,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 25155.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z511",
@@ -36189,7 +37479,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 16406.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z551",
@@ -36197,7 +37488,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 16406.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z732",
@@ -36205,7 +37497,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 32151.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z611",
@@ -36213,7 +37506,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.63,
        "rub": 9761.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z621",
@@ -36221,7 +37515,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 11158.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z631",
@@ -36229,7 +37524,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 14658.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z711",
@@ -36237,7 +37533,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 9413.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z712",
@@ -36245,7 +37542,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 14658.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z812",
@@ -36253,7 +37551,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 316.61,
        "rub": 15000.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_Z911",
@@ -36261,7 +37560,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 6961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_D111",
@@ -36269,7 +37569,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5561.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D211",
@@ -36277,7 +37578,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D511",
@@ -36285,7 +37587,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D531",
@@ -36293,7 +37596,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 27252.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D551",
@@ -36301,7 +37605,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 155.33,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D611",
@@ -36309,7 +37614,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.63,
        "rub": 10462.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D621",
@@ -36317,7 +37623,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 12210.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D631",
@@ -36325,7 +37632,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D711",
@@ -36333,7 +37641,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 10109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D712",
@@ -36341,7 +37650,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D732",
@@ -36349,7 +37659,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 34948.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_D911",
@@ -36357,7 +37668,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_R111",
@@ -36365,7 +37677,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5561.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R211",
@@ -36373,7 +37686,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R511",
@@ -36381,7 +37695,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R531",
@@ -36389,7 +37704,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 27252.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R551",
@@ -36397,7 +37713,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R611",
@@ -36405,7 +37722,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.63,
        "rub": 10462.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R621",
@@ -36413,7 +37731,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 12210.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R631",
@@ -36421,7 +37740,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R711",
@@ -36429,7 +37749,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 10109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R712",
@@ -36437,7 +37758,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R732",
@@ -36445,7 +37767,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 34948.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_R911",
@@ -36453,7 +37776,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_F111",
@@ -36461,7 +37785,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5561.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F211",
@@ -36469,7 +37794,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F511",
@@ -36477,7 +37803,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F531",
@@ -36485,7 +37812,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 27252.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F551",
@@ -36493,7 +37821,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F611",
@@ -36501,7 +37830,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.63,
        "rub": 10462.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F621",
@@ -36509,7 +37839,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 12210.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F631",
@@ -36517,7 +37848,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F711",
@@ -36525,7 +37857,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 10109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F712",
@@ -36533,7 +37866,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F732",
@@ -36541,7 +37875,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 34948.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_F911",
@@ -36549,7 +37884,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_0421",
@@ -36557,7 +37893,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.8,
        "rub": 6613.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_D421",
@@ -36565,7 +37902,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9061.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_F421",
@@ -36573,7 +37911,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9061.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_N421",
@@ -36581,7 +37920,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_R421",
@@ -36589,7 +37929,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9061.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_Z421",
@@ -36597,7 +37938,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 8710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "ADI_C111",
@@ -36605,7 +37947,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 49.18,
        "rub": 5561.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C211",
@@ -36613,7 +37956,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C421",
@@ -36621,7 +37965,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9061.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C511",
@@ -36629,7 +37974,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C531",
@@ -36637,7 +37983,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 247.31,
        "rub": 27252.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C551",
@@ -36645,7 +37992,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.86,
        "rub": 17459.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C611",
@@ -36653,7 +38001,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 91.63,
        "rub": 10462.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C621",
@@ -36661,7 +38010,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 105.79,
        "rub": 12210.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C631",
@@ -36669,7 +38019,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C711",
@@ -36677,7 +38028,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 10109.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C712",
@@ -36685,7 +38037,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C732",
@@ -36693,7 +38046,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.08,
        "rub": 34948.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C911",
@@ -36701,7 +38055,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_A111",
@@ -36709,7 +38064,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 42.11,
        "rub": 4865.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A211",
@@ -36717,7 +38073,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.8,
        "rub": 6961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A421",
@@ -36725,7 +38082,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 66.87,
        "rub": 7661.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A511",
@@ -36733,7 +38091,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.17,
        "rub": 15710.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A531",
@@ -36741,7 +38100,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 211.93,
        "rub": 23403.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A551",
@@ -36749,7 +38109,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 134.1,
        "rub": 14658.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A611",
@@ -36757,7 +38118,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9413.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A621",
@@ -36765,7 +38127,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.72,
        "rub": 11158.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A631",
@@ -36773,7 +38136,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.55,
        "rub": 14310.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A711",
@@ -36781,7 +38145,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 81.03,
        "rub": 9413.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A712",
@@ -36789,7 +38154,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 119.94,
        "rub": 13262.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A732",
@@ -36797,7 +38163,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 265.0,
        "rub": 29352.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_A911",
@@ -36805,7 +38172,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.8,
        "rub": 6613.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_054K",
@@ -36813,7 +38181,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22706.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Хром"
       },
       {
        "sku": "ADI_A54K",
@@ -36821,7 +38190,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24455.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_C54K",
@@ -36829,7 +38199,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26203.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_D54K",
@@ -36837,7 +38208,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26203.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "ADI_F54K",
@@ -36845,7 +38217,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26203.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_N54K",
@@ -36853,7 +38226,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24455.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_R54K",
@@ -36861,7 +38235,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26203.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_Z54K",
@@ -36869,7 +38244,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26203.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото"
       },
       {
        "sku": "ADT_0111",
@@ -36877,7 +38253,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.23,
        "rub": 4165.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "ADT_0211",
@@ -36885,7 +38262,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 5213.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "ADT_0621",
@@ -36893,7 +38271,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.94,
        "rub": 6961.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "ADT_0721",
@@ -36901,7 +38280,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 110.57,
        "rub": 11509.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Хром"
       },
       {
        "sku": "ADT_M111",
@@ -36909,7 +38289,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.02,
        "rub": 4865.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "ADT_M211",
@@ -36917,7 +38298,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 45.65,
        "rub": 5913.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "ADT_M621",
@@ -36925,7 +38307,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.34,
        "rub": 9761.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "ADT_M721",
@@ -36933,7 +38316,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.72,
        "rub": 13958.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Латунь"
       },
       {
        "sku": "ADT_N111",
@@ -36941,7 +38325,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 42.11,
        "rub": 4512.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "ADT_N211",
@@ -36949,7 +38334,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 52.72,
        "rub": 5561.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "ADT_N621",
@@ -36957,7 +38343,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 88.1,
        "rub": 8013.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "ADT_N721",
@@ -36965,7 +38352,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 123.48,
        "rub": 12210.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Черный"
       },
       {
        "sku": "NIV_B41F",
@@ -36973,7 +38361,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 23736.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Черный"
       },
       {
        "sku": "NIV_B41H",
@@ -36981,7 +38370,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 237.36,
        "rub": 23736.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N13K",
@@ -36989,7 +38379,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 39.2,
        "rub": 3920.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Черный"
       }
      ]
     },
@@ -37002,7 +38393,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31811.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGN_AU33",
@@ -37010,7 +38402,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20627.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGR_5U4B",
@@ -37018,7 +38411,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17186.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "CGR_AU4S",
@@ -37026,7 +38420,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17186.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGR_5U4S",
@@ -37034,7 +38429,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17186.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "CGN_AU32",
@@ -37042,7 +38438,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20627.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGR_AU6S",
@@ -37050,7 +38447,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24073.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGR_AU4B",
@@ -37058,7 +38456,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17186.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGR_5U6S",
@@ -37066,7 +38465,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24073.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "CGRD5ZPW",
@@ -37074,7 +38474,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33370.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "CGRDAZPW",
@@ -37082,7 +38483,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33370.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGND6ZPW",
@@ -37090,7 +38492,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGNDAZPW",
@@ -37098,7 +38501,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CDJD6RRS",
@@ -37106,7 +38510,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43433.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CDR_6U4S",
@@ -37114,7 +38519,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14000.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "CGA_6U3U",
@@ -37122,7 +38528,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 174.82,
        "rub": 18907.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "CGA_6U5U",
@@ -37130,7 +38537,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.14,
        "rub": 17186.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "CGA_6U4S",
@@ -37138,7 +38546,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 133.41,
        "rub": 13740.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "CGA_6U5S",
@@ -37146,7 +38555,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 133.41,
        "rub": 13740.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "CGN_6U6S",
@@ -37154,7 +38564,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14775.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "CGA_6U42",
@@ -37162,7 +38573,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13740.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "CDZ_6BPW",
@@ -37170,7 +38582,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.28,
        "rub": 34402.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Белый"
       },
       {
        "sku": "CDZ_6ZOZ",
@@ -37178,7 +38591,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 127.05,
        "rub": 13740.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Белый"
       },
       {
        "sku": "CDZ_6ZPW",
@@ -37186,7 +38600,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.78,
        "rub": 41294.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Белый"
       },
       {
        "sku": "CDZD6ZPW",
@@ -37194,7 +38609,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 51623.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Белый"
       },
       {
        "sku": "CQA_AU5S",
@@ -37202,7 +38618,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Алебастр"
       },
       {
        "sku": "CQA_AU6S",
@@ -37210,7 +38627,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Алебастр"
       },
       {
        "sku": "CQA_NU5S",
@@ -37218,7 +38636,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Черный"
       },
       {
        "sku": "CQA_NU6S",
@@ -37226,7 +38645,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Черный"
       },
       {
        "sku": "CQA_SU5S",
@@ -37234,7 +38654,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Серый"
       },
       {
        "sku": "CQA_SU6S",
@@ -37242,7 +38663,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Серый"
       },
       {
        "sku": "CQA_TU5S",
@@ -37250,7 +38672,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Антрацит"
       },
       {
        "sku": "CQA_TU6S",
@@ -37258,7 +38681,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ARNICA"
+       "sub": "ARNICA",
+       "color": "Антрацит"
       },
       {
        "sku": "CGN_6U32",
@@ -37266,7 +38690,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 166.84,
        "rub": 17186.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Белый"
       },
       {
        "sku": "CGN_6U33",
@@ -37274,7 +38699,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 166.84,
        "rub": 17186.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Белый"
       },
       {
        "sku": "CDX_6U3S",
@@ -37282,7 +38708,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 127.05,
        "rub": 13740.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Белый"
       },
       {
        "sku": "CQB_AU1S",
@@ -37290,7 +38717,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Алебастр"
       },
       {
        "sku": "CQB_AU2S",
@@ -37298,7 +38726,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Алебастр"
       },
       {
        "sku": "CQB_AU8S",
@@ -37306,7 +38735,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Алебастр"
       },
       {
        "sku": "CQB_NU1S",
@@ -37314,7 +38744,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "CQB_NU2S",
@@ -37322,7 +38753,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "CQB_NU8S",
@@ -37330,7 +38762,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "CQB_SU1S",
@@ -37338,7 +38771,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Серый"
       },
       {
        "sku": "CQB_SU2S",
@@ -37346,7 +38780,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Серый"
       },
       {
        "sku": "CQB_SU8S",
@@ -37354,7 +38789,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Серый"
       },
       {
        "sku": "CQB_TU1S",
@@ -37362,7 +38798,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Антрацит"
       },
       {
        "sku": "CQB_TU2S",
@@ -37370,7 +38807,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Антрацит"
       },
       {
        "sku": "CQB_TU8S",
@@ -37378,7 +38816,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_AU4M",
@@ -37386,7 +38825,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26825.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Алебастр"
       },
       {
        "sku": "CQR_AU5M",
@@ -37394,7 +38834,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27172.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Алебастр"
       },
       {
        "sku": "CQR_AU6M",
@@ -37402,7 +38843,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Алебастр"
       },
       {
        "sku": "CQR_NU4M",
@@ -37410,7 +38852,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26825.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "CQR_NU5M",
@@ -37418,7 +38861,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27172.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "CQR_NU6M",
@@ -37426,7 +38870,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "CQR_SU4M",
@@ -37434,7 +38879,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26825.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Серый"
       },
       {
        "sku": "CQR_SU5M",
@@ -37442,7 +38888,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27172.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Серый"
       },
       {
        "sku": "CQR_SU6M",
@@ -37450,7 +38897,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Серый"
       },
       {
        "sku": "CQR_TU4M",
@@ -37458,7 +38906,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26825.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_TU5M",
@@ -37466,7 +38915,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27172.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_TU6M",
@@ -37474,7 +38924,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_AU6S",
@@ -37482,7 +38933,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.28,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Алебастр"
       },
       {
        "sku": "CQR_NU6S",
@@ -37490,7 +38942,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.28,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CQR_SU6S",
@@ -37498,7 +38951,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.28,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "CQR_TU6S",
@@ -37506,7 +38960,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.28,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_TU4S",
@@ -37514,7 +38969,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 248.04,
        "rub": 26825.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_SU4S",
@@ -37522,7 +38978,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 248.04,
        "rub": 26825.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "CQR_AU4S",
@@ -37530,7 +38987,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 248.04,
        "rub": 26825.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Алебастр"
       },
       {
        "sku": "CQR_NU4S",
@@ -37538,7 +38996,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 248.04,
        "rub": 26825.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CQR_TU5S",
@@ -37546,7 +39005,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 251.25,
        "rub": 27172.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_SU5S",
@@ -37554,7 +39014,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 251.25,
        "rub": 27172.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "CQR_AU5S",
@@ -37562,7 +39023,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 251.25,
        "rub": 27172.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Алебастр"
       },
       {
        "sku": "CQR_NU5S",
@@ -37570,7 +39032,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 251.25,
        "rub": 27172.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CQR_SU5U",
@@ -37578,7 +39041,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 27514.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "CQR_TU5U",
@@ -37586,7 +39050,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 27514.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Антрацит"
       },
       {
        "sku": "CQR_AU5U",
@@ -37594,7 +39059,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 27514.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Алебастр"
       },
       {
        "sku": "CQR_NU5U",
@@ -37602,7 +39068,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 27514.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CQS_SU6S",
@@ -37610,7 +39077,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "CQS_TU6S",
@@ -37618,7 +39086,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Антрацит"
       },
       {
        "sku": "CQS_AU6S",
@@ -37626,7 +39095,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Алебастр"
       },
       {
        "sku": "CQS_NU6S",
@@ -37634,7 +39104,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 30961.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CDI_6U6M",
@@ -37642,7 +39113,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.91,
        "rub": 15890.0,
-       "sub": "FLOCKS"
+       "sub": "FLOCKS",
+       "color": "Белый"
       },
       {
        "sku": "CDYD6ZPW",
@@ -37650,7 +39122,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.78,
        "rub": 38180.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "CDY_6U5S",
@@ -37658,7 +39131,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 25442.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "CDJ_6U2S",
@@ -37666,7 +39140,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 95.22,
        "rub": 10298.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Белый"
       },
       {
        "sku": "CDJ_6U3S",
@@ -37674,7 +39149,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 127.05,
        "rub": 13740.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Белый"
       },
       {
        "sku": "CDJ_6U4S",
@@ -37682,7 +39158,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 127.05,
        "rub": 13740.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Белый"
       },
       {
        "sku": "CDJD6ZPW",
@@ -37690,7 +39167,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.28,
        "rub": 33028.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Белый"
       },
       {
        "sku": "CDJD6RPS",
@@ -37698,7 +39176,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.1,
        "rub": 34402.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Белый"
       },
       {
        "sku": "CDJ_6SOZ",
@@ -37706,7 +39185,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.37,
        "rub": 6853.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Белый"
       },
       {
        "sku": "CDE_6BPW",
@@ -37714,7 +39194,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.42,
        "rub": 30272.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CDE_DBPW",
@@ -37722,7 +39203,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 55068.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CDE_DSOZ",
@@ -37730,7 +39212,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 174.82,
        "rub": 18907.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CDE_DZPW",
@@ -37738,7 +39221,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 55068.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CDEDDZPW",
@@ -37746,7 +39230,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 668.37,
        "rub": 72284.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CDE_NBPW",
@@ -37754,7 +39239,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 55068.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Черный"
       },
       {
        "sku": "CDE_NSOZ",
@@ -37762,7 +39248,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 174.82,
        "rub": 18907.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Черный"
       },
       {
        "sku": "CDE_NZPW",
@@ -37770,7 +39257,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 55068.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Черный"
       },
       {
        "sku": "CDEDNZPW",
@@ -37778,7 +39266,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 669.6,
        "rub": 72284.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Черный"
       },
       {
        "sku": "CDED6ZPW",
@@ -37786,7 +39275,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 44735.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CDE_6SOZ",
@@ -37794,7 +39284,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 117.51,
        "rub": 12708.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CDE_6ZPW",
@@ -37802,7 +39293,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.1,
        "rub": 34402.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CDE_6U6S",
@@ -37810,7 +39302,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 238.5,
        "rub": 23850.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CDE_6U5S",
@@ -37818,7 +39311,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.9,
        "rub": 17186.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CBP_6WNW",
@@ -37826,7 +39320,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.53,
        "rub": 68839.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CBP_6WPW",
@@ -37834,7 +39329,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.69,
        "rub": 110168.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Белый"
       },
       {
        "sku": "CGR_6U4B",
@@ -37842,7 +39338,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 133.41,
        "rub": 13740.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "CGR_6U4S",
@@ -37850,7 +39347,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 133.41,
        "rub": 13740.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "CGRD6ZPW",
@@ -37858,7 +39356,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 255.0,
        "rub": 29925.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "CGR_6U6S",
@@ -37866,7 +39365,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 190.72,
        "rub": 20627.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "CGR_6P4W",
@@ -37874,7 +39374,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "CGR_6P2W",
@@ -37882,7 +39383,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20627.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "CGR_6P3W",
@@ -37890,7 +39392,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20627.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Белый"
       },
       {
        "sku": "CDLD6ZPW",
@@ -37898,7 +39401,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.78,
        "rub": 38180.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "CDL_6U4S",
@@ -37906,7 +39410,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 238.5,
        "rub": 23850.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "CQS_AU4S",
@@ -37914,7 +39419,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.59,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Алебастр"
       },
       {
        "sku": "CQS_NU4S",
@@ -37922,7 +39428,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.59,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "CQS_SU4S",
@@ -37930,7 +39437,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.59,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Серый"
       },
       {
        "sku": "CQS_TU4S",
@@ -37938,7 +39446,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.59,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CQS_AU4B",
@@ -37946,7 +39455,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.58,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "CQS_NU4B",
@@ -37954,7 +39464,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.58,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "CQS_SU4B",
@@ -37962,7 +39473,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.58,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Серый"
       },
       {
        "sku": "CQS_TU4B",
@@ -37970,7 +39482,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.58,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CQS_AU6U",
@@ -37978,7 +39491,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.43,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "CQS_NU6U",
@@ -37986,7 +39500,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.43,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "CQS_SU6U",
@@ -37994,7 +39509,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.43,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Серый"
       },
       {
        "sku": "CQS_TU6U",
@@ -38002,7 +39518,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.43,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CQS_5U6B",
@@ -38010,7 +39527,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бежевый"
       },
       {
        "sku": "CQS_TU6B",
@@ -38018,7 +39536,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Антрацит"
       },
       {
        "sku": "CQS_SU6B",
@@ -38026,7 +39545,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Серый"
       },
       {
        "sku": "CQS_NU6B",
@@ -38034,7 +39554,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "CQS_AU6B",
@@ -38042,7 +39563,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Алебастр"
       },
       {
        "sku": "CQS_5U4B",
@@ -38050,7 +39572,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бежевый"
       },
       {
        "sku": "CQS_5U4S",
@@ -38058,7 +39581,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бежевый"
       },
       {
        "sku": "CQS_5U6S",
@@ -38066,7 +39590,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бежевый"
       },
       {
        "sku": "CSID6ZPW",
@@ -38074,7 +39599,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 216433.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "CSSD6ZPW",
@@ -38082,7 +39608,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 180352.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "CGS_6U4B",
@@ -38090,7 +39617,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 133.41,
        "rub": 13740.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Белый"
       },
       {
        "sku": "CGS_6U4S",
@@ -38098,7 +39626,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 133.41,
        "rub": 13740.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Белый"
       },
       {
        "sku": "CGS_6U5S",
@@ -38106,7 +39635,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 166.84,
        "rub": 17186.0,
-       "sub": "SQUARE"
+       "sub": "SQUARE",
+       "color": "Белый"
       },
       {
        "sku": "CDT_6U4S",
@@ -38114,7 +39644,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 184.36,
        "rub": 19942.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Белый"
       },
       {
        "sku": "CDT_6U5S",
@@ -38122,7 +39653,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 190.73,
        "rub": 20627.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Белый"
       },
       {
        "sku": "CDT_6U6S",
@@ -38130,7 +39662,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.59,
        "rub": 24073.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Белый"
       },
       {
        "sku": "CDT_6U5U",
@@ -38138,7 +39671,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 206.66,
        "rub": 22352.0,
-       "sub": "TEMISTO"
+       "sub": "TEMISTO",
+       "color": "Белый"
       },
       {
        "sku": "CDS_6U6S",
@@ -38146,7 +39680,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.28,
        "rub": 28627.0,
-       "sub": "TESS"
+       "sub": "TESS",
+       "color": "Белый"
       },
       {
        "sku": "CDS_DU6S",
@@ -38154,7 +39689,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.78,
        "rub": 38180.0,
-       "sub": "TESS"
+       "sub": "TESS",
+       "color": "Антрацит"
       },
       {
        "sku": "CDS_NU6S",
@@ -38162,7 +39698,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.78,
        "rub": 38180.0,
-       "sub": "TESS"
+       "sub": "TESS",
+       "color": "Черный"
       },
       {
        "sku": "CTU_6U8M",
@@ -38170,7 +39707,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.58,
        "rub": 24073.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Белый"
       },
       {
        "sku": "CTU_6U8W",
@@ -38178,7 +39716,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.43,
        "rub": 27514.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Белый"
       },
       {
        "sku": "CTU_6U6M",
@@ -38186,7 +39725,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 127.05,
        "rub": 13740.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Белый"
       },
       {
        "sku": "CTU_6U6W",
@@ -38194,7 +39734,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.9,
        "rub": 17186.0,
-       "sub": "TUBO"
+       "sub": "TUBO",
+       "color": "Белый"
       },
       {
        "sku": "CDV_6U6W",
@@ -38202,7 +39743,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 190.73,
        "rub": 20627.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Белый"
       },
       {
        "sku": "CDVD6WPW",
@@ -38210,7 +39752,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 58510.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Белый"
       }
      ]
     },
@@ -38223,7 +39766,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44504.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "CST_F59P",
@@ -38231,7 +39775,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32495.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "CST_WC01",
@@ -38239,7 +39784,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 26999.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "CST_051P",
@@ -38247,7 +39793,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.48,
        "rub": 8574.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "CST_A51P",
@@ -38255,7 +39802,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.61,
        "rub": 12362.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "CST_N51P",
@@ -38263,7 +39811,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 101.61,
        "rub": 12362.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "CST_Z51P",
@@ -38271,7 +39820,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.24,
        "rub": 15890.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "CST_D51P",
@@ -38279,7 +39829,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 141.24,
        "rub": 17186.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Титан"
       },
       {
        "sku": "XCTS0MUS0",
@@ -38287,7 +39838,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 11.3,
        "rub": 1374.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "CST_X50Z",
@@ -38295,7 +39847,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 375.91,
        "rub": 37591.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "CST_R51P",
@@ -38303,7 +39856,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 383.0,
        "rub": 48181.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "CST_F51P",
@@ -38311,7 +39865,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 306.0,
        "rub": 48181.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Сталь"
       },
       {
        "sku": "CST_BI01",
@@ -38319,7 +39874,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "-"
+       "sub": "-",
+       "color": ""
       },
       {
        "sku": "CDZA6ZPW",
@@ -38327,7 +39883,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 859.43,
        "rub": 92947.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Белый"
       },
       {
        "sku": "CDZN6ZPW",
@@ -38335,7 +39892,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 859.43,
        "rub": 92947.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Черный"
       },
       {
        "sku": "CDZS6ZPW",
@@ -38343,7 +39901,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 827.61,
        "rub": 89505.0,
-       "sub": "ANEMON"
+       "sub": "ANEMON",
+       "color": "Хром"
       },
       {
        "sku": "CDYA6ZPW",
@@ -38351,7 +39910,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 763.9,
        "rub": 76391.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "CDYN6ZPW",
@@ -38359,7 +39919,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 763.9,
        "rub": 76391.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Черный"
       },
       {
        "sku": "CDYS6ZPW",
@@ -38367,7 +39928,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 732.06,
        "rub": 73207.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Хром"
       },
       {
        "sku": "CDYT6ZPW",
@@ -38375,7 +39937,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 763.9,
        "rub": 76391.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Титан"
       },
       {
        "sku": "CDYZ6ZPW",
@@ -38383,7 +39946,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 795.75,
        "rub": 79575.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "CDJA6ZPW",
@@ -38391,7 +39955,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.69,
        "rub": 67465.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Белый"
       },
       {
        "sku": "CDJS6ZPW",
@@ -38399,7 +39964,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.69,
        "rub": 67465.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Хром"
       },
       {
        "sku": "CDJN6ZPW",
@@ -38407,7 +39973,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.69,
        "rub": 67465.0,
-       "sub": "JASMIN"
+       "sub": "JASMIN",
+       "color": "Черный"
       },
       {
        "sku": "CDEN6ZPW",
@@ -38415,7 +39982,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 795.75,
        "rub": 86060.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Черный"
       },
       {
        "sku": "CDES6ZPW",
@@ -38423,7 +39991,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 763.92,
        "rub": 82618.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Хром"
       },
       {
        "sku": "CDEZ6ZPW",
@@ -38431,7 +40000,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 827.61,
        "rub": 82760.0,
-       "sub": "PEONIA"
+       "sub": "PEONIA",
+       "color": "Золото"
       }
      ]
     },
@@ -38444,7 +40014,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32111.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "KOS_C07D",
@@ -38452,7 +40023,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33671.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "KOS_C08D",
@@ -38460,7 +40032,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35144.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "KOS_C09D",
@@ -38468,7 +40041,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36971.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "KOS_C10D",
@@ -38476,7 +40050,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38352.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "NHC_D29D",
@@ -38484,7 +40059,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8456.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "NHC_F29D",
@@ -38492,7 +40068,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8456.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "NHC_R29D",
@@ -38500,7 +40077,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8456.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_CZL1",
@@ -38508,7 +40086,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32112.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "AGI_CZP1",
@@ -38516,7 +40095,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32112.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "KOS_006D",
@@ -38524,7 +40104,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.21,
        "rub": 18335.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "KOS_007D",
@@ -38532,7 +40113,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 163.88,
        "rub": 18948.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "KOS_008D",
@@ -38540,7 +40122,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.54,
        "rub": 19561.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "KOS_009D",
@@ -38548,7 +40131,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 180.87,
        "rub": 20785.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "KOS_010D",
@@ -38556,7 +40140,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 186.53,
        "rub": 21398.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "KOS_N06D",
@@ -38564,7 +40149,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.54,
        "rub": 19561.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KOS_N07D",
@@ -38572,7 +40158,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 180.87,
        "rub": 20785.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KOS_N08D",
@@ -38580,7 +40167,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 186.53,
        "rub": 21398.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KOS_N09D",
@@ -38588,7 +40176,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 197.86,
        "rub": 22623.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KOS_N10D",
@@ -38596,7 +40185,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 203.52,
        "rub": 23233.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KXYY9936",
@@ -38604,7 +40194,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 19.56,
        "rub": 2115.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Серый"
       },
       {
        "sku": "KOS_R06D",
@@ -38612,7 +40203,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 238.2,
        "rub": 31500.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_R07D",
@@ -38620,7 +40212,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 263.87,
        "rub": 33030.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_R08D",
@@ -38628,7 +40221,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 289.52,
        "rub": 34560.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_R09D",
@@ -38636,7 +40230,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 320.86,
        "rub": 36089.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_R10D",
@@ -38644,7 +40239,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 345.52,
        "rub": 37623.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_001C",
@@ -38652,7 +40248,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 42.81,
        "rub": 4257.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "KOS_001D",
@@ -38660,7 +40257,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 71.77,
        "rub": 7621.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Хром"
       },
       {
        "sku": "KYY_R10B",
@@ -38668,7 +40266,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.29,
        "rub": 9154.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_R01C",
@@ -38676,7 +40275,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5479.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_N01C",
@@ -38684,7 +40284,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4866.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KOS_R01D",
@@ -38692,7 +40293,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10683.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото матовое"
       },
       {
        "sku": "KOS_N01D",
@@ -38700,7 +40302,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8846.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KXY_991W",
@@ -38708,7 +40311,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3500.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "NHC_010C",
@@ -38716,7 +40320,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4449.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "NHC_010A",
@@ -38724,7 +40329,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.68,
        "rub": 3669.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_010B",
@@ -38732,7 +40338,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 31.68,
        "rub": 3669.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_011A",
@@ -38740,7 +40347,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 33.65,
        "rub": 3365.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_011B",
@@ -38748,7 +40356,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 33.65,
        "rub": 5265.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_029C",
@@ -38756,7 +40365,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 90.77,
        "rub": 10161.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_031I",
@@ -38764,7 +40374,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.18,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_031K",
@@ -38772,7 +40383,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 8938.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_032K",
@@ -38780,7 +40392,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 90.77,
        "rub": 10161.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_633K",
@@ -38788,7 +40401,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 26.93,
        "rub": 3383.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NHC_A31K",
@@ -38796,7 +40410,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 106.58,
        "rub": 12611.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NHC_B10A",
@@ -38804,7 +40419,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.18,
        "rub": 4449.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NHC_B10B",
@@ -38812,7 +40428,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.18,
        "rub": 4449.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NHC_B11A",
@@ -38820,7 +40437,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.18,
        "rub": 4718.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NHC_B11B",
@@ -38828,7 +40446,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 47.18,
        "rub": 4718.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NHC_B31K",
@@ -38836,7 +40455,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 106.58,
        "rub": 12611.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NHC_C10U",
@@ -38844,7 +40464,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 51.12,
        "rub": 6082.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Белый"
       },
       {
        "sku": "NHC_D10U",
@@ -38852,7 +40473,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.11,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NHC_D31K",
@@ -38860,7 +40482,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 106.58,
        "rub": 12611.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Титан"
       },
       {
        "sku": "NHC_M10U",
@@ -38868,7 +40491,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Бронза"
       },
       {
        "sku": "NHC_M31K",
@@ -38876,7 +40500,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 110.57,
        "rub": 13017.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Бронза"
       },
       {
        "sku": "NHC_Z10U",
@@ -38884,7 +40509,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 5136.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NHC_Z31K",
@@ -38892,7 +40518,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 110.57,
        "rub": 12206.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "NHC_F10U",
@@ -38900,7 +40527,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 55.11,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NHC_R10U",
@@ -38908,7 +40536,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 59.05,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NHC_R31K",
@@ -38916,7 +40545,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.5,
        "rub": 13839.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Золото матовое"
       },
       {
        "sku": "NHC_F31K",
@@ -38924,7 +40554,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 110.57,
        "rub": 13017.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Сталь"
       },
       {
        "sku": "NHC_010U",
@@ -38932,7 +40563,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 33.65,
        "rub": 3872.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_N10U",
@@ -38940,7 +40572,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 35.29,
        "rub": 4449.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Черный"
       },
       {
        "sku": "NHC_CC0U",
@@ -38948,7 +40581,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 45.92,
        "rub": 5675.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Бронза"
       },
       {
        "sku": "NHC_C31K",
@@ -38956,7 +40590,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.48,
        "rub": 13839.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Бронза"
       },
       {
        "sku": "NHC_029D",
@@ -38964,7 +40599,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5561.0,
-       "sub": "CASCADA"
+       "sub": "CASCADA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_A12A",
@@ -38972,7 +40608,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6488.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Алебастр"
       },
       {
        "sku": "NHC_N12A",
@@ -38980,7 +40617,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6488.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "NHC_S12A",
@@ -38988,7 +40626,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6488.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "NHC_T12A",
@@ -38996,7 +40635,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6488.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Антрацит"
       },
       {
        "sku": "NHC_057B",
@@ -39004,7 +40644,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 45.0,
        "rub": 5787.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "NHC_A57B",
@@ -39012,7 +40653,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 53.5,
        "rub": 7011.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "NHC_C57B",
@@ -39020,7 +40662,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 73.3,
        "rub": 9154.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "NHC_D57B",
@@ -39028,7 +40671,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 73.3,
        "rub": 9154.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "NHC_F57B",
@@ -39036,7 +40680,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 73.3,
        "rub": 9154.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "NHC_N57B",
@@ -39044,7 +40689,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 53.5,
        "rub": 7011.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "NHC_R57B",
@@ -39052,7 +40698,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 73.3,
        "rub": 9154.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KYY_F10B",
@@ -39060,7 +40707,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 70.48,
        "rub": 9154.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Сталь"
       }
      ]
     },
@@ -39073,7 +40721,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 75727.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "CKS_R36A",
@@ -39081,7 +40730,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 75727.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "CKS_036A",
@@ -39089,7 +40739,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "CKS_D36A",
@@ -39097,7 +40748,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 75727.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "CKC_N60A",
@@ -39105,7 +40757,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.1,
        "rub": 34402.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CKC_N90A",
@@ -39113,7 +40766,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 44735.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CKC_N20A",
@@ -39121,7 +40775,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 206.68,
        "rub": 22352.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CKC_N30A",
@@ -39129,7 +40784,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 222.59,
        "rub": 24073.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CBL_A20B",
@@ -39137,7 +40793,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 107.97,
        "rub": 11676.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Белый"
       },
       {
        "sku": "CBL_A30B",
@@ -39145,7 +40802,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.91,
        "rub": 17186.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Белый"
       },
       {
        "sku": "CBL_N20B",
@@ -39153,7 +40811,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 107.97,
        "rub": 11676.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CBL_N30B",
@@ -39161,7 +40820,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.91,
        "rub": 17186.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "CBL_S20B",
@@ -39169,7 +40829,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 107.97,
        "rub": 11676.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Цемент"
       },
       {
        "sku": "CBL_S30B",
@@ -39177,7 +40838,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 158.91,
        "rub": 17186.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Цемент"
       },
       {
        "sku": "CST_X50B",
@@ -39185,7 +40847,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "ADM_N801",
@@ -39193,7 +40856,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 174.82,
        "rub": 19206.0,
-       "sub": "MOKKO"
+       "sub": "MOKKO",
+       "color": "Черный"
       },
       {
        "sku": "SDI_6B61",
@@ -39201,7 +40865,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.69,
        "rub": 61951.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "SDI_6B81",
@@ -39209,7 +40874,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.53,
        "rub": 65398.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "SDI_6SL1",
@@ -39217,7 +40883,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 41294.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "SDI_NB61",
@@ -39225,7 +40892,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.69,
        "rub": 61951.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "SDI_NB81",
@@ -39233,7 +40901,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.53,
        "rub": 65398.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "SDI_NSL1",
@@ -39241,7 +40910,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 41294.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "STU_6U61",
@@ -39249,7 +40919,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.84,
        "rub": 58510.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "STU_6U81",
@@ -39257,7 +40928,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.53,
        "rub": 65398.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "STU_NU61",
@@ -39265,7 +40937,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.84,
        "rub": 58510.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "STU_NU81",
@@ -39273,7 +40946,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.53,
        "rub": 65398.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "SDI_KB61",
@@ -39281,7 +40955,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61951.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": ""
       },
       {
        "sku": "SDI_KB81",
@@ -39289,7 +40964,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": ""
       },
       {
        "sku": "SDI_KSL1",
@@ -39297,7 +40973,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": ""
       },
       {
        "sku": "STU_KU61",
@@ -39305,7 +40982,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58510.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": ""
       },
       {
        "sku": "STU_KU81",
@@ -39313,7 +40991,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": ""
       },
       {
        "sku": "ADR_N831",
@@ -39321,7 +41000,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 155.7,
        "rub": 18506.0,
-       "sub": "ROUND"
+       "sub": "ROUND",
+       "color": "Черный"
       },
       {
        "sku": "CKS_N36A",
@@ -39329,7 +41009,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.78,
        "rub": 44735.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "CKS_F36A",
@@ -39337,7 +41018,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.56,
        "rub": 75727.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "ADI_E841",
@@ -39345,7 +41027,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 130.55,
        "rub": 12213.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": ""
       },
       {
        "sku": "ADI_R851",
@@ -39353,7 +41036,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 219.0,
        "rub": 22315.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "ADI_D851",
@@ -39361,7 +41045,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 219.0,
        "rub": 22315.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "ADI_A851",
@@ -39369,7 +41054,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20477.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "ADI_N851",
@@ -39377,7 +41063,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20477.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       }
      ]
     },
@@ -39390,7 +41077,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 80.64,
        "rub": 7316.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "KYY_D10B",
@@ -39398,7 +41086,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.65,
        "rub": 9154.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Титан"
       },
       {
        "sku": "KYY_N10B",
@@ -39406,7 +41095,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 78.85,
        "rub": 7316.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KYY_Z10B",
@@ -39414,7 +41104,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 98.83,
        "rub": 8237.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "KZG_N28W",
@@ -39422,7 +41113,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 118.5,
        "rub": 9763.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "KDU_015W",
@@ -39430,7 +41122,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1782.87,
        "rub": 172154.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "KDU_017W",
@@ -39438,7 +41131,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1910.27,
        "rub": 185929.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "KDU_016W",
@@ -39446,7 +41140,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1559.99,
        "rub": 179042.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Белый"
       },
       {
        "sku": "KDA_015W",
@@ -39454,7 +41149,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1528.15,
        "rub": 147689.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Белый"
       },
       {
        "sku": "KDA_017W",
@@ -39462,7 +41158,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1591.82,
        "rub": 153840.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Белый"
       },
       {
        "sku": "KDA_016W",
@@ -39470,7 +41167,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1559.99,
        "rub": 153840.0,
-       "sub": "ARNIKA"
+       "sub": "ARNIKA",
+       "color": "Белый"
       },
       {
        "sku": "KDH_016W",
@@ -39478,7 +41176,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1910.27,
        "rub": 149367.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "KDH_017W",
@@ -39486,7 +41185,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 2005.78,
        "rub": 160994.0,
-       "sub": "HIACYNT"
+       "sub": "HIACYNT",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_014W",
@@ -39494,7 +41194,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 270.35,
        "rub": 29240.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_015W",
@@ -39502,7 +41203,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 30961.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_016W",
@@ -39510,7 +41212,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 302.19,
        "rub": 32681.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_017W",
@@ -39518,7 +41221,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.11,
        "rub": 34402.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_018W",
@@ -39526,7 +41230,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 349.96,
        "rub": 37847.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_015L",
@@ -39534,7 +41239,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1528.15,
        "rub": 147689.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_015P",
@@ -39542,7 +41248,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1528.15,
        "rub": 147689.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_015W",
@@ -39550,7 +41257,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1528.15,
        "rub": 147689.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_016L",
@@ -39558,7 +41266,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1559.97,
        "rub": 150764.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_016P",
@@ -39566,7 +41275,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1559.97,
        "rub": 150764.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_016W",
@@ -39574,7 +41284,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1559.97,
        "rub": 150764.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_014L",
@@ -39582,7 +41293,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1496.3,
        "rub": 172154.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_014P",
@@ -39590,7 +41302,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1496.3,
        "rub": 172154.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_017L",
@@ -39598,7 +41311,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1591.81,
        "rub": 153840.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_017P",
@@ -39606,7 +41320,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1591.81,
        "rub": 153840.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KDS_017W",
@@ -39614,7 +41329,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 1591.82,
        "rub": 153840.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       }
      ]
     },
@@ -39627,7 +41343,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 47733.0,
-       "sub": "ABELLA"
+       "sub": "ABELLA",
+       "color": "Хром"
       },
       {
        "sku": "KGA_072P",
@@ -39635,7 +41352,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 288.0,
        "rub": 30961.0,
-       "sub": "ALPINIA"
+       "sub": "ALPINIA",
+       "color": "Хром"
       },
       {
        "sku": "KQB_0088P",
@@ -39643,7 +41361,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61951.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "KQB_0099P",
@@ -39651,7 +41370,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Хром"
       },
       {
        "sku": "KQB_D088P",
@@ -39659,7 +41379,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61951.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "KQB_D099P",
@@ -39667,7 +41388,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Титан"
       },
       {
        "sku": "KQB_N088P",
@@ -39675,7 +41397,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61951.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "KQB_N099P",
@@ -39683,7 +41406,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "BLUR"
+       "sub": "BLUR",
+       "color": "Черный"
       },
       {
        "sku": "KQR_N41B",
@@ -39691,7 +41415,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 397.73,
        "rub": 49159.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "KQR_N43B",
@@ -39699,7 +41424,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 496.44,
        "rub": 61360.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "KQR_N44B",
@@ -39707,7 +41433,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 483.7,
        "rub": 59785.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "KQR_N45B",
@@ -39715,7 +41442,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 429.56,
        "rub": 53092.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "KQR_N46B",
@@ -39723,7 +41451,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 423.18,
        "rub": 52305.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Черный"
       },
       {
        "sku": "KQR_S41B",
@@ -39731,7 +41460,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 397.73,
        "rub": 49159.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "KQR_S43B",
@@ -39739,7 +41469,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 496.44,
        "rub": 61360.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "KQR_S44B",
@@ -39747,7 +41478,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 483.7,
        "rub": 59785.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "KQR_S45B",
@@ -39755,7 +41487,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 429.56,
        "rub": 53092.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "KQR_S46B",
@@ -39763,7 +41496,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 423.18,
        "rub": 52305.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Серый"
       },
       {
        "sku": "KQR_T43B",
@@ -39771,7 +41505,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 496.44,
        "rub": 49643.0,
-       "sub": "CORREO"
+       "sub": "CORREO",
+       "color": "Антрацит"
       },
       {
        "sku": "KTD_041B",
@@ -39779,7 +41514,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 248.04,
        "rub": 26825.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KTD_041O",
@@ -39787,7 +41523,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 82.48,
        "rub": 8920.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KTD_042B",
@@ -39795,7 +41532,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 238.5,
        "rub": 25794.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KTD_042O",
@@ -39803,7 +41541,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 82.48,
        "rub": 8920.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KTU_031B",
@@ -39811,7 +41550,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 213.02,
        "rub": 23037.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KTU_031O",
@@ -39819,7 +41559,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.28,
        "rub": 8574.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KTU_032B",
@@ -39827,7 +41568,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 206.68,
        "rub": 22352.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KTU_032O",
@@ -39835,7 +41577,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.28,
        "rub": 8574.0,
-       "sub": "DEEP"
+       "sub": "DEEP",
+       "color": "Белый"
       },
       {
        "sku": "KYC_0088P",
@@ -39843,7 +41586,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Хром"
       },
       {
        "sku": "KYC_0089P",
@@ -39851,7 +41595,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Хром"
       },
       {
        "sku": "KYC_0099P",
@@ -39859,7 +41604,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Хром"
       },
       {
        "sku": "KYC_D088P",
@@ -39867,7 +41613,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Титан"
       },
       {
        "sku": "KYC_D089P",
@@ -39875,7 +41622,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Титан"
       },
       {
        "sku": "KYC_D099P",
@@ -39883,7 +41631,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Титан"
       },
       {
        "sku": "KYC_N088P",
@@ -39891,7 +41640,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Черный"
       },
       {
        "sku": "KYC_N089P",
@@ -39899,7 +41649,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Черный"
       },
       {
        "sku": "KYC_N099P",
@@ -39907,7 +41658,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Черный"
       },
       {
        "sku": "KYP_0088P",
@@ -39915,7 +41667,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Хром"
       },
       {
        "sku": "KYP_0099P",
@@ -39923,7 +41676,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Хром"
       },
       {
        "sku": "KYP_D088P",
@@ -39931,7 +41685,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Титан"
       },
       {
        "sku": "KYP_D099P",
@@ -39939,7 +41694,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Титан"
       },
       {
        "sku": "KYP_N088P",
@@ -39947,7 +41703,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Черный"
       },
       {
        "sku": "KYP_N099P",
@@ -39955,7 +41712,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "FUNKIA"
+       "sub": "FUNKIA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N72P",
@@ -39963,7 +41721,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24073.0,
-       "sub": "Jasmin"
+       "sub": "Jasmin",
+       "color": "Черный"
       },
       {
        "sku": "KTS_000X",
@@ -39971,7 +41730,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 63.36,
        "rub": 5832.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_030P",
@@ -39979,7 +41739,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 46865.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_031P",
@@ -39987,7 +41748,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.01,
        "rub": 49796.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_032P",
@@ -39995,7 +41757,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.87,
        "rub": 52725.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_034P",
@@ -40003,7 +41766,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 576.0,
        "rub": 52725.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_037P",
@@ -40011,7 +41775,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 445.47,
        "rub": 41005.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_038P",
@@ -40019,7 +41784,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 445.47,
        "rub": 41005.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_039P",
@@ -40027,7 +41793,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_N00X",
@@ -40035,7 +41802,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 76.11,
        "rub": 7004.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_N30P",
@@ -40043,7 +41811,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.01,
        "rub": 49796.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_N31P",
@@ -40051,7 +41820,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.87,
        "rub": 52725.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_N32P",
@@ -40059,7 +41829,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.7,
        "rub": 55656.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_N37P",
@@ -40067,7 +41838,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_N38P",
@@ -40075,7 +41847,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_N39P",
@@ -40083,7 +41856,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 46865.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSX041P",
@@ -40091,7 +41865,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.7,
        "rub": 55656.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSX042P",
@@ -40099,7 +41874,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.87,
        "rub": 52725.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSX043P",
@@ -40107,7 +41883,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.56,
        "rub": 58587.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSX047P",
@@ -40115,7 +41892,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.01,
        "rub": 49796.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSXN41P",
@@ -40123,7 +41901,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.56,
        "rub": 58587.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSXN42P",
@@ -40131,7 +41910,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.7,
        "rub": 55656.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSXN43P",
@@ -40139,7 +41919,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 668.38,
        "rub": 61520.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSXN47P",
@@ -40147,7 +41928,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.87,
        "rub": 52725.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "XKC00PN02",
@@ -40155,7 +41937,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 82.48,
        "rub": 7592.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "XKC00PC02",
@@ -40163,7 +41946,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 79.28,
        "rub": 7297.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_N11X",
@@ -40171,7 +41955,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 10.8,
        "rub": 849.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_N34P",
@@ -40179,7 +41964,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.8,
        "rub": 55656.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSUN42P",
@@ -40187,7 +41973,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.4,
        "rub": 52725.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSUN41P",
@@ -40195,7 +41982,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.7,
        "rub": 55656.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSUN43P",
@@ -40203,7 +41991,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 636.56,
        "rub": 58587.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_0P1X",
@@ -40211,7 +42000,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 64.8,
        "rub": 5832.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP010P",
@@ -40219,7 +42009,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 669.6,
        "rub": 61520.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP011P",
@@ -40227,7 +42018,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 684.0,
        "rub": 62983.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP012P",
@@ -40235,7 +42027,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 702.0,
        "rub": 64451.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP013P",
@@ -40243,7 +42036,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 716.14,
        "rub": 65915.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP014P",
@@ -40251,7 +42045,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 730.8,
        "rub": 67380.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP015P",
@@ -40259,7 +42054,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 747.98,
        "rub": 68847.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP016P",
@@ -40267,7 +42063,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 763.2,
        "rub": 70311.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP017P",
@@ -40275,7 +42072,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 779.83,
        "rub": 71779.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSP018P",
@@ -40283,7 +42081,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 795.75,
        "rub": 73242.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_NP1X",
@@ -40291,7 +42090,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 64.8,
        "rub": 5832.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN10P",
@@ -40299,7 +42099,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 702.0,
        "rub": 64451.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN11P",
@@ -40307,7 +42108,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 716.4,
        "rub": 65915.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN12P",
@@ -40315,7 +42117,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 730.8,
        "rub": 67380.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN13P",
@@ -40323,7 +42126,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 747.98,
        "rub": 68847.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN14P",
@@ -40331,7 +42135,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 763.2,
        "rub": 70311.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN15P",
@@ -40339,7 +42144,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 779.83,
        "rub": 71779.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN16P",
@@ -40347,7 +42153,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 795.6,
        "rub": 73242.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN17P",
@@ -40355,7 +42162,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 811.67,
        "rub": 74707.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSPN18P",
@@ -40363,7 +42171,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 827.59,
        "rub": 76175.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_011X",
@@ -40371,7 +42180,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 9.24,
        "rub": 849.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_083P",
@@ -40379,7 +42189,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": -327.04,
        "rub": 26350.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSX072P",
@@ -40387,7 +42198,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 254.43,
        "rub": 23419.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSU041P",
@@ -40395,7 +42207,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.84,
        "rub": 52725.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSU042P",
@@ -40403,7 +42216,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.02,
        "rub": 49796.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSU043P",
@@ -40411,7 +42225,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 604.69,
        "rub": 55656.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSU045P",
@@ -40419,7 +42234,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 668.37,
        "rub": 61520.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSW041P",
@@ -40427,7 +42243,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.17,
        "rub": 46865.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSW042P",
@@ -40435,7 +42252,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSW047P",
@@ -40443,7 +42261,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 445.49,
        "rub": 41005.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSW046P",
@@ -40451,7 +42270,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 38074.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSW045P",
@@ -40459,7 +42279,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 383.4,
        "rub": 35142.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTSUN45P",
@@ -40467,7 +42288,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 700.22,
        "rub": 64451.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSWN41P",
@@ -40475,7 +42297,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.02,
        "rub": 49796.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSWN42P",
@@ -40483,7 +42306,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 267.32,
        "rub": 46865.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSWN47P",
@@ -40491,7 +42315,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSWN46P",
@@ -40499,7 +42324,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 547.95,
        "rub": 41005.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTSWN45P",
@@ -40507,7 +42333,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 38074.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTS_085P",
@@ -40515,7 +42342,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 349.96,
        "rub": 32210.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_086P",
@@ -40523,7 +42351,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.8,
        "rub": 35142.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Хром"
       },
       {
        "sku": "KTS_N83P",
@@ -40531,7 +42360,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29279.0,
-       "sub": "KERRIA PLUS"
+       "sub": "KERRIA PLUS",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_030R",
@@ -40539,7 +42369,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_032R",
@@ -40547,7 +42378,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_039R",
@@ -40555,7 +42387,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 445.47,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_N30R",
@@ -40563,7 +42396,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.19,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N32R",
@@ -40571,7 +42405,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.01,
        "rub": 49796.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N39R",
@@ -40579,7 +42414,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_073R",
@@ -40587,7 +42423,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.81,
        "rub": 41294.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_N73R",
@@ -40595,7 +42432,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 381.81,
        "rub": 41294.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_D73R",
@@ -40603,7 +42441,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 44735.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_F73R",
@@ -40611,7 +42450,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 413.64,
        "rub": 44735.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_R73R",
@@ -40619,7 +42459,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 445.49,
        "rub": 48181.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_Z73R",
@@ -40627,7 +42468,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 445.49,
        "rub": 44548.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "KTJ_R30R",
@@ -40635,7 +42477,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.02,
        "rub": 49796.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R32R",
@@ -40643,7 +42486,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.02,
        "rub": 52725.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_D30R",
@@ -40651,7 +42495,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.02,
        "rub": 49796.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D32R",
@@ -40659,7 +42504,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.84,
        "rub": 52725.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_R39P",
@@ -40667,7 +42513,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.11,
        "rub": 29279.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R39R",
@@ -40675,7 +42522,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.17,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R38P",
@@ -40683,7 +42531,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 26350.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_038P",
@@ -40691,7 +42540,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 26350.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_039P",
@@ -40699,7 +42549,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.11,
        "rub": 29279.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_D39R",
@@ -40707,7 +42558,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.17,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D38P",
@@ -40715,7 +42567,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 26350.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D39P",
@@ -40723,7 +42576,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.11,
        "rub": 29279.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_N38P",
@@ -40731,7 +42585,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 26350.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N39P",
@@ -40739,7 +42594,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.11,
        "rub": 29279.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_F30R",
@@ -40747,7 +42603,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.02,
        "rub": 49796.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F32R",
@@ -40755,7 +42612,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 572.84,
        "rub": 52725.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F38P",
@@ -40763,7 +42621,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 26350.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F39P",
@@ -40771,7 +42630,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.11,
        "rub": 29279.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F39R",
@@ -40779,7 +42639,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.17,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_A30R",
@@ -40787,7 +42648,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 509.17,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A32R",
@@ -40795,7 +42657,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 541.02,
        "rub": 49796.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A38P",
@@ -40803,7 +42666,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 286.27,
        "rub": 26350.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A39P",
@@ -40811,7 +42675,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 318.11,
        "rub": 29279.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A39R",
@@ -40819,7 +42684,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 477.33,
        "rub": 43934.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_000X",
@@ -40827,7 +42693,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4661.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_030P",
@@ -40835,7 +42702,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32210.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_031P",
@@ -40843,7 +42711,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38074.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_032P",
@@ -40851,7 +42720,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_034R",
@@ -40859,7 +42729,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52725.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_037P",
@@ -40867,7 +42738,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23419.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_038R",
@@ -40875,7 +42747,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_A00X",
@@ -40883,7 +42756,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4661.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A30P",
@@ -40891,7 +42765,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32210.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A31P",
@@ -40899,7 +42774,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38074.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A32P",
@@ -40907,7 +42783,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A34R",
@@ -40915,7 +42792,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55656.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_A38R",
@@ -40923,7 +42801,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43934.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_D00X",
@@ -40931,7 +42810,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4661.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D30P",
@@ -40939,7 +42819,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32210.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D31P",
@@ -40947,7 +42828,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38074.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D32P",
@@ -40955,7 +42837,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D34R",
@@ -40963,7 +42846,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58587.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_D38R",
@@ -40971,7 +42855,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_N00X",
@@ -40979,7 +42864,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4661.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N30P",
@@ -40987,7 +42873,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32210.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N31P",
@@ -40995,7 +42882,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38074.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N32P",
@@ -41003,7 +42891,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N34R",
@@ -41011,7 +42900,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55656.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_N38R",
@@ -41019,7 +42909,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43934.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_R00X",
@@ -41027,7 +42918,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4661.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R30P",
@@ -41035,7 +42927,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32210.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R31P",
@@ -41043,7 +42936,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38074.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R32P",
@@ -41051,7 +42945,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R34R",
@@ -41059,7 +42954,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58587.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_R38R",
@@ -41067,7 +42963,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_F00X",
@@ -41075,7 +42972,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4661.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F30P",
@@ -41083,7 +42981,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32210.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F31P",
@@ -41091,7 +42990,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38074.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F32P",
@@ -41099,7 +42999,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F34R",
@@ -41107,7 +43008,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58587.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_F38R",
@@ -41115,7 +43017,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_Z30P",
@@ -41123,7 +43026,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34995.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото"
       },
       {
        "sku": "KTJ_Z31P",
@@ -41131,7 +43035,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41364.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото"
       },
       {
        "sku": "KTJ_Z32P",
@@ -41139,7 +43044,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44548.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото"
       },
       {
        "sku": "KTJ_A37P",
@@ -41147,7 +43053,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23419.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_D37P",
@@ -41155,7 +43062,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23419.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Титан"
       },
       {
        "sku": "KTJ_F37P",
@@ -41163,7 +43071,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23419.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Сталь"
       },
       {
        "sku": "KTJ_N37P",
@@ -41171,7 +43080,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23419.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Черный"
       },
       {
        "sku": "KTJ_R37P",
@@ -41179,7 +43089,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23419.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Золото матовое"
       },
       {
        "sku": "KTJ_C38R",
@@ -41187,7 +43098,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C39R",
@@ -41195,7 +43107,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46865.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C30R",
@@ -41203,7 +43116,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 49796.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C32R",
@@ -41211,7 +43125,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52725.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C34R",
@@ -41219,7 +43134,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58587.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C37P",
@@ -41227,7 +43143,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23419.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C38P",
@@ -41235,7 +43152,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26350.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C39P",
@@ -41243,7 +43161,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29279.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C30P",
@@ -41251,7 +43170,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32210.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C31P",
@@ -41259,7 +43179,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38074.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_C32P",
@@ -41267,7 +43188,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41005.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Бронза"
       },
       {
        "sku": "KTJ_081B",
@@ -41275,7 +43197,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23574.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_082B",
@@ -41283,7 +43206,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22791.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_083B",
@@ -41291,7 +43215,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32624.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_084B",
@@ -41299,7 +43224,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31053.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_085B",
@@ -41307,7 +43233,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27512.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_086B",
@@ -41315,7 +43242,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25936.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_087B",
@@ -41323,7 +43251,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31445.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_088B",
@@ -41331,7 +43260,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29870.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_089B",
@@ -41339,7 +43269,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23574.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_093B",
@@ -41347,7 +43278,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20627.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KTJ_094B",
@@ -41355,7 +43287,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19942.0,
-       "sub": "PRIZMA"
+       "sub": "PRIZMA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00709B",
@@ -41363,7 +43296,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00710B",
@@ -41371,7 +43305,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00712B",
@@ -41379,7 +43314,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00808B",
@@ -41387,7 +43323,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00809B",
@@ -41395,7 +43332,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 49901.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00810B",
@@ -41403,7 +43341,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00812B",
@@ -41411,7 +43350,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00814B",
@@ -41419,7 +43359,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 56789.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00816B",
@@ -41427,7 +43368,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61951.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00817B",
@@ -41435,7 +43377,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00909B",
@@ -41443,7 +43386,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00910B",
@@ -41451,7 +43395,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00911B",
@@ -41459,7 +43404,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00912B",
@@ -41467,7 +43413,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00913B",
@@ -41475,7 +43422,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58510.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00914B",
@@ -41483,7 +43431,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61951.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00916B",
@@ -41491,7 +43440,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA00918B",
@@ -41499,7 +43449,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 75727.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA01010B",
@@ -41507,7 +43458,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA01012B",
@@ -41515,7 +43467,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA01013B",
@@ -41523,7 +43476,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSKA01018B",
@@ -41531,7 +43485,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 82618.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "KSPA00909B",
@@ -41539,7 +43494,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       }
      ]
     },
@@ -41552,7 +43508,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 12.87,
        "rub": 1397.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ZZZ_000B",
@@ -41560,7 +43517,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 14.56,
        "rub": 1570.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ZZZ_000F",
@@ -41568,7 +43526,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 11.17,
        "rub": 1223.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ZZZ_000G",
@@ -41576,7 +43535,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 12.87,
        "rub": 1397.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ZZZ_000I",
@@ -41584,7 +43544,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 12.87,
        "rub": 1397.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ZZZ_000K",
@@ -41592,7 +43553,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 12.87,
        "rub": 1287.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ZZZ_000P",
@@ -41600,7 +43562,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 15.01,
        "rub": 1501.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Белый"
       },
       {
        "sku": "ZZZ_020I",
@@ -41608,7 +43571,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 13.25,
        "rub": 1397.0,
-       "sub": "-"
+       "sub": "-",
+       "color": ""
       },
       {
        "sku": "ZZZ_000R",
@@ -41616,7 +43580,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1397.0,
-       "sub": "-"
+       "sub": "-",
+       "color": ""
       },
       {
        "sku": "ZZZ_000H",
@@ -41624,7 +43589,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 589.0,
-       "sub": "-"
+       "sub": "-",
+       "color": ""
       },
       {
        "sku": "ZZZ_000M",
@@ -41632,7 +43598,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1713.0,
-       "sub": "-"
+       "sub": "-",
+       "color": ""
       }
      ]
     },
@@ -41645,7 +43612,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10298.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "CGR_6SOZ",
@@ -41653,7 +43621,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10298.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGR_ASOZ",
@@ -41661,7 +43630,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10298.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGN_6SOZ",
@@ -41669,7 +43639,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10298.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "CGN_ASOZ",
@@ -41677,7 +43648,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10298.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "NIV_A51B",
@@ -41685,7 +43657,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 169.49,
        "rub": 17459.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Белый"
       },
       {
        "sku": "NIV_N51B",
@@ -41693,7 +43666,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": 179.69,
        "rub": 18506.0,
-       "sub": "VITAL"
+       "sub": "VITAL",
+       "color": "Черный"
       }
      ]
     },
@@ -41706,7 +43680,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 110171.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "AGI_CG41E",
@@ -41714,7 +43689,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 122416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "AGI_DG41E",
@@ -41722,7 +43698,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 122416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "AGI_FG41E",
@@ -41730,7 +43707,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 122416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_NG41E",
@@ -41738,7 +43716,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 110171.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "AGI_RG41E",
@@ -41746,7 +43725,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 122416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_D401",
@@ -41754,7 +43734,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "AGI_D601",
@@ -41762,7 +43743,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "AGI_DG31",
@@ -41770,7 +43752,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 82619.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "AGI_DG41",
@@ -41778,7 +43761,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 88742.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "AGI_DG51",
@@ -41786,7 +43770,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 91805.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "AGI_DZL1",
@@ -41794,7 +43779,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22928.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "AGI_DZP1",
@@ -41802,7 +43788,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22928.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Титан"
       },
       {
        "sku": "AGI_A401",
@@ -41810,7 +43797,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "AGI_A601",
@@ -41818,7 +43806,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "AGI_AG31",
@@ -41826,7 +43815,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61190.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "AGI_AG41",
@@ -41834,7 +43824,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 73438.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "AGI_AG51",
@@ -41842,7 +43833,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 86599.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "AGI_AZL1",
@@ -41850,7 +43842,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "AGI_AZP1",
@@ -41858,7 +43851,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Белый"
       },
       {
        "sku": "AGI_F401",
@@ -41866,7 +43860,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_F601",
@@ -41874,7 +43869,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_FG31",
@@ -41882,7 +43878,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 82619.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_FG41",
@@ -41890,7 +43887,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 88742.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_FG51",
@@ -41898,7 +43896,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 91805.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_FZL1",
@@ -41906,7 +43905,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32112.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_FZP1",
@@ -41914,7 +43914,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32112.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Сталь"
       },
       {
        "sku": "AGI_N401",
@@ -41922,7 +43923,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24457.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "AGI_N601",
@@ -41930,7 +43932,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24457.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "AGI_NG31",
@@ -41938,7 +43941,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 61190.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "AGI_NG41",
@@ -41946,7 +43950,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 73438.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "AGI_NG51",
@@ -41954,7 +43959,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 86599.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "AGI_NZL1",
@@ -41962,7 +43968,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "AGI_NZP1",
@@ -41970,7 +43977,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21398.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Черный"
       },
       {
        "sku": "AGI_R401",
@@ -41978,7 +43986,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_R601",
@@ -41986,7 +43995,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_RG31",
@@ -41994,7 +44004,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 82619.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_RG41",
@@ -42002,7 +44013,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 88742.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_RG51",
@@ -42010,7 +44022,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 91805.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_RZL1",
@@ -42018,7 +44031,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32112.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_RZP1",
@@ -42026,7 +44040,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32112.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Золото матовое"
       },
       {
        "sku": "AGI_CG31",
@@ -42034,7 +44049,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 82619.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "AGI_CG41",
@@ -42042,7 +44058,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 88742.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "AGI_CG51",
@@ -42050,7 +44067,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 91805.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "AGI_C401",
@@ -42058,7 +44076,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       },
       {
        "sku": "AGI_C601",
@@ -42066,7 +44085,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27521.0,
-       "sub": "SILIA"
+       "sub": "SILIA",
+       "color": "Бронза"
       }
      ]
     },
@@ -42079,7 +44099,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 526.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "BEZ_122L",
@@ -42087,7 +44108,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3006.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "KTJ_C73R",
@@ -42095,7 +44117,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C31K",
@@ -42103,7 +44126,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "ADI_C851",
@@ -42111,7 +44135,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22315.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "ADJ_0641",
@@ -42119,7 +44144,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6961.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "NAC_M57K",
@@ -42127,7 +44153,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10572.0,
-       "sub": ""
+       "sub": "",
+       "color": "Латунь"
       }
      ]
     }
@@ -42146,7 +44173,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23384.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "ZRS_7803",
@@ -42154,7 +44182,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23384.0,
-       "sub": ""
+       "sub": "",
+       "color": "Песок"
       },
       {
        "sku": "ZRS_A803",
@@ -42162,7 +44191,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23384.0,
-       "sub": ""
+       "sub": "",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRS_G803",
@@ -42170,7 +44200,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23372.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "ZRS_N803",
@@ -42178,7 +44209,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23372.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZRS_S803",
@@ -42186,7 +44218,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23384.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "ZRS_T803",
@@ -42194,7 +44227,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23372.0,
-       "sub": ""
+       "sub": "",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQA_G10F",
@@ -42202,7 +44236,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "ZQA_S10F",
@@ -42210,7 +44245,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "ZQA_T10F",
@@ -42218,7 +44254,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38416.0,
-       "sub": ""
+       "sub": "",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRC_710A",
@@ -42226,7 +44263,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29582.0,
-       "sub": ""
+       "sub": "",
+       "color": "Песок"
       },
       {
        "sku": "ZPO_010C",
@@ -42234,7 +44272,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "ZQJ_211L",
@@ -42242,7 +44281,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_211P",
@@ -42250,7 +44290,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_511L",
@@ -42258,7 +44299,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQJ_511P",
@@ -42266,7 +44308,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQJ_711L",
@@ -42274,7 +44317,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Песок"
       },
       {
        "sku": "ZQJ_711P",
@@ -42282,7 +44326,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Песок"
       },
       {
        "sku": "ZQJ_A11L",
@@ -42290,7 +44335,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQJ_A11P",
@@ -42298,7 +44344,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQJ_G11L",
@@ -42306,7 +44353,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_G11P",
@@ -42314,7 +44362,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_N11L",
@@ -42322,7 +44371,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZQJ_N11P",
@@ -42330,7 +44380,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZQJ_S11L",
@@ -42338,7 +44389,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "ZQJ_S11P",
@@ -42346,7 +44398,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "ZQJ_T11L",
@@ -42354,7 +44407,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQJ_T11P",
@@ -42362,7 +44416,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": ""
+       "sub": "",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRM_0103",
@@ -42370,7 +44425,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58510.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "ZRM_010A",
@@ -42378,7 +44434,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58510.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "ZRM_010B",
@@ -42386,7 +44443,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "ZRM_0113",
@@ -42394,7 +44452,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "ZZH_011K",
@@ -42402,7 +44461,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3497.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Сталь"
       },
       {
        "sku": "ZQN_2103",
@@ -42410,7 +44470,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_7103",
@@ -42418,7 +44479,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Песок"
       },
       {
        "sku": "ZQN_5103",
@@ -42426,7 +44488,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQN_A103",
@@ -42434,7 +44497,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQN_G103",
@@ -42442,7 +44506,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_N103",
@@ -42450,7 +44515,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Черный"
       },
       {
        "sku": "ZQN_S103",
@@ -42458,7 +44524,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Серый"
       },
       {
        "sku": "ZQN_T103",
@@ -42466,7 +44533,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQN_2113",
@@ -42474,7 +44542,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_5113",
@@ -42482,7 +44551,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQN_7113",
@@ -42490,7 +44560,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Песок"
       },
       {
        "sku": "ZQN_A113",
@@ -42498,7 +44569,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQN_G113",
@@ -42506,7 +44578,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_N113",
@@ -42514,7 +44587,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Черный"
       },
       {
        "sku": "ZQN_S113",
@@ -42522,7 +44596,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Серый"
       },
       {
        "sku": "ZQN_T113",
@@ -42530,7 +44605,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQN_211A",
@@ -42538,7 +44614,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_511A",
@@ -42546,7 +44623,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQN_711A",
@@ -42554,7 +44632,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Песок"
       },
       {
        "sku": "ZQN_A11A",
@@ -42562,7 +44641,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQN_G11A",
@@ -42570,7 +44650,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_N11A",
@@ -42578,7 +44659,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Черный"
       },
       {
        "sku": "ZQN_S11A",
@@ -42586,7 +44668,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Серый"
       },
       {
        "sku": "ZQN_T11A",
@@ -42594,7 +44677,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQN_2213",
@@ -42602,7 +44686,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_5213",
@@ -42610,7 +44695,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQN_7213",
@@ -42618,7 +44704,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Песок"
       },
       {
        "sku": "ZQN_A213",
@@ -42626,7 +44713,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQN_G213",
@@ -42634,7 +44722,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_N213",
@@ -42642,7 +44731,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Черный"
       },
       {
        "sku": "ZQN_S213",
@@ -42650,7 +44740,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Серый"
       },
       {
        "sku": "ZQN_T213",
@@ -42658,7 +44749,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQN_2513",
@@ -42666,7 +44758,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_5513",
@@ -42674,7 +44767,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQN_7513",
@@ -42682,7 +44776,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Песок"
       },
       {
        "sku": "ZQN_A513",
@@ -42690,7 +44785,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 39568.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQN_G513",
@@ -42698,7 +44794,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 39568.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Графит"
       },
       {
        "sku": "ZQN_N513",
@@ -42706,7 +44803,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 39568.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Черный"
       },
       {
        "sku": "ZQN_S513",
@@ -42714,7 +44812,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Серый"
       },
       {
        "sku": "ZQN_T513",
@@ -42722,7 +44821,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "ANDANTE"
+       "sub": "ANDANTE",
+       "color": "Антрацит"
       },
       {
        "sku": "ZZZ_A0DD",
@@ -42730,7 +44830,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Белый"
       },
       {
        "sku": "ZQA_A10B",
@@ -42738,7 +44839,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQA_G10B",
@@ -42746,7 +44848,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Графит"
       },
       {
        "sku": "ZQA_N10B",
@@ -42754,7 +44857,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Черный"
       },
       {
        "sku": "ZQA_S10B",
@@ -42762,7 +44866,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Серый"
       },
       {
        "sku": "ZQA_T10B",
@@ -42770,7 +44875,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 37847.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQA_A10C",
@@ -42778,7 +44884,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 42668.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQA_G10C",
@@ -42786,7 +44893,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 42668.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Графит"
       },
       {
        "sku": "ZQA_N10C",
@@ -42794,7 +44902,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 42668.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Черный"
       },
       {
        "sku": "ZQA_S10C",
@@ -42802,7 +44911,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 42668.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Серый"
       },
       {
        "sku": "ZQA_T10C",
@@ -42810,7 +44920,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 42668.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQA_A10D",
@@ -42818,7 +44929,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQA_G10D",
@@ -42826,7 +44938,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Графит"
       },
       {
        "sku": "ZQA_N10D",
@@ -42834,7 +44947,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Черный"
       },
       {
        "sku": "ZQA_S10D",
@@ -42842,7 +44956,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Серый"
       },
       {
        "sku": "ZQA_T10D",
@@ -42850,7 +44965,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53344.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQA_A10A",
@@ -42858,7 +44974,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQA_G10A",
@@ -42866,7 +44983,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Графит"
       },
       {
        "sku": "ZQA_N10A",
@@ -42874,7 +44992,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Черный"
       },
       {
        "sku": "ZQA_S10A",
@@ -42882,7 +45001,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Серый"
       },
       {
        "sku": "ZQA_T10A",
@@ -42890,7 +45010,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "CORDA"
+       "sub": "CORDA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRC_2103",
@@ -42898,7 +45019,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20627.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRC_210A",
@@ -42906,7 +45028,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29582.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRC_2113",
@@ -42914,7 +45037,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21663.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRC_211A",
@@ -42922,7 +45046,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRC_2513",
@@ -42930,7 +45055,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRCA2113",
@@ -42938,7 +45064,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRCB2103",
@@ -42946,7 +45073,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRCB2113",
@@ -42954,7 +45082,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRCC2113",
@@ -42962,7 +45091,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32681.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Графит"
       },
       {
        "sku": "ZRC_S103",
@@ -42970,7 +45100,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20627.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Серый"
       },
       {
        "sku": "ZRC_S10A",
@@ -42978,7 +45109,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29582.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Серый"
       },
       {
        "sku": "ZRC_S113",
@@ -42986,7 +45118,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21663.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Серый"
       },
       {
        "sku": "ZRC_S11A",
@@ -42994,7 +45127,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Серый"
       },
       {
        "sku": "ZRC_S513",
@@ -43002,7 +45136,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "CORIO"
+       "sub": "CORIO",
+       "color": "Серый"
       },
       {
        "sku": "ZPE_010A",
@@ -43010,7 +45145,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EGERIA"
+       "sub": "EGERIA",
+       "color": "Сталь"
       },
       {
        "sku": "ZPE_010B",
@@ -43018,7 +45154,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EGERIA"
+       "sub": "EGERIA",
+       "color": "Сталь"
       },
       {
        "sku": "ZPE_010D",
@@ -43026,7 +45163,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "EGERIA"
+       "sub": "EGERIA",
+       "color": "Сталь"
       },
       {
        "sku": "ZPE_050C",
@@ -43034,7 +45172,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "EGERIA"
+       "sub": "EGERIA",
+       "color": "Сталь"
       },
       {
        "sku": "ZYK_0100",
@@ -43042,7 +45181,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15464.0,
-       "sub": "EGERIA"
+       "sub": "EGERIA",
+       "color": "Сатин"
       },
       {
        "sku": "ZYK_010B",
@@ -43050,7 +45190,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17186.0,
-       "sub": "EGERIA"
+       "sub": "EGERIA",
+       "color": "Сатин"
       },
       {
        "sku": "ZYK_010A",
@@ -43058,7 +45199,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14775.0,
-       "sub": "EGERIA"
+       "sub": "EGERIA",
+       "color": "Сатин"
       },
       {
        "sku": "ZQE_A103",
@@ -43066,7 +45208,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43357.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A104",
@@ -43074,7 +45217,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38190.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A11B",
@@ -43082,7 +45226,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A113",
@@ -43090,7 +45235,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 45078.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A203",
@@ -43098,7 +45244,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53690.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A20B",
@@ -43106,7 +45253,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52794.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A503",
@@ -43114,7 +45262,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A513",
@@ -43122,7 +45271,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 47779.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_A713",
@@ -43130,7 +45280,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_G103",
@@ -43138,7 +45289,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43357.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G104",
@@ -43146,7 +45298,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38190.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G11B",
@@ -43154,7 +45307,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G113",
@@ -43162,7 +45316,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 45078.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G203",
@@ -43170,7 +45325,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53690.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G20B",
@@ -43178,7 +45334,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52794.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G503",
@@ -43186,7 +45343,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G513",
@@ -43194,7 +45352,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 47779.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_G713",
@@ -43202,7 +45361,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_N103",
@@ -43210,7 +45370,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43357.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N104",
@@ -43218,7 +45379,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38190.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N11B",
@@ -43226,7 +45388,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N113",
@@ -43234,7 +45397,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 45078.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N203",
@@ -43242,7 +45406,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53690.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N20B",
@@ -43250,7 +45415,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52794.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N503",
@@ -43258,7 +45424,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N513",
@@ -43266,7 +45433,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 47779.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_N713",
@@ -43274,7 +45442,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_S103",
@@ -43282,7 +45451,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43357.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_S104",
@@ -43290,7 +45460,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38190.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_S11B",
@@ -43298,7 +45469,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_S113",
@@ -43306,7 +45478,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 45078.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_S203",
@@ -43314,7 +45487,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53690.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_S503",
@@ -43322,7 +45496,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_S513",
@@ -43330,7 +45505,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 47779.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_S713",
@@ -43338,7 +45514,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQE_T103",
@@ -43346,7 +45523,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 43357.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T104",
@@ -43354,7 +45532,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 38190.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T11B",
@@ -43362,7 +45541,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T113",
@@ -43370,7 +45550,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 45078.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T203",
@@ -43378,7 +45559,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 53690.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T20B",
@@ -43386,7 +45568,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 52794.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T503",
@@ -43394,7 +45577,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T513",
@@ -43402,7 +45586,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 47779.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_T713",
@@ -43410,7 +45595,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48523.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQE_A10K",
@@ -43418,7 +45604,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQE_G10K",
@@ -43426,7 +45613,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Графит"
       },
       {
        "sku": "ZQE_N10K",
@@ -43434,7 +45622,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Черный"
       },
       {
        "sku": "ZQE_S10K",
@@ -43442,7 +45631,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "ERIDAN"
+       "sub": "ERIDAN",
+       "color": "Серый"
       },
       {
        "sku": "ZQJ_2103",
@@ -43450,7 +45640,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_2113",
@@ -43458,7 +45649,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_211A",
@@ -43466,7 +45658,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_5103",
@@ -43474,7 +45667,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQJ_5113",
@@ -43482,7 +45676,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQJ_511A",
@@ -43490,7 +45685,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQJ_G103",
@@ -43498,7 +45694,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_G113",
@@ -43506,7 +45703,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_G11A",
@@ -43514,7 +45712,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_N103",
@@ -43522,7 +45721,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Черный"
       },
       {
        "sku": "ZQJ_N113",
@@ -43530,7 +45730,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Черный"
       },
       {
        "sku": "ZQJ_N11A",
@@ -43538,7 +45739,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Черный"
       },
       {
        "sku": "ZQJ_S103",
@@ -43546,7 +45748,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Серый"
       },
       {
        "sku": "ZQJ_S113",
@@ -43554,7 +45757,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Серый"
       },
       {
        "sku": "ZQJ_S11A",
@@ -43562,7 +45766,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Серый"
       },
       {
        "sku": "ZQJ_T103",
@@ -43570,7 +45775,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQJ_T113",
@@ -43578,7 +45784,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQJ_T11A",
@@ -43586,7 +45793,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27514.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQJ_A103",
@@ -43594,7 +45802,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_A113",
@@ -43602,7 +45811,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZQJ_A11A",
@@ -43610,7 +45820,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29240.0,
-       "sub": "EVORA"
+       "sub": "EVORA",
+       "color": "Графит"
       },
       {
        "sku": "ZYT_211A",
@@ -43618,7 +45829,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10298.0,
-       "sub": "GARDEN"
+       "sub": "GARDEN",
+       "color": "Графит"
       },
       {
        "sku": "ZYT_310B",
@@ -43626,7 +45838,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17186.0,
-       "sub": "GARDEN"
+       "sub": "GARDEN",
+       "color": "Серый"
       },
       {
        "sku": "ZYT_311A",
@@ -43634,7 +45847,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10298.0,
-       "sub": "GARDEN"
+       "sub": "GARDEN",
+       "color": "Серый"
       },
       {
        "sku": "ZCU_610A",
@@ -43642,7 +45856,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32681.0,
-       "sub": "LUMI"
+       "sub": "LUMI",
+       "color": "Белый"
       },
       {
        "sku": "ZCU_610B",
@@ -43650,7 +45865,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 36127.0,
-       "sub": "LUMI"
+       "sub": "LUMI",
+       "color": "Белый"
       },
       {
        "sku": "ZCU_610C",
@@ -43658,7 +45874,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "LUMI"
+       "sub": "LUMI",
+       "color": "Белый"
       },
       {
        "sku": "ZCU_610D",
@@ -43666,7 +45883,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 58510.0,
-       "sub": "LUMI"
+       "sub": "LUMI",
+       "color": "Белый"
       },
       {
        "sku": "ZCU_6503",
@@ -43674,7 +45892,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 65398.0,
-       "sub": "LUMI"
+       "sub": "LUMI",
+       "color": "Белый"
       },
       {
        "sku": "ZRM_A103",
@@ -43682,7 +45901,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRM_A113",
@@ -43690,7 +45910,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRM_A11A",
@@ -43698,7 +45919,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRM_A503",
@@ -43706,7 +45928,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRM_A213",
@@ -43714,7 +45937,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 72284.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRM_G103",
@@ -43722,7 +45946,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Графит"
       },
       {
        "sku": "ZRM_G113",
@@ -43730,7 +45955,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Графит"
       },
       {
        "sku": "ZRM_G11A",
@@ -43738,7 +45964,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Графит"
       },
       {
        "sku": "ZRM_G503",
@@ -43746,7 +45973,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Графит"
       },
       {
        "sku": "ZRM_G213",
@@ -43754,7 +45982,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 72284.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Графит"
       },
       {
        "sku": "ZRM_N103",
@@ -43762,7 +45991,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZRM_N113",
@@ -43770,7 +46000,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZRM_N11A",
@@ -43778,7 +46009,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZRM_N503",
@@ -43786,7 +46018,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZRM_N213",
@@ -43794,7 +46027,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 72284.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZRM_S103",
@@ -43802,7 +46036,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Серый"
       },
       {
        "sku": "ZRM_S113",
@@ -43810,7 +46045,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Серый"
       },
       {
        "sku": "ZRM_S11A",
@@ -43818,7 +46054,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Серый"
       },
       {
        "sku": "ZRM_S503",
@@ -43826,7 +46063,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Серый"
       },
       {
        "sku": "ZRM_S213",
@@ -43834,7 +46072,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 72284.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Серый"
       },
       {
        "sku": "ZRM_T103",
@@ -43842,7 +46081,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRM_T113",
@@ -43850,7 +46090,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRM_T11A",
@@ -43858,7 +46099,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRM_T503",
@@ -43866,7 +46108,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRM_T213",
@@ -43874,7 +46117,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 72284.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRM_A10A",
@@ -43882,7 +46126,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRM_A10B",
@@ -43890,7 +46135,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 79172.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Алебастр"
       },
       {
        "sku": "ZRM_G10A",
@@ -43898,7 +46144,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Графит"
       },
       {
        "sku": "ZRM_G10B",
@@ -43906,7 +46153,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 79172.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Графит"
       },
       {
        "sku": "ZRM_N10A",
@@ -43914,7 +46162,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZRM_N10B",
@@ -43922,7 +46171,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 79172.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZRM_S10A",
@@ -43930,7 +46180,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Серый"
       },
       {
        "sku": "ZRM_S10B",
@@ -43938,7 +46189,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 79172.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Серый"
       },
       {
        "sku": "ZRM_T10A",
@@ -43946,7 +46198,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Антрацит"
       },
       {
        "sku": "ZRM_T10B",
@@ -43954,7 +46207,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 79172.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Антрацит"
       },
       {
        "sku": "ZKM_A103",
@@ -43962,7 +46216,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Алебастр"
       },
       {
        "sku": "ZKM_G103",
@@ -43970,7 +46225,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Графит"
       },
       {
        "sku": "ZKM_N103",
@@ -43978,7 +46234,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "ZKM_S103",
@@ -43986,7 +46243,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Серый"
       },
       {
        "sku": "ZKM_T103",
@@ -43994,7 +46252,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Антрацит"
       },
       {
        "sku": "ZKM_A11A",
@@ -44002,7 +46261,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Алебастр"
       },
       {
        "sku": "ZKM_G11A",
@@ -44010,7 +46270,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Графит"
       },
       {
        "sku": "ZKM_N11A",
@@ -44018,7 +46279,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "ZKM_S11A",
@@ -44026,7 +46288,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Серый"
       },
       {
        "sku": "ZKM_T11A",
@@ -44034,7 +46297,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46802.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Антрацит"
       },
       {
        "sku": "ZKM_A113",
@@ -44042,7 +46306,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 50934.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Алебастр"
       },
       {
        "sku": "ZKM_G113",
@@ -44050,7 +46315,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 50934.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Графит"
       },
       {
        "sku": "ZKM_N113",
@@ -44058,7 +46324,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 50934.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "ZKM_S113",
@@ -44066,7 +46333,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 50934.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Серый"
       },
       {
        "sku": "ZKM_T113",
@@ -44074,7 +46342,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 50934.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Антрацит"
       },
       {
        "sku": "ZKM_A10A",
@@ -44082,7 +46351,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Алебастр"
       },
       {
        "sku": "ZKM_G10A",
@@ -44090,7 +46360,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Графит"
       },
       {
        "sku": "ZKM_N10A",
@@ -44098,7 +46369,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "ZKM_S10A",
@@ -44106,7 +46378,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Серый"
       },
       {
        "sku": "ZKM_T10A",
@@ -44114,7 +46387,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 46113.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Антрацит"
       },
       {
        "sku": "ZCM_6113",
@@ -44122,7 +46396,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17459.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Белый"
       },
       {
        "sku": "ZKM_A11B",
@@ -44130,7 +46405,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 54379.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Алебастр"
       },
       {
        "sku": "ZKM_G11B",
@@ -44138,7 +46414,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 54379.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Графит"
       },
       {
        "sku": "ZKM_N11B",
@@ -44146,7 +46423,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 54379.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "ZKM_S11B",
@@ -44154,7 +46432,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 54379.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Серый"
       },
       {
        "sku": "ZKM_T11B",
@@ -44162,7 +46441,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 54379.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Антрацит"
       },
       {
        "sku": "ZKM_A503",
@@ -44170,7 +46450,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 57821.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Алебастр"
       },
       {
        "sku": "ZKM_G503",
@@ -44178,7 +46459,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 57821.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Графит"
       },
       {
        "sku": "ZKM_N503",
@@ -44186,7 +46468,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 57821.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Черный"
       },
       {
        "sku": "ZKM_S503",
@@ -44194,7 +46477,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 57821.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Серый"
       },
       {
        "sku": "ZKM_T503",
@@ -44202,7 +46486,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 57821.0,
-       "sub": "MOMI"
+       "sub": "MOMI",
+       "color": "Антрацит"
       },
       {
        "sku": "ZPO_010A",
@@ -44210,7 +46495,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Сталь"
       },
       {
        "sku": "ZPO_010B",
@@ -44218,7 +46504,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34402.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Сталь"
       },
       {
        "sku": "ZPO_010E",
@@ -44226,7 +46513,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30961.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Сталь"
       },
       {
        "sku": "ZPO_D10A",
@@ -44234,7 +46522,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Титан"
       },
       {
        "sku": "ZPO_D10B",
@@ -44242,7 +46531,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Титан"
       },
       {
        "sku": "ZPO_R10A",
@@ -44250,7 +46540,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Золото матовое"
       },
       {
        "sku": "ZPO_R10B",
@@ -44258,7 +46549,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Золото матовое"
       },
       {
        "sku": "ZPO_C10A",
@@ -44266,7 +46558,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Бронза"
       },
       {
        "sku": "ZPO_C10B",
@@ -44274,7 +46567,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Бронза"
       },
       {
        "sku": "ZPO_C10E",
@@ -44282,7 +46576,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Бронза"
       },
       {
        "sku": "ZPO_D10E",
@@ -44290,7 +46585,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Титан"
       },
       {
        "sku": "ZPO_R10E",
@@ -44298,7 +46594,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 51623.0,
-       "sub": "OLFATO"
+       "sub": "OLFATO",
+       "color": "Золото матовое"
       },
       {
        "sku": "ZSR_A113",
@@ -44306,7 +46603,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "PRIME"
+       "sub": "PRIME",
+       "color": "Алебастр"
       },
       {
        "sku": "ZSR_G113",
@@ -44314,7 +46612,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "PRIME"
+       "sub": "PRIME",
+       "color": "Графит"
       },
       {
        "sku": "ZSR_S113",
@@ -44322,7 +46621,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "PRIME"
+       "sub": "PRIME",
+       "color": "Серый"
       },
       {
        "sku": "ZSR_T113",
@@ -44330,7 +46630,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "PRIME"
+       "sub": "PRIME",
+       "color": "Антрацит"
       },
       {
        "sku": "ZCB_3103",
@@ -44338,7 +46639,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Серый"
       },
       {
        "sku": "ZCB_A103",
@@ -44346,7 +46648,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Белый"
       },
       {
        "sku": "ZCB_C103",
@@ -44354,7 +46657,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 44735.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Коричневый"
       },
       {
        "sku": "ZCB_N103",
@@ -44362,7 +46666,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 55068.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Черный"
       },
       {
        "sku": "ZCB_6103",
@@ -44370,7 +46675,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41294.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Белый"
       },
       {
        "sku": "ZCB_3113",
@@ -44378,7 +46684,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 83553.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Серый"
       },
       {
        "sku": "ZCB_6113",
@@ -44386,7 +46693,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 87072.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Белый"
       },
       {
        "sku": "ZCB_A113",
@@ -44394,7 +46702,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 83553.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Белый"
       },
       {
        "sku": "ZCB_C113",
@@ -44402,7 +46711,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 83553.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Коричневый"
       },
       {
        "sku": "ZCB_N113",
@@ -44410,7 +46720,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 100272.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Черный"
       },
       {
        "sku": "ZCB_610K",
@@ -44418,7 +46729,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 68839.0,
-       "sub": "SABOR"
+       "sub": "SABOR",
+       "color": "Белый"
       },
       {
        "sku": "ZEO_3113",
@@ -44426,7 +46738,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16350.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_311A",
@@ -44434,7 +46747,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16496.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_3513",
@@ -44442,7 +46756,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23037.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_351A",
@@ -44450,7 +46765,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26046.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZYU_3103",
@@ -44458,7 +46774,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16839.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_311B",
@@ -44466,7 +46783,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12708.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_311C",
@@ -44474,7 +46792,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13740.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_011A",
@@ -44482,7 +46801,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15464.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_051A",
@@ -44490,7 +46810,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25377.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_0113",
@@ -44498,7 +46819,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15347.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_0513",
@@ -44506,7 +46828,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21699.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_011B",
@@ -44514,7 +46837,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12019.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEO_011C",
@@ -44522,7 +46846,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13054.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZYU_0103",
@@ -44530,7 +46855,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16149.0,
-       "sub": "SOUL"
+       "sub": "SOUL",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_0113",
@@ -44538,7 +46864,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14429.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_011A",
@@ -44546,7 +46873,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13054.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_3113",
@@ -44554,7 +46882,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15464.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_311B",
@@ -44562,7 +46891,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16496.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_3203",
@@ -44570,7 +46900,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 18218.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_3503",
@@ -44578,7 +46909,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 18564.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_011B",
@@ -44586,7 +46918,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15464.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_0203",
@@ -44594,7 +46927,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16839.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_0503",
@@ -44602,7 +46936,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17529.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZEX_311A",
@@ -44610,7 +46945,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14086.0,
-       "sub": "XYLO"
+       "sub": "XYLO",
+       "color": "Сатин"
       },
       {
        "sku": "ZQZ_2103",
@@ -44618,7 +46954,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24762.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_5103",
@@ -44626,7 +46963,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24762.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQZ_7103",
@@ -44634,7 +46972,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24762.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Песок"
       },
       {
        "sku": "ZQZ_A103",
@@ -44642,7 +46981,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26136.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQZ_G103",
@@ -44650,7 +46990,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26136.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_N103",
@@ -44658,7 +46999,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26136.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Черный"
       },
       {
        "sku": "ZQZ_S103",
@@ -44666,7 +47008,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24762.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Серый"
       },
       {
        "sku": "ZQZ_T103",
@@ -44674,7 +47017,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24762.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQZ_2113",
@@ -44682,7 +47026,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25451.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_5113",
@@ -44690,7 +47035,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25451.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQZ_7113",
@@ -44698,7 +47044,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25451.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Песок"
       },
       {
        "sku": "ZQZ_A113",
@@ -44706,7 +47053,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26825.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQZ_G113",
@@ -44714,7 +47062,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26825.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_N113",
@@ -44722,7 +47071,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26825.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Черный"
       },
       {
        "sku": "ZQZ_S113",
@@ -44730,7 +47080,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25451.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Серый"
       },
       {
        "sku": "ZQZ_T113",
@@ -44738,7 +47089,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25451.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQZ_211A",
@@ -44746,7 +47098,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25104.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_511A",
@@ -44754,7 +47107,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25104.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQZ_711A",
@@ -44762,7 +47116,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25104.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Песок"
       },
       {
        "sku": "ZQZ_A11A",
@@ -44770,7 +47125,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26483.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQZ_G11A",
@@ -44778,7 +47134,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26483.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_N11A",
@@ -44786,7 +47143,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26483.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Черный"
       },
       {
        "sku": "ZQZ_S11A",
@@ -44794,7 +47152,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25104.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Серый"
       },
       {
        "sku": "ZQZ_T11A",
@@ -44802,7 +47161,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25104.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQZ_2203",
@@ -44810,7 +47170,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32339.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_5203",
@@ -44818,7 +47179,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32339.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQZ_7203",
@@ -44826,7 +47188,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32339.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Песок"
       },
       {
        "sku": "ZQZ_A203",
@@ -44834,7 +47197,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33713.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQZ_G203",
@@ -44842,7 +47206,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33713.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_N203",
@@ -44850,7 +47215,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33713.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Черный"
       },
       {
        "sku": "ZQZ_S203",
@@ -44858,7 +47224,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32339.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Серый"
       },
       {
        "sku": "ZQZ_T203",
@@ -44866,7 +47233,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32339.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Антрацит"
       },
       {
        "sku": "ZQZ_2513",
@@ -44874,7 +47242,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28386.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_5513",
@@ -44882,7 +47251,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28386.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Бежевый"
       },
       {
        "sku": "ZQZ_7513",
@@ -44890,7 +47260,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28386.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Песок"
       },
       {
        "sku": "ZQZ_A513",
@@ -44898,7 +47269,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29724.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Алебастр"
       },
       {
        "sku": "ZQZ_G513",
@@ -44906,7 +47278,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29724.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Графит"
       },
       {
        "sku": "ZQZ_N513",
@@ -44914,7 +47287,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29724.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Черный"
       },
       {
        "sku": "ZQZ_S513",
@@ -44922,7 +47296,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28386.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Серый"
       },
       {
        "sku": "ZQZ_T513",
@@ -44930,7 +47305,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28386.0,
-       "sub": "ZORBA"
+       "sub": "ZORBA",
+       "color": "Антрацит"
       }
      ]
     },
@@ -44943,7 +47319,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5213.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "ZXY_N982",
@@ -44951,7 +47328,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11158.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZXY_R949",
@@ -44959,7 +47337,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12210.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "ZXY_N972",
@@ -44967,7 +47346,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 10109.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZXY_9972",
@@ -44975,7 +47355,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4165.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "ZXY_N973",
@@ -44983,7 +47364,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11158.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZXY_N949",
@@ -44991,7 +47373,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7313.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZXY_N983",
@@ -44999,7 +47382,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12910.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZXY_9982",
@@ -45007,7 +47391,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6961.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "ZXY_9983",
@@ -45015,7 +47400,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 8013.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "ZXY_C949",
@@ -45023,7 +47409,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12210.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "ZXY_D949",
@@ -45031,7 +47418,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12210.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "ZZH_02NM",
@@ -45039,7 +47427,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2796.0,
-       "sub": "-"
+       "sub": "-",
+       "color": "Черный"
       },
       {
        "sku": "ZZMK011O",
@@ -45047,7 +47436,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15710.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Сталь"
       },
       {
        "sku": "ZZMKA11O",
@@ -45055,7 +47445,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13344.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Белый"
       },
       {
        "sku": "ZZMKN11O",
@@ -45063,7 +47454,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15710.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       },
       {
        "sku": "ZZMK022K",
@@ -45071,7 +47463,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15710.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Сталь"
       },
       {
        "sku": "ZZMKN22K",
@@ -45079,7 +47472,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17459.0,
-       "sub": "MAGNETIC"
+       "sub": "MAGNETIC",
+       "color": "Черный"
       }
      ]
     },
@@ -45092,7 +47486,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 48181.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "ZZZ_002D",
@@ -45100,7 +47495,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4512.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "ZZZ_00DD",
@@ -45108,7 +47504,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "ZZZ_B00D",
@@ -45116,7 +47513,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5213.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Черный"
       },
       {
        "sku": "ZZZ_N0DD",
@@ -45124,7 +47522,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Черный"
       },
       {
        "sku": "ZZZ_Z0DD",
@@ -45132,7 +47531,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5740.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Золото"
       },
       {
        "sku": "ZZZ_R0DD",
@@ -45140,7 +47540,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Золото матовое"
       },
       {
        "sku": "ZZZ_D0DD",
@@ -45148,7 +47549,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Титан"
       },
       {
        "sku": "ZZZ_F0DD",
@@ -45156,7 +47558,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5913.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Сталь"
       }
      ]
     },
@@ -45169,7 +47572,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2270.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Сталь"
       },
       {
        "sku": "BEZ_062F",
@@ -45177,7 +47581,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2971.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Хром"
       },
       {
        "sku": "BEZ_N62F",
@@ -45185,7 +47590,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3319.0,
-       "sub": "ASTER"
+       "sub": "ASTER",
+       "color": "Черный"
       }
      ]
     },
@@ -45198,7 +47604,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2796.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "ZZM_N10H",
@@ -45206,7 +47613,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2448.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       }
      ]
     }
@@ -45225,7 +47633,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20999.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/ZPW/400-030-S0",
@@ -45233,7 +47642,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 18999.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZPW/400-049-S0",
@@ -45241,7 +47651,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19999.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SET/M501/091/K",
@@ -45249,7 +47660,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19999.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SET/M501/146/K",
@@ -45257,7 +47669,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19999.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       }
      ]
     },
@@ -45270,7 +47683,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21733.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZPW/500-28-P0",
@@ -45278,7 +47692,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23391.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZPW/370-00-00",
@@ -45286,7 +47701,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19630.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZPW/425-00-S0",
@@ -45294,7 +47710,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 19980.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZPW/428-00-00",
@@ -45302,7 +47719,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29795.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZPW/511-00-00",
@@ -45310,7 +47728,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24799.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZPW/400-00-E0",
@@ -45318,7 +47737,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 18929.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZPB/706-00-00",
@@ -45326,7 +47746,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17177.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "SP0/M500/0/1",
@@ -45334,7 +47755,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 11918.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "ZPO/705/0.2/K",
@@ -45342,7 +47764,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14813.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       }
      ]
     },
@@ -45355,7 +47778,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15317.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "SPP/107/0/K",
@@ -45363,7 +47787,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15317.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SPP/122/0/K",
@@ -45371,7 +47796,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15317.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SPP/124/0/K",
@@ -45379,7 +47805,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15731.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SPP/126/0/K",
@@ -45387,7 +47814,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15731.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/182-00-00",
@@ -45395,7 +47823,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15731.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/181-00-00",
@@ -45403,7 +47832,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15731.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "SPP/043/0/K",
@@ -45411,7 +47841,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15731.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/019-00-05",
@@ -45419,7 +47850,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16145.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/045-00-05",
@@ -45427,7 +47859,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16145.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "SPP/018/0/K",
@@ -45435,7 +47868,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15731.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SPP/044/0/K",
@@ -45443,7 +47877,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 15731.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/020-00-06",
@@ -45451,7 +47886,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16145.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/046-00-06",
@@ -45459,7 +47895,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 16145.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPZ/037-00-00",
@@ -45467,7 +47904,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "350/PPZ/038-00-00",
@@ -45475,7 +47913,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "SPP/037/SG/K",
@@ -45483,7 +47922,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4774.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "350/PPZ/050-00-00",
@@ -45491,7 +47931,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4746.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/PPG/109-00-00",
@@ -45499,7 +47940,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5558.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPB/103-00-00",
@@ -45507,7 +47949,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3642.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPB/004-00-00",
@@ -45515,7 +47958,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPS/108-00-00",
@@ -45523,7 +47967,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4792.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PPC/143-00-07",
@@ -45531,7 +47976,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/005-00-00",
@@ -45539,7 +47985,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPL/009-00-00",
@@ -45547,7 +47994,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "350/PPB/110-00-00",
@@ -45555,7 +48003,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4026.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/140-00-A0",
@@ -45563,7 +48012,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1725.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/202-00-05",
@@ -45571,7 +48021,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1725.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/041-00-05",
@@ -45579,7 +48030,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1214.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/203-00-06",
@@ -45587,7 +48039,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/042-00-06",
@@ -45595,7 +48048,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3642.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/049-00-00",
@@ -45603,7 +48057,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4408.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPG/028-00-00",
@@ -45611,7 +48066,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPS/029-00-00",
@@ -45619,7 +48075,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4408.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PPB/030-00-00",
@@ -45627,7 +48084,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3259.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "SPP/028/BG/K",
@@ -45635,7 +48093,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4397.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/PPC/114-00-00",
@@ -45643,7 +48102,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4983.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPZ/035-00-00",
@@ -45651,7 +48111,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1661.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "350/PPZ/036-00-00",
@@ -45659,7 +48120,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1661.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "SPP/035/SG/K",
@@ -45667,7 +48129,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4637.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "SPP/036/BG/K",
@@ -45675,7 +48138,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4333.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/PPB/380-00-00",
@@ -45683,7 +48147,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3451.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPG/381-00-00",
@@ -45691,7 +48156,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPS/382-00-00",
@@ -45699,7 +48165,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4600.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PPG/388-00-03",
@@ -45707,7 +48174,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1725.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPC/090-00-00",
@@ -45715,7 +48183,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1661.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/003-00-00",
@@ -45723,7 +48192,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/142-00-07",
@@ -45731,7 +48201,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4983.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/200-00-05",
@@ -45739,7 +48210,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1661.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/039-00-05",
@@ -45747,7 +48219,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1214.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/201-00-06",
@@ -45755,7 +48228,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4983.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/040-00-06",
@@ -45763,7 +48237,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3642.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPB/006-00-00",
@@ -45771,7 +48246,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3834.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPS/007-00-00",
@@ -45779,7 +48255,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4983.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PPB/002-00-00",
@@ -45787,7 +48264,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4217.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPG/009-00-00",
@@ -45795,7 +48273,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5750.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPC/004-00-00",
@@ -45803,7 +48282,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/072-00-00",
@@ -45811,7 +48291,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/012-00-00",
@@ -45819,7 +48300,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4217.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPS/005-00-00",
@@ -45827,7 +48309,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PPG/005-00-00",
@@ -45835,7 +48318,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 6134.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPC/092-00-00",
@@ -45843,7 +48327,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/104-00-00",
@@ -45851,7 +48336,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3259.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPG/106-00-00",
@@ -45859,7 +48345,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPS/107-00-00",
@@ -45867,7 +48354,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4408.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PPC/080-00-00",
@@ -45875,7 +48363,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4600.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SPP/374/BG/K",
@@ -45883,7 +48372,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4397.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/PPK/410-00-03",
@@ -45891,7 +48381,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPK/411-00-03",
@@ -45899,7 +48390,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPK/412-00-03",
@@ -45907,7 +48399,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Антрацит"
       },
       {
        "sku": "350/PPK/413-00-03",
@@ -45915,7 +48408,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "350/PPK/414-00-03",
@@ -45923,7 +48417,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "350/PPK/415-00-03",
@@ -45931,7 +48426,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPK/416-00-03",
@@ -45939,7 +48435,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPK/417-00-03",
@@ -45947,7 +48444,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPK/418-00-03",
@@ -45955,7 +48453,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPK/419-00-03",
@@ -45963,7 +48462,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Антрацит"
       },
       {
        "sku": "350/PPK/420-00-03",
@@ -45971,7 +48471,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "350/PPK/421-00-03",
@@ -45979,7 +48480,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Серый"
       },
       {
        "sku": "350/PPK/422-00-03",
@@ -45987,7 +48489,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPK/423-00-03",
@@ -45995,7 +48498,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27942.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPB/059-00-00",
@@ -46003,7 +48507,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3451.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPG/060-00-00",
@@ -46011,7 +48516,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPS/061-00-00",
@@ -46019,7 +48525,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4792.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PPB/062-00-03",
@@ -46027,7 +48534,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1214.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/063-00-03",
@@ -46035,7 +48543,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1661.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/076-00-00",
@@ -46043,7 +48552,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPL/008-00-00",
@@ -46051,7 +48561,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "350/PPW/001-00-00",
@@ -46059,7 +48570,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 41131.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/PPW/003-00-00",
@@ -46067,7 +48579,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24590.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/PPN/001-00-00",
@@ -46075,7 +48588,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 104000.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPN/002-00-00",
@@ -46083,7 +48597,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 104000.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/101-00-00",
@@ -46091,7 +48606,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3834.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/100-00-00",
@@ -46099,7 +48615,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5367.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPG/050-00-00",
@@ -46107,7 +48624,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5750.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPS/015-00-00",
@@ -46115,7 +48633,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4983.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/PSM/007-00-00",
@@ -46123,7 +48642,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24831.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/PSM/008-00-00",
@@ -46131,7 +48651,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24831.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/PSM/005-00-00",
@@ -46139,7 +48660,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17437.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/PSM/006-00-00",
@@ -46147,7 +48669,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26308.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "350/PSM/010-00-00",
@@ -46155,7 +48678,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22577.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PSM/011-00-00",
@@ -46163,7 +48687,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22577.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPB/055-00-00",
@@ -46171,7 +48696,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3259.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/057-00-00",
@@ -46179,7 +48705,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4408.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPG/056-00-00",
@@ -46187,7 +48714,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5175.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/PPS/058-00-00",
@@ -46195,7 +48723,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4600.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сатин"
       },
       {
        "sku": "350/AFV/071-00-00",
@@ -46203,7 +48732,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24837.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/AFV/072-00-00",
@@ -46211,7 +48741,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30979.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "350/AFV/073-00-00",
@@ -46219,7 +48750,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33975.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/AFV/074-00-00",
@@ -46227,7 +48759,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33975.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/AFV/075-00-00",
@@ -46235,7 +48768,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27983.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/AFV/076-00-00",
@@ -46243,7 +48777,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35473.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "350/AFV/077-00-00",
@@ -46251,7 +48786,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 27983.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/AFV/077-10-00",
@@ -46259,7 +48795,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25736.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/AFS/051-00-00",
@@ -46267,7 +48804,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21246.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/AFS/052-00-00",
@@ -46275,7 +48813,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26553.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "350/AFS/053-00-00",
@@ -46283,7 +48822,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29121.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/AFS/054-00-00",
@@ -46291,7 +48831,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29121.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/AFS/055-00-00",
@@ -46299,7 +48840,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25984.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/AFS/056-00-00",
@@ -46307,7 +48849,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29138.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "350/AFS/057-00-00",
@@ -46315,7 +48858,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25984.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/AFS/057-10-00",
@@ -46323,7 +48867,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25879.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/AFS/057-30-00",
@@ -46331,7 +48876,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26117.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPB/124-00-00",
@@ -46339,7 +48885,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21722.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPB/125-00-00",
@@ -46347,7 +48894,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21311.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/144-00-00",
@@ -46355,7 +48903,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20901.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/145-00-00",
@@ -46363,7 +48912,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20490.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPX/001-00-00",
@@ -46371,7 +48921,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20901.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "350/PPX/002-00-00",
@@ -46379,7 +48930,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20490.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "350/PPX/003-00-00",
@@ -46387,7 +48939,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20901.0,
-       "sub": ""
+       "sub": "",
+       "color": "Коричневый"
       },
       {
        "sku": "350/PPX/004-00-00",
@@ -46395,7 +48948,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20490.0,
-       "sub": ""
+       "sub": "",
+       "color": "Коричневый"
       },
       {
        "sku": "350/PPB/117-00-00",
@@ -46403,7 +48957,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20682.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPB/122-00-00",
@@ -46411,7 +48966,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21153.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/111-00-00",
@@ -46419,7 +48975,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20682.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/112-00-00",
@@ -46427,7 +48984,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21153.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PWS/001-00-00",
@@ -46435,7 +48993,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4637.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/A/110-00-00",
@@ -46443,7 +49002,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 554.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "SPP/038/BR/K",
@@ -46451,7 +49011,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14323.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "SPP/374/WS/K",
@@ -46459,7 +49020,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4774.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/PSM/009-00-00",
@@ -46467,7 +49029,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 24831.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "350/PSM/012-00-00",
@@ -46475,7 +49038,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30020.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "300/T/023-00-00",
@@ -46483,7 +49047,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2288.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "300/T/027-00-00",
@@ -46491,7 +49056,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3952.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/ZN5/004-00-T0",
@@ -46499,7 +49065,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1258.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZN5/005-00-T0",
@@ -46507,7 +49074,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1258.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPL/011-00-00",
@@ -46515,7 +49083,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12821.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "350/AFS/058-00-00",
@@ -46523,7 +49092,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32091.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/AFS/058-30-00",
@@ -46531,7 +49101,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 32091.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/AFD/021-00-00",
@@ -46539,7 +49110,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20711.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/AFD/022-00-00",
@@ -46547,7 +49119,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28736.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/AFD/023-00-00",
@@ -46555,7 +49128,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 28736.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/AFD/024-00-00",
@@ -46563,7 +49137,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30020.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "350/AFD/025-00-00",
@@ -46571,7 +49146,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23600.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/AFD/026-10-00",
@@ -46579,7 +49155,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23600.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/AFD/026-30-00",
@@ -46587,7 +49164,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23781.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/AFD/027-00-00",
@@ -46595,7 +49173,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 26168.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "350/AFD/028-00-00",
@@ -46603,7 +49182,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33102.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/AFD/041-00-00",
@@ -46611,7 +49191,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30534.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/AFD/042-00-00",
@@ -46619,7 +49200,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30534.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/AFD/043-00-00",
@@ -46627,7 +49209,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 34899.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/PPZ/040-00-00",
@@ -46635,7 +49218,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14323.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "350/PPL/012-00-00",
@@ -46643,7 +49227,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 12820.0,
-       "sub": ""
+       "sub": "",
+       "color": "Графит"
       },
       {
        "sku": "350/PPZ/041-00-00",
@@ -46651,7 +49236,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14237.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото глянцевое"
       },
       {
        "sku": "350/PPZ/043-00-00",
@@ -46659,7 +49245,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 4273.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бронза"
       },
       {
        "sku": "350/AFV/077-30-00",
@@ -46667,7 +49254,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29031.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZPW/425-005-S0",
@@ -46675,7 +49263,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23111.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/ZPW/425-050-S0",
@@ -46683,7 +49272,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23111.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/ZPW/425-100-S0",
@@ -46691,7 +49281,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23111.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/ZPW/425-101-S0",
@@ -46699,7 +49290,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZPW/425-103-S0",
@@ -46707,7 +49299,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZPW/425-109-S0",
@@ -46715,7 +49308,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23111.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/K/004-00-T0",
@@ -46723,7 +49317,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 942.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/K/005-00-K0",
@@ -46731,7 +49326,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1155.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/K/006-00-K0",
@@ -46739,7 +49335,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1155.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "319/ZN4/123-00-00",
@@ -46747,7 +49344,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 860.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPB/128-00-00",
@@ -46755,7 +49353,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23297.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPB/129-00-00",
@@ -46763,7 +49362,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23297.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/PPC/146-00-00",
@@ -46771,7 +49371,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23297.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPC/147-00-00",
@@ -46779,7 +49380,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23297.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PPX/005-00-00",
@@ -46787,7 +49389,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23297.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "350/PPX/006-00-00",
@@ -46795,7 +49398,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 23297.0,
-       "sub": ""
+       "sub": "",
+       "color": "Бежевый"
       },
       {
        "sku": "350/PSM/016-00-00",
@@ -46803,7 +49407,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30020.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "350/AFS/059-00-00",
@@ -46811,7 +49416,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31689.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "350/ZPW/425-055-S0",
@@ -46819,7 +49425,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21185.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZPW/425-056-S0",
@@ -46827,7 +49434,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Хром"
       },
       {
        "sku": "350/ZPW/425-057-S0",
@@ -46835,7 +49443,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/PWS/054-00-00",
@@ -46843,7 +49452,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 7887.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/AFC/021-00-00",
@@ -46851,7 +49461,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20390.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/AFC/023-00-01",
@@ -46859,7 +49470,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/AFC/024-00-01",
@@ -46867,7 +49479,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/AFC/025-00-01",
@@ -46875,7 +49488,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25012.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/AFC/028-00-01",
@@ -46883,7 +49497,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35284.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/AFC/029-00-01",
@@ -46891,7 +49506,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35284.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "350/ASO/051-00-00",
@@ -46899,7 +49515,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20390.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/ASO/053-00-01",
@@ -46907,7 +49524,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/ASO/054-00-01",
@@ -46915,7 +49533,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/ASO/055-00-01",
@@ -46923,7 +49542,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25012.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/ASO/058-00-01",
@@ -46931,7 +49551,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35284.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/ASO/059-00-01",
@@ -46939,7 +49560,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35284.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "350/AFD/039-00-00",
@@ -46947,7 +49569,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 22701.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/AFD/040-00-00",
@@ -46955,7 +49578,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 31818.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "350/ZPP/711-00-00",
@@ -46963,7 +49587,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 14243.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPZ/016-00-00",
@@ -46971,7 +49596,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13651.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPZ/033-00-00",
@@ -46979,7 +49605,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13651.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPZ/053-00-00",
@@ -46987,7 +49614,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 13824.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPL/106-00-00",
@@ -46995,7 +49623,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5357.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPL/113-00-00",
@@ -47003,7 +49632,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5184.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPL/098-00-00",
@@ -47011,7 +49641,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5357.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPL/099-00-00",
@@ -47019,7 +49650,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5530.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPL/132-00-00",
@@ -47027,7 +49659,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 5357.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "319/ZSD/208-00-00",
@@ -47035,7 +49668,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2711.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/AFV/078-00-00",
@@ -47043,7 +49677,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 33975.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "350/AFE/010-00-00",
@@ -47051,7 +49686,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20390.0,
-       "sub": ""
+       "sub": "",
+       "color": "Сталь"
       },
       {
        "sku": "350/AFE/011-00-00",
@@ -47059,7 +49695,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Золото матовое"
       },
       {
        "sku": "350/AFE/012-00-00",
@@ -47067,7 +49704,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 30148.0,
-       "sub": ""
+       "sub": "",
+       "color": "Шампань"
       },
       {
        "sku": "350/AFE/013-00-00",
@@ -47075,7 +49713,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 25012.0,
-       "sub": ""
+       "sub": "",
+       "color": "Черный"
       },
       {
        "sku": "350/AFE/014-00-00",
@@ -47083,7 +49722,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35284.0,
-       "sub": ""
+       "sub": "",
+       "color": "Оружейная сталь"
       },
       {
        "sku": "350/AFE/015-00-00",
@@ -47091,7 +49731,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 35284.0,
-       "sub": ""
+       "sub": "",
+       "color": "Медь"
       },
       {
        "sku": "350/AFE/016-00-00",
@@ -47099,7 +49740,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 29138.0,
-       "sub": ""
+       "sub": "",
+       "color": "Титан"
       },
       {
        "sku": "350/ZN4/122-00-T0",
@@ -47107,7 +49749,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 863.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZN4/121-00-T0",
@@ -47115,7 +49758,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 863.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/ZN3/002-00-T3",
@@ -47123,7 +49767,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1590.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       },
       {
        "sku": "350/PPX/025-00-00",
@@ -47131,7 +49776,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 21420.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       }
      ]
     },
@@ -47144,7 +49790,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 17340.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       }
      ]
     },
@@ -47157,7 +49804,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 554.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "AKC/005/0/B",
@@ -47165,7 +49813,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3885.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "AKC/010/0/T",
@@ -47173,7 +49822,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 3885.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "SP1/001/0/L",
@@ -47181,7 +49831,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 461.0,
-       "sub": ""
+       "sub": "",
+       "color": "Синий"
       },
       {
        "sku": "SP0/001/0/Z",
@@ -47189,7 +49840,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 461.0,
-       "sub": ""
+       "sub": "",
+       "color": "Синий"
       },
       {
        "sku": "SUPPLY POWER",
@@ -47197,7 +49849,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 20000.0,
-       "sub": ""
+       "sub": "",
+       "color": ""
       }
      ]
     },
@@ -47210,7 +49863,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1574.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN2/105-00-T0",
@@ -47218,7 +49872,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 814.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN2/106-00-T0",
@@ -47226,7 +49881,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1085.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN2/108-00-T0",
@@ -47234,7 +49890,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1085.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN2/109-00-T0",
@@ -47242,7 +49899,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1574.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN2/110-00-T0",
@@ -47250,7 +49908,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 814.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN3/092-00-T1",
@@ -47258,7 +49917,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1465.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN3/116-00-T0",
@@ -47266,7 +49926,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1356.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN3/117-00-T0",
@@ -47274,7 +49935,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2116.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN3/118-00-T0",
@@ -47282,7 +49944,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1356.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZN3/119-00-T0",
@@ -47290,7 +49953,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2116.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZND/110-00-T0",
@@ -47298,7 +49962,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1791.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZND/111-00-T0",
@@ -47306,7 +49971,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1031.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZND/112-00-T0",
@@ -47314,7 +49980,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1031.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZND/113-00-T0",
@@ -47322,7 +49989,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 1709.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       }
      ]
     },
@@ -47335,7 +50003,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2794.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZSD/206-00-T0",
@@ -47343,7 +50012,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2711.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "350/ZSD/207-00-T0",
@@ -47351,7 +50021,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2550.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "ZSB/210/0.1/T",
@@ -47359,7 +50030,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2387.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "ZSB/211/0/T/1",
@@ -47367,7 +50039,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2335.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "ZSB/211/0/T/2",
@@ -47375,7 +50048,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2335.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       },
       {
        "sku": "ZSB/211/0/T/3",
@@ -47383,7 +50057,8 @@ window.PRICE = {
        "unit": "шт",
        "eur": null,
        "rub": 2335.0,
-       "sub": ""
+       "sub": "",
+       "color": "Белый"
       }
      ]
     }
