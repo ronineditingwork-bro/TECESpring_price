@@ -11,12 +11,13 @@ import hashlib
 import io
 import json
 import re
-import shutil
 import sys
 import time
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+from PIL import Image, ImageChops
 
 sys.path.insert(0, str(Path(__file__).parent))
 from scrape_tilda import WWW, get, load, save  # noqa: E402
@@ -161,13 +162,29 @@ def read(name):
     return items
 
 
+SIDE, FIELD = 800, 0.06  # все фото Deante и KK POL — квадрат 800 px, товар по центру с полем 6 % на белом
+
+
+def square(src, dst):
+    """Обрезает белые поля и ставит товар по центру белого квадрата: фото в таблице разного формата и с разными полями."""
+    with Image.open(src) as im:
+        im = im.convert("RGBA")
+        white = Image.new("RGB", im.size, "white")
+        white.paste(im, mask=im)
+        box = ImageChops.difference(white, Image.new("RGB", im.size, "white")).convert("L").point(lambda v: 255 if v > 16 else 0).getbbox()
+        im = white.crop(box) if box else white
+        inner = round(SIDE * (1 - 2 * FIELD))
+        k = inner / max(im.size)  # и мелкие фото тянем до общего размера, иначе товар выглядит меньше соседних
+        im = im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS)
+        out = Image.new("RGB", (SIDE, SIDE), "white")
+        out.paste(im, ((SIDE - im.width) // 2, (SIDE - im.height) // 2))
+        out.save(dst, "WEBP", quality=82, method=6)
+
+
 def fetch(url, prefix):
-    m = re.search(r"\.(jpe?g|png|webp)", url, re.I)
-    ext = m.group(1).lower().replace("jpeg", "jpg") if m else "jpg"  # у фото из ячеек расширения нет; формат проверяется ниже
-    dst = WWW / "img" / f"{prefix}-{hashlib.md5(url.encode()).hexdigest()[:12]}.{ext}"
-    for f in (dst, dst.with_suffix(".webp")):
-        if f.exists():
-            return f"img/{f.name}"
+    dst = WWW / "img" / f"{prefix}-{hashlib.md5(url.encode()).hexdigest()[:12]}.webp"
+    if dst.exists():
+        return f"img/{dst.name}"
     try:
         data = get(urllib.parse.quote(url, safe=":/%?&=[]"), binary=True)
     except Exception as e:  # noqa: BLE001 — одна битая ссылка не должна ронять весь импорт
@@ -176,7 +193,7 @@ def fetch(url, prefix):
     if not data or not (data[:3] == b"\xff\xd8\xff" or data[:4] in (b"\x89PNG", b"RIFF")):
         print("  не картинка:", url)
         return None
-    dst.write_bytes(data)
+    square(io.BytesIO(data), dst)
     return f"img/{dst.name}"
 
 
@@ -203,8 +220,7 @@ def main(amana=None):
             if not imgs and src:
                 dst = WWW / "img" / f"kkpol-amana-{src.stem.lower()}.webp"
                 if not dst.exists():
-                    shutil.copy(src, dst.with_suffix(src.suffix.lower()))
-                    dst = dst.with_suffix(src.suffix.lower())
+                    square(src, dst)
                 imgs = [f"img/{dst.name}"]
             cards[sku] = {**it["card"], "images": imgs}
             groups.setdefault(it["item"].pop("group"), []).append(it["item"])
