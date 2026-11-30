@@ -1,6 +1,6 @@
 const SHEETS = window.PRICE.sheets; // вкладки прайса TECE (TECEspring, Uranum, BWT, Poloplast, Conex, Viega) и Deante, Deante кухня, KK POL
 const CATALOG = window.CATALOG || {};
-const STORES = window.STOCK?.stores || []; // склады: Ростов-на-Дону, Москва; у складов поставщика Deante/KK POL — свои вкладки (sheets)
+let STORES = window.STOCK?.stores || []; // склады: Ростов-на-Дону, Москва; у складов поставщика Deante/KK POL — свои вкладки (sheets)
 const bySku = new Map(SHEETS.flatMap((s, si) => s.groups.flatMap((g) => g.items.map((i) => [i.sku, { ...i, sheet: si, group: g.name }]))));
 const rub = new Intl.NumberFormat("ru-RU", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const num = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 2 });
@@ -11,7 +11,7 @@ const ICON = {
   pdf: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4"/></svg>',
 };
 
-const CLAIMED = new Set(STORES.flatMap((s) => s.sheets || []));
+let CLAIMED = new Set(STORES.flatMap((s) => s.sheets || []));
 const storesFor = (sku) => { const sh = SHEETS[bySku.get(sku)?.sheet]?.name; return STORES.filter((s) => s.sheets ? s.sheets.includes(sh) : !CLAIMED.has(sh)); };
 // нет в выгрузке — нет на складе; «В пути» и «Польша» (transit) наличием не считаем
 const stock = (sku) => storesFor(sku).reduce((n, s) => n + (s.transit ? 0 : s.items[sku] || 0), 0);
@@ -414,3 +414,18 @@ wide.addEventListener("change", route); // сложили или разложи�
 save();
 trail.push(location.hash);
 route();
+
+// остатки обновляются в репозитории раз в час (.github/workflows/stock.yml) — берём свежие, если есть сеть;
+// без сети остаются остатки, с которыми собрано приложение
+fetch("https://raw.githubusercontent.com/ronineditingwork-bro/TECESpring_price/main/www/stock.js", { cache: "no-store" })
+  .then((r) => r.ok ? r.text() : Promise.reject(r.status))
+  .then((t) => {
+    const stores = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1)).stores;
+    if (!stores?.length) return;
+    STORES = stores;
+    CLAIMED = new Set(STORES.flatMap((s) => s.sheets || []));
+    renderList();
+    if (current.view === "card") renderCard(current.sku);
+    if (current.view === "cart" || wide.matches) renderCart();
+  })
+  .catch(() => {});

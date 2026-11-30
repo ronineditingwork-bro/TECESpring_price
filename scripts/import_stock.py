@@ -26,7 +26,7 @@ def sku_of(v):
 
 def read(path):
     wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
-    stock, sheets = {}, 0
+    stock, sheets, kind = {}, 0, None
     for ws in wb.worksheets:
         rows = ws.iter_rows(values_only=True)
         for head in rows:
@@ -39,6 +39,7 @@ def read(path):
         if col is None:
             continue
         sheets += 1
+        kind = head[col]
         for r in rows:
             if r[0] is None or col >= len(r):  # строки групп номенклатуры
                 continue
@@ -49,11 +50,11 @@ def read(path):
     if not date or abs((datetime.datetime.now() - date).total_seconds()) < 600:
         # в файле нет даты, openpyxl подставляет «сейчас» — берём дату изменения самого файла
         date = datetime.datetime.fromtimestamp(Path(path).stat().st_mtime)
-    return stock, date.strftime("%d.%m.%Y")
+    return stock, date.strftime("%d.%m.%Y"), kind  # kind — колонка остатков: по ней почтовый импорт узнаёт склад
 
 
 def main(store, path):
-    stock, date = read(path)
+    stock, date, _ = read(path)
     # сайт публичный: оставляем только артикулы из прайса
     src = (OUT.parent / "price.js").read_text(encoding="utf-8")
     price = json.loads(src[src.index("{"): src.rindex("}") + 1])

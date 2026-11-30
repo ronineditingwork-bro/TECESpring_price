@@ -10,6 +10,7 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 390, height: 844 } });
   const errs = []; p.on('pageerror', (e) => errs.push(e.message));
+  await p.route('https://raw.githubusercontent.com/**', (r) => r.abort()); // проверяем на остатках из www/, без сети
   await p.goto(url);
   // главный экран — вкладки прайса, внутри вкладки — группы
   const sheets = await p.evaluate(() => window.PRICE.sheets.map((s) => s.groups.reduce((n, g) => n + g.items.length, 0)));
@@ -26,6 +27,13 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   assert.equal(await p.locator('.tile').count(), inStock);
   await p.uncheck('#in-stock');
   assert.match(await p.textContent('a[href="#p=S710001"]'), /Ростов 20\s*Москва 577/);
+
+  // свежие остатки из репозитория заменяют встроенные
+  const live = await b.newPage({ viewport: { width: 390, height: 844 } });
+  await live.route('https://raw.githubusercontent.com/**', (r) => r.fulfill({ body: 'window.STOCK = ' + JSON.stringify({ stores: [{ name: 'Ростов-на-Дону', date: '01.12.2026', items: { S710001: 999 } }] }) + ';' }));
+  await live.goto(url + '#s=' + spring);
+  await live.waitForFunction(() => document.querySelector('a[href="#p=S710001"]')?.textContent.includes('999'));
+  await live.close();
 
   // поиск идёт по всем вкладкам
   await p.fill('#q', 'S710001');

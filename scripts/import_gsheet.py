@@ -1,6 +1,7 @@
 """Вкладки Deante, Deante кухня и KK POL из общей Google-таблицы: цены, характеристики, фото, остатки поставщика.
 
 Запуск: python scripts/import_gsheet.py [папка-с-amana_site]
+        python scripts/import_gsheet.py --stock   — только остатки (так её раз в час запускает .github/workflows/stock.yml)
 Таблица: https://docs.google.com/spreadsheets/d/1_WpQB6tO1jOml9DtfJFx0vOLa2Xt9UEE6FaugNa8b3s
 Вкладки скачиваются в CSV (таблица открыта по ссылке). Повторный запуск обновляет цены и остатки;
 уже скачанные фото не качаются заново. Папка AMANA_Site (необязательно) — запасные фото KK POL,
@@ -129,9 +130,9 @@ def pictures(gid):
     return out
 
 
-def read(name):
+def read(name, with_pictures=True):
     text = get(SHEET + TABS[name])
-    pics = pictures(TABS[name])
+    pics = pictures(TABS[name]) if with_pictures else {}
     rows = list(csv.reader(io.StringIO(text)))
     head, rows = rows[0], [r + [""] * (len(rows[0]) - len(r)) for r in rows[1:] if any(c.strip() for c in r)]
     c = lambda start: col(head, re.escape(start) + ("$" if start in EXACT else ""))  # noqa: E731
@@ -231,12 +232,17 @@ def amana_kkpol(root):
     return {p["sku"]: Path(root) / p["img"] for p in data["products"] if p.get("img")}
 
 
-def main(amana=None):
+def main(amana=None, stock_only=False):
     price, stock = load("price.js"), load("stock.js")
     fallback = amana_kkpol(amana)
     cards, found = {}, {s: {} for s, _, _ in STORES}
     for name in TABS:
-        items = read(name)
+        items = read(name, not stock_only)
+        if stock_only:
+            for it in items.values():
+                for s, n in it["stock"].items():
+                    found[s][it["item"]["sku"]] = n
+            continue
         prefix = "deante" if name.startswith("Deante") else "kkpol"
         with ThreadPoolExecutor(8) as pool:
             photos = list(pool.map(lambda it: [p for p in (fetch(u, prefix) for u in it["photos"]) if p], items.values()))
@@ -258,8 +264,9 @@ def main(amana=None):
         price["sheets"] = [s for s in price["sheets"] if s["name"] != name] + [sheet]
         n = len(items)
         print(f"{name}: {n} позиций, {len(groups)} групп, с фото {sum(bool(p) for p in photos)}")
-    (WWW / "price.js").write_text("window.PRICE = " + json.dumps(price, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
-    save(cards)
+    if not stock_only:
+        (WWW / "price.js").write_text("window.PRICE = " + json.dumps(price, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+        save(cards)
     date = time.strftime("%d.%m.%Y")
     stock["stores"] = [s for s in stock["stores"] if not s.get("sheets")] + [
         {"name": s, "date": date, "sheets": list(TABS) if s != "Польша" else ["Deante", "Deante кухня"], "transit": transit, "items": found[s]}
@@ -268,4 +275,5 @@ def main(amana=None):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else None)
+    args = sys.argv[1:]
+    main(next((a for a in args if a != "--stock"), None), "--stock" in args)

@@ -1,0 +1,39 @@
+# Раз в час обновляет www/stock.js: остатки TECE из почтового ящика и остатки поставщика Deante / KK POL из Google-таблицы.
+# Приложение (APK и iPhone) при запуске подтягивает этот файл из репозитория — переустанавливать ничего не нужно.
+# Почта: секреты репозитория IMAP_HOST, IMAP_USER, IMAP_PASSWORD (Settings → Secrets and variables → Actions).
+# Без секретов шаг с почтой пропускается, Deante и KK POL обновляются всё равно.
+name: Stock
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stock
+  cancel-in-progress: false
+jobs:
+  stock:
+    runs-on: ubuntu-latest
+    env:
+      IMAP_HOST: ${{ secrets.IMAP_HOST }}
+      IMAP_USER: ${{ secrets.IMAP_USER }}
+      IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install openpyxl pillow
+      - name: Остатки TECE из почты
+        if: env.IMAP_USER != ''
+        run: python scripts/stock_from_mail.py
+      - name: Остатки Deante и KK POL из Google-таблицы
+        run: python scripts/import_gsheet.py --stock
+      - name: Сохранить, если изменились
+        # коммит от GITHUB_TOKEN не запускает сборку APK — и не нужно: приложение берёт остатки из репозитория само
+        run: |
+          git diff --quiet www/stock.js && { echo "Остатки не изменились"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Остатки $(date -u +%d.%m.%Y)" www/stock.js
+          git pull -q --rebase origin main && git push -q origin HEAD:main
