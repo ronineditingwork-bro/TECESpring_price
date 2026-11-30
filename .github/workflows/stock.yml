@@ -1,7 +1,7 @@
-# Раз в час обновляет www/stock.js: остатки TECE из почтового ящика и остатки поставщика Deante / KK POL из Google-таблицы.
+# Раз в час обновляет www/stock.js: остатки TECE из папки на Яндекс Диске или почтового ящика и остатки поставщика Deante / KK POL из Google-таблицы.
 # Приложение (APK и iPhone) при запуске подтягивает этот файл из репозитория — переустанавливать ничего не нужно.
-# Почта: секреты репозитория IMAP_HOST, IMAP_USER, IMAP_PASSWORD (Settings → Secrets and variables → Actions).
-# Без секретов шаг с почтой пропускается, Deante и KK POL обновляются всё равно.
+# Источники TECE — секреты репозитория (Settings → Secrets and variables → Actions): YADISK_URL и/или IMAP_HOST, IMAP_USER, IMAP_PASSWORD.
+# Без секретов шаг TECE пропускается, Deante и KK POL обновляются всё равно.
 name: Stock
 on:
   schedule:
@@ -16,6 +16,7 @@ jobs:
   stock:
     runs-on: ubuntu-latest
     env:
+      YADISK_URL: ${{ secrets.YADISK_URL }}
       IMAP_HOST: ${{ secrets.IMAP_HOST }}
       IMAP_USER: ${{ secrets.IMAP_USER }}
       IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
@@ -24,9 +25,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install openpyxl pillow
-      - name: Остатки TECE из почты
-        if: env.IMAP_USER != ''
-        run: python scripts/stock_from_mail.py
+      - name: Остатки TECE (Яндекс Диск, почта)
+        if: env.YADISK_URL != '' || env.IMAP_USER != ''
+        run: python scripts/stock_inbox.py
       - name: Остатки Deante и KK POL из Google-таблицы
         run: python scripts/import_gsheet.py --stock
       - name: Сохранить, если изменились
