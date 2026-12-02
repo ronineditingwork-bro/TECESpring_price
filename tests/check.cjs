@@ -147,6 +147,9 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   await p.goto(url + '#doc/order');
   await p.waitForSelector('#doc h1:has-text("Заявка на закупку")'); // смена экрана по hashchange — асинхронно
   assert.ok(!(await p.isVisible('#discount')) && !(await p.isVisible('#b_name')), 'order form: no discount, no client');
+  const buyers = await p.locator('#seller option').allTextContents();
+  assert.equal(buyers.length, 3, 'purchasers: ' + buyers);
+  assert.ok(!buyers.some((x) => x.includes('КЕРБЕР')), 'only АМАНА, Ненашев, Плешков');
   await p.click('#pdfBtn');
   await p.waitForURL(/doc\.html$/); await p.waitForSelector('h1');
   const ord = await p.textContent('body');

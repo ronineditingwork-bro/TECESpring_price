@@ -249,7 +249,10 @@ function setQty(sku, n) {
 // ---------- КП и счёт: форма как в WHITECROSS и MAPEI — продавец, номер, клиент, «Создать PDF» ----------
 function renderDoc(kind) {
   if (!DOCS[kind] || !Object.keys(cart).length) return false;
-  const si = Math.min(store.get("seller", 0), SELLERS.length - 1);
+  // в заявке на закупку закупает одна из своих организаций — только АМАНА, Ненашев, Плешков
+  const pick = kind === "order" ? "purchaser" : "seller";
+  const allowed = SELLERS.map((s, i) => i).filter((i) => kind !== "order" || /АМАНА|Ненашев|Плешков/.test(SELLERS[i].name));
+  const si = allowed.includes(store.get(pick, -1)) ? store.get(pick) : allowed[0];
   const noKey = (i) => `no:${kind}:${SELLERS[i].inn}`;
   const order = kind === "order", invoice = kind === "invoice";
   const startNo = (i) => invoice ? krd(store.get("no:krd", 1)) : store.get(noKey(i), 1); // счёт — сквозной номер KRD на все реквизиты
@@ -265,7 +268,7 @@ function renderDoc(kind) {
     </div>
     <div class="panel form">
       <label class="f" for="seller">${order ? "Кто закупает" : "Продавец"}</label>
-      <select id="seller">${SELLERS.map((s, i) => `<option value="${i}" ${i === si ? "selected" : ""}>${s.kpp ? "" : "ИП "}${esc(s.short)}${order ? "" : `, ${s.vatRate ? "НДС " + s.vatRate + "%" : "без НДС"}`}</option>`).join("")}</select>
+      <select id="seller">${allowed.map((i) => [SELLERS[i], i]).map(([s, i]) => `<option value="${i}" ${i === si ? "selected" : ""}>${s.kpp ? "" : "ИП "}${esc(s.short)}${order ? "" : `, ${s.vatRate ? "НДС " + s.vatRate + "%" : "без НДС"}`}</option>`).join("")}</select>
       <div class="two">
         <div><label class="f" for="docNo">Номер</label><input id="docNo" ${invoice ? 'type="text" autocapitalize="characters"' : 'type="number" inputmode="numeric" min="1"'} value="${startNo(si)}"></div>
         <div><label class="f" for="docDate">Дата</label><input id="docDate" type="date" value="${new Date().toLocaleDateString("sv")}"></div>
@@ -294,7 +297,7 @@ function renderDoc(kind) {
   view.querySelectorAll('[id^="o_"]').forEach((el) => el.onchange = () => { const o = store.get("docOpts", { photos: true, arts: true }); o[el.id.slice(2)] = el.checked; store.set("docOpts", o); });
   if ($("valid")) $("valid").oninput = () => store.set("validDays", parseInt($("valid").value) || 14);
   if ($("discount")) $("discount").oninput = () => store.set("discount", Math.min(Math.max(parseFloat($("discount").value) || 0, 0), 99));
-  $("seller").onchange = () => { store.set("seller", +$("seller").value); if (!invoice) $("docNo").value = startNo(+$("seller").value); };
+  $("seller").onchange = () => { store.set(pick, +$("seller").value); if (!invoice) $("docNo").value = startNo(+$("seller").value); };
   $("pdfBtn").onclick = () => {
     const i = +$("seller").value, seller = SELLERS[i];
     const krdNo = invoice && parseInt(($("docNo").value.match(/(\d+)\s*$/) || [])[1]) || 0; // «KRD-000123» или просто «123»
