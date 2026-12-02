@@ -11,6 +11,7 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   const p = await b.newPage({ viewport: { width: 390, height: 844 } });
   const errs = []; p.on('pageerror', (e) => errs.push(e.message));
   await p.route('https://raw.githubusercontent.com/**', (r) => r.abort()); // проверяем на остатках из www/, без сети
+  await p.route('https://script.google.com/**', (r) => r.abort()); // общий счётчик KRD недоступен — номер со счётчика телефона
   await p.goto(url);
   // главный экран — вкладки прайса, внутри вкладки — группы
   const sheets = await p.evaluate(() => window.PRICE.sheets.map((s) => s.groups.reduce((n, g) => n + g.items.length, 0)));
@@ -128,7 +129,7 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   await p.goto(url + '#doc/invoice');
   await p.waitForSelector('#doc #seller');
   assert.match(await p.inputValue('#seller'), /\d/);
-  assert.equal(await p.inputValue('#docNo'), 'KRD-000001', 'invoice numbers: KRD-000000 like 1C');
+  assert.equal(await p.inputValue('#docNo'), '', 'shared counter: the number comes from the network');
   await p.fill('#discount', '10');  // скидка клиенту
   await p.click('#pdfBtn');
   await p.waitForURL(/doc\.html$/); await p.waitForSelector('h1');
@@ -141,7 +142,7 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   await p.screenshot({ path: shot('invoice'), fullPage: true });
   await p.goto(url + '#doc/invoice');
   await p.waitForSelector('#doc h1:has-text("Счёт на оплату")');
-  assert.equal(await p.inputValue('#docNo'), 'KRD-000002', 'next invoice gets the next number');
+  assert.equal(await p.evaluate(() => localStorage.getItem('tecespring-no:krd')), '2', 'offline: phone counter moves on');
 
   // заявка на закупку: кто закупает, без клиента и скидки
   await p.goto(url + '#doc/order');

@@ -10,7 +10,7 @@ const SHORT = { quote: "КП", invoice: "Счёт", order: "Заявка" };
 const krd = (n) => "KRD-" + String(n).padStart(6, "0"); // номер счёта как в 1С (ПАУТ-000000), буквы KRD — заказы из приложения
 // общий счётчик номеров для всех телефонов и журнал счетов — веб-приложение Google Apps Script (scripts/krd_counter.gs);
 // пусто — номер ведёт каждый телефон сам
-const KRD_URL = "";
+const KRD_URL = "https://script.google.com/macros/s/AKfycbycK2oE2gxivu2MzZYZRZXgpiiI-QGsU3RtSCrAQmBIc9TB8MHS4uKX2qk0fHM7ymxO/exec";
 
 // номер счёта: от общего счётчика (он же пишет счёт в журнал), без сети — со счётчика телефона
 async function krdNumber(typed, info) {
