@@ -5,9 +5,19 @@ const bySku = new Map(SHEETS.flatMap((s, si) => s.groups.flatMap((g) => g.items.
 const rub = new Intl.NumberFormat("ru-RU", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const num = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 2 });
 const $ = (id) => document.getElementById(id);
-const DOCS = { quote: "Коммерческое предложение", invoice: "Счёт на оплату" };
+const DOCS = { quote: "Коммерческое предложение", invoice: "Счёт на оплату", order: "Заявка на закупку" };
+const SHORT = { quote: "КП", invoice: "Счёт", order: "Заявка" };
+const krd = (n) => "KRD-" + String(n).padStart(6, "0"); // номер счёта как в 1С (ПАУТ-000000), буквы KRD — заказы из приложения
+
+// копирование: в Android через приложение (надёжнее, чем буфер обмена WebView), в браузере — стандартно
+function copyText(t) {
+  if (window.Android?.copy) window.Android.copy(t);
+  else navigator.clipboard?.writeText(t);
+  toast("Скопировано: " + (t.length > 40 ? t.slice(0, 38) + "…" : t));
+}
 const ICON = {
   plus: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5v-2a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>',
   pdf: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4"/></svg>',
 };
 
@@ -158,6 +168,7 @@ function renderCard(sku) {
     <div class="dots" id="gdots"></div>
     <div class="panel" style="margin-top:12px">
       <p class="sku-line"><a href="#s=${i.sheet}">${esc(SHEETS[i.sheet].name)}</a>, ${esc(i.group)}. Артикул ${esc(i.sku)}</p>
+      <p class="copies"><button type="button" data-copy="${esc(i.sku)}">${ICON.copy}Артикул</button><button type="button" data-copy="${esc(i.name)}">${ICON.copy}Название</button></p>
       <h1 class="title">${esc(i.name)}</h1>
       <p class="bigprice">${rub.format(i.rub)} ₽<small>${i.eur != null ? `${num.format(i.eur)} € ` : ""}за ${esc(i.unit)}, с НДС</small></p>
       ${storesFor(sku).length ? `<div class="wh">${storesFor(sku).map((s) => { const n = s.items[sku] || 0; return `<div>${esc(s.name)}<b class="${n > 0 ? "" : "no"}">${n > 0 ? `${num.format(n)} ${esc(i.unit)}` : "нет"}</b><small>на ${esc(s.date)}</small></div>`; }).join("")}</div>` : ""}
@@ -221,6 +232,7 @@ function renderCart() {
       <div class="tot"><span>Итого с НДС</span><b>${rub.format(cartTotal())} ₽</b></div>
       <button type="button" class="btn full" data-go="doc/quote">Коммерческое предложение</button>
       <button type="button" class="btn ghost full" data-go="doc/invoice">Счёт на оплату</button>
+      <button type="button" class="btn ghost full" data-go="doc/order">Заявка на закупку</button>
       <button type="button" class="linkbtn" id="clear">Очистить корзину</button>
     </div>`;
   $("clear").onclick = () => { if (confirm("Очистить корзину?")) { cart = {}; save(); renderCart(); } };
@@ -239,6 +251,8 @@ function renderDoc(kind) {
   if (!DOCS[kind] || !Object.keys(cart).length) return false;
   const si = Math.min(store.get("seller", 0), SELLERS.length - 1);
   const noKey = (i) => `no:${kind}:${SELLERS[i].inn}`;
+  const order = kind === "order", invoice = kind === "invoice";
+  const startNo = (i) => invoice ? krd(store.get("no:krd", 1)) : store.get(noKey(i), 1); // счёт — сквозной номер KRD на все реквизиты
   const opts = store.get("docOpts", { photos: true, arts: true });
   const b = store.get("buyer", {});
   const n = Object.keys(cart).length;
@@ -247,28 +261,28 @@ function renderDoc(kind) {
   $("doc").innerHTML = `
     <div class="panel">
       <h1 class="title">${DOCS[kind]}</h1>
-      <p class="muted">${n} ${n === 1 ? "позиция" : n < 5 ? "позиции" : "позиций"} на ${rub.format(cartTotal())} ₽</p>
+      <p class="muted">${n} ${n === 1 ? "позиция" : n < 5 ? "позиции" : "позиций"}${order ? ", без цен — для поставщика" : ` на ${rub.format(cartTotal())} ₽`}</p>
     </div>
     <div class="panel form">
-      <label class="f" for="seller">Продавец</label>
-      <select id="seller">${SELLERS.map((s, i) => `<option value="${i}" ${i === si ? "selected" : ""}>${s.kpp ? "" : "ИП "}${esc(s.short)}, ${s.vatRate ? "НДС " + s.vatRate + "%" : "без НДС"}</option>`).join("")}</select>
+      <label class="f" for="seller">${order ? "Кто закупает" : "Продавец"}</label>
+      <select id="seller">${SELLERS.map((s, i) => `<option value="${i}" ${i === si ? "selected" : ""}>${s.kpp ? "" : "ИП "}${esc(s.short)}${order ? "" : `, ${s.vatRate ? "НДС " + s.vatRate + "%" : "без НДС"}`}</option>`).join("")}</select>
       <div class="two">
-        <div><label class="f" for="docNo">Номер</label><input id="docNo" type="number" inputmode="numeric" min="1" value="${store.get(noKey(si), 1)}"></div>
+        <div><label class="f" for="docNo">Номер</label><input id="docNo" ${invoice ? 'type="text" autocapitalize="characters"' : 'type="number" inputmode="numeric" min="1"'} value="${startNo(si)}"></div>
         <div><label class="f" for="docDate">Дата</label><input id="docDate" type="date" value="${new Date().toLocaleDateString("sv")}"></div>
       </div>
       ${kind === "quote" ? `<label class="f" for="valid">Срок действия, дней</label><input id="valid" type="number" inputmode="numeric" min="1" value="${store.get("validDays", 14)}">` : ""}
-      <label class="f" for="discount">Скидка клиенту, %</label><input id="discount" type="number" inputmode="decimal" min="0" max="99" step="0.5" placeholder="0" value="${store.get("discount", "") || ""}">
+      ${order ? "" : `<label class="f" for="discount">Скидка клиенту, %</label><input id="discount" type="number" inputmode="decimal" min="0" max="99" step="0.5" placeholder="0" value="${store.get("discount", "") || ""}">`}
     </div>
     <div class="panel form">
       ${sw("photos", "Фото товаров", "Картинка у каждой позиции")}
-      ${sw("arts", "Артикулы", "Выключите, чтобы клиент не видел артикулы")}
+      ${order ? "" : sw("arts", "Артикулы", "Выключите, чтобы клиент не видел артикулы")}
     </div>
     <div class="panel form">
-      <h3>${kind === "quote" ? "Клиент" : "Покупатель"}</h3>
+      ${order ? "" : `<h3>${kind === "quote" ? "Клиент" : "Покупатель"}</h3>
       ${field("name", "Имя или компания")}
       <div class="two"><div>${field("inn", "ИНН", "text", "numeric")}</div><div>${field("kpp", "КПП", "text", "numeric")}</div></div>
       ${field("address", "Адрес")}
-      ${field("phone", "Телефон", "tel")}
+      ${field("phone", "Телефон", "tel")}`}
       <label class="f" for="b_comment">Комментарий в начале документа</label><textarea id="b_comment" rows="3">${esc(store.get("docComment", ""))}</textarea>
     </div>
     <div class="doc-cta"><button type="button" class="btn full" id="pdfBtn">Создать PDF</button></div>`;
@@ -279,22 +293,24 @@ function renderDoc(kind) {
   });
   view.querySelectorAll('[id^="o_"]').forEach((el) => el.onchange = () => { const o = store.get("docOpts", { photos: true, arts: true }); o[el.id.slice(2)] = el.checked; store.set("docOpts", o); });
   if ($("valid")) $("valid").oninput = () => store.set("validDays", parseInt($("valid").value) || 14);
-  $("discount").oninput = () => store.set("discount", Math.min(Math.max(parseFloat($("discount").value) || 0, 0), 99));
-  $("seller").onchange = () => { store.set("seller", +$("seller").value); $("docNo").value = store.get(noKey(+$("seller").value), 1); };
+  if ($("discount")) $("discount").oninput = () => store.set("discount", Math.min(Math.max(parseFloat($("discount").value) || 0, 0), 99));
+  $("seller").onchange = () => { store.set("seller", +$("seller").value); if (!invoice) $("docNo").value = startNo(+$("seller").value); };
   $("pdfBtn").onclick = () => {
-    const i = +$("seller").value, no = parseInt($("docNo").value) || 1, seller = SELLERS[i];
+    const i = +$("seller").value, seller = SELLERS[i];
+    const krdNo = invoice && parseInt(($("docNo").value.match(/(\d+)\s*$/) || [])[1]) || 0; // «KRD-000123» или просто «123»
+    const no = invoice ? krd(krdNo || store.get("no:krd", 1)) : parseInt($("docNo").value) || 1;
     // фото лежат внутри приложения, поэтому PDF собирается с картинками и без интернета
     const lines = cartLines().map((l) => ({ name: l.name, art: l.sku, qty: l.qty, unit: l.unit, price: l.rub, img: img(l.sku) }));
     const args = { kind, seller, buyer: store.get("buyer", {}), comment: $("b_comment").value.trim(), lines, no,
-      date: $("docDate").value, validDays: $("valid") ? $("valid").value : 0, discount: store.get("discount", 0), opts: store.get("docOpts", { photos: true, arts: true }) };
-    const name = `${kind === "quote" ? "КП" : "Счёт"} ${no} от ${args.date} ${seller.short}`.replace(/[«»"]/g, "").replace(/[.\s]+$/, "");
+      date: $("docDate").value, validDays: $("valid") ? $("valid").value : 0, discount: order ? 0 : store.get("discount", 0), opts: store.get("docOpts", { photos: true, arts: true }) };
+    const name = `${SHORT[kind]} ${no} от ${args.date} ${seller.short}`.replace(/[«»"]/g, "").replace(/[.\s]+$/, "");
     if (window.Android) { $("pdfBtn").disabled = true; $("pdfBtn").textContent = "Создаём PDF…"; window.Android.pdf(buildDoc(args), name); }
     else {
       try { localStorage.setItem("docHtml", buildDoc({ ...args, opts: { ...args.opts, toolbar: true } })); } catch (e) { return toast("Документ не открылся: " + e.message); }
       location.href = "doc.html";
     }
-    store.set(noKey(i), no + 1);
-    $("docNo").value = no + 1;
+    if (invoice) { const next = (krdNo || store.get("no:krd", 1)) + 1; store.set("no:krd", next); $("docNo").value = krd(next); }
+    else { store.set(noKey(i), no + 1); $("docNo").value = no + 1; }
   };
   return true;
 }
@@ -397,8 +413,9 @@ $("tabs").addEventListener("click", (e) => {
   $("tabs").querySelector(`[aria-selected="true"]`)?.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
 });
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-add], [data-go], [data-inc], [data-dec]");
+  const t = e.target.closest("[data-add], [data-go], [data-inc], [data-dec], [data-copy]");
   if (!t) return;
+  if (t.dataset.copy) copyText(t.dataset.copy);
   if (t.dataset.add) add(t.dataset.add);
   if (t.dataset.go) location.hash = t.dataset.go;
   if (t.dataset.inc) setQty(t.dataset.inc, cart[t.dataset.inc] + 1);

@@ -26,7 +26,9 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   await p.check('#in-stock');
   assert.equal(await p.locator('.tile').count(), inStock);
   await p.uncheck('#in-stock');
-  assert.match(await p.textContent('a[href="#p=S710001"]'), /Ростов 20\s*Москва 577/);
+  // остатки обновляются сами каждый час — сверяем с текущим stock.js, а не с цифрами одной выгрузки
+  const [ros, msk] = await p.evaluate(() => ['Ростов-на-Дону', 'Москва'].map((n) => window.STOCK.stores.find((s) => s.name === n && !s.sheets).items.S710001 || 0));
+  assert.match(await p.textContent('a[href="#p=S710001"]'), new RegExp(`Ростов ${ros}\\s*Москва ${msk}`));
 
   // свежие остатки из репозитория заменяют встроенные
   const live = await b.newPage({ viewport: { width: 390, height: 844 } });
@@ -126,16 +128,30 @@ const shot = (name) => path.join(os.tmpdir(), `tecespring-${name}.png`);
   await p.goto(url + '#doc/invoice');
   await p.waitForSelector('#doc #seller');
   assert.match(await p.inputValue('#seller'), /\d/);
+  assert.equal(await p.inputValue('#docNo'), 'KRD-000001', 'invoice numbers: KRD-000000 like 1C');
   await p.fill('#discount', '10');  // скидка клиенту
   await p.click('#pdfBtn');
   await p.waitForURL(/doc\.html$/); await p.waitForSelector('h1');
   const inv = await p.textContent('body');
-  assert.match(inv, /Счёт на оплату№ 1 от/);
+  assert.match(inv, /Счёт на оплату№ KRD-000001 от/);
   assert.match(inv, /044525593/, 'invoice: bank requisites of the chosen seller');
   assert.match(inv, /Главный бухгалтер/);
   assert.match(inv, /Скидка 10%/, 'invoice: discount column and total');
   assert.ok(await p.isVisible('figure.qr svg'), 'invoice: payment QR code');
   await p.screenshot({ path: shot('invoice'), fullPage: true });
+  await p.goto(url + '#doc/invoice');
+  await p.waitForSelector('#doc h1:has-text("Счёт на оплату")');
+  assert.equal(await p.inputValue('#docNo'), 'KRD-000002', 'next invoice gets the next number');
+
+  // заявка на закупку: кто закупает, без клиента и скидки
+  await p.goto(url + '#doc/order');
+  await p.waitForSelector('#doc h1:has-text("Заявка на закупку")'); // смена экрана по hashchange — асинхронно
+  assert.ok(!(await p.isVisible('#discount')) && !(await p.isVisible('#b_name')), 'order form: no discount, no client');
+  await p.click('#pdfBtn');
+  await p.waitForURL(/doc\.html$/); await p.waitForSelector('h1');
+  const ord = await p.textContent('body');
+  assert.match(ord, /Заявка на закупку№ 1 от/);
+  assert.doesNotMatch(ord, /Цена/);
 
   // Z Fold 7 разложен: каталог и карточка рядом, складывание возвращает один экран
   await p.emulateMedia({ media: 'screen' });

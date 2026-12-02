@@ -155,6 +155,10 @@ main { padding: 4px 16px calc(96px + env(safe-area-inset-bottom)); max-width: 15
 .stepper.sm button { width: 36px; font-size: 18px; }
 .stepper.sm input { width: 40px; }
 .incart { margin: 10px 0 0; font-size: 13px; color: var(--in); min-height: 19px; }
+.copies { display: flex; gap: 8px; margin: 8px 0 0; }
+.copies button { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 1px solid var(--line); border-radius: 16px; background: none; color: var(--steel); font: inherit; font-size: 13px; cursor: pointer; }
+.copies svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+#card .title, #card .sku-line, #card .desc, #card .specs { -webkit-user-select: text; user-select: text; } /* артикул и название можно выделить и скопировать долгим нажатием */
 .desc { white-space: pre-line; font-size: 14.5px; line-height: 1.6; max-width: 64ch; }
 .specs { margin: 0; font-size: 14px; }
 .specs div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); }

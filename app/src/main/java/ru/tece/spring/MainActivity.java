@@ -1,6 +1,8 @@
 package ru.tece.spring;
 
 import android.app.Activity;
+import android.content.ClipData;
+import android.content.ClipboardManager;
 import android.content.ContentValues;
 import android.content.Intent;
 import android.graphics.Canvas;
@@ -8,11 +10,16 @@ import android.graphics.pdf.PdfDocument;
 import android.net.Uri;
 import android.provider.MediaStore;
 import android.widget.FrameLayout;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.InputStream;
 import java.io.OutputStream;
 import android.graphics.Color;
 import android.graphics.Insets;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.ParcelFileDescriptor;
+import android.print.PdfPrinter;
 import android.print.PrintAttributes;
 import android.print.PrintManager;
 import android.view.View;
@@ -92,6 +99,67 @@ public class MainActivity extends Activity {
         else super.onBackPressed();
     }
 
+    interface PdfBody { void writeTo(OutputStream out) throws Exception; }
+
+    /** Saves the PDF to Downloads/TECEspring, opens "Send" and tells the page via window.onPdf. */
+    private void publish(String fileName, PdfBody body) throws Exception {
+        ContentValues v = new ContentValues();
+        v.put(MediaStore.MediaColumns.DISPLAY_NAME, fileName + ".pdf");
+        v.put(MediaStore.MediaColumns.MIME_TYPE, "application/pdf");
+        v.put(MediaStore.MediaColumns.RELATIVE_PATH, "Download/TECEspring");
+        Uri uri = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
+        if (uri == null) throw new java.io.IOException("не удалось создать файл в «Загрузках»");
+        try (OutputStream out = getContentResolver().openOutputStream(uri)) { body.writeTo(out); }
+        Intent send = new Intent(Intent.ACTION_SEND).setType("application/pdf")
+                .putExtra(Intent.EXTRA_STREAM, uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        startActivity(Intent.createChooser(send, "Отправить документ"));
+        web.evaluateJavascript("onPdf(null," + JSONObject.quote(fileName + ".pdf") + ")", null);
+    }
+
+    private void pdfError(Throwable e) {
+        web.evaluateJavascript("onPdf(" + JSONObject.quote(String.valueOf(e.getMessage())) + ",null)", null);
+    }
+
+    /**
+     * PDF with real text through the print pipeline (pages split by CSS, rows are not cut).
+     * If this phone's WebView can't do it, falls back to drawing the page as a picture.
+     */
+    private void vectorPdf(final WebView view, final String fileName, final Runnable fallback) {
+        final File tmp = new File(getCacheDir(), "document.pdf");
+        try {
+            final ParcelFileDescriptor fd = ParcelFileDescriptor.open(tmp,
+                    ParcelFileDescriptor.MODE_CREATE | ParcelFileDescriptor.MODE_TRUNCATE | ParcelFileDescriptor.MODE_READ_WRITE);
+            PrintAttributes attrs = new PrintAttributes.Builder()
+                    .setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                    .setResolution(new PrintAttributes.Resolution("pdf", "pdf", 600, 600))
+                    .setMinMargins(PrintAttributes.Margins.NO_MARGINS).build();
+            PdfPrinter.write(view.createPrintDocumentAdapter(fileName), attrs, fd, new PdfPrinter.Done() {
+                @Override
+                public void ok() {
+                    runOnUiThread(() -> {
+                        try {
+                            fd.close();
+                            publish(fileName, out -> {
+                                try (InputStream in = new FileInputStream(tmp)) {
+                                    byte[] buf = new byte[65536];
+                                    for (int n; (n = in.read(buf)) > 0; ) out.write(buf, 0, n);
+                                }
+                            });
+                            frame.removeView(view);
+                        } catch (Exception e) { pdfError(e); frame.removeView(view); }
+                    });
+                }
+
+                @Override
+                public void fail(String error) {
+                    runOnUiThread(() -> { try { fd.close(); } catch (Exception ignored) { } fallback.run(); });
+                }
+            });
+        } catch (Throwable e) { // e.g. a WebView without the print callbacks
+            fallback.run();
+        }
+    }
+
     private void writePdf(WebView view, int widthPx, int heightPx, String fileName) {
         PdfDocument doc = new PdfDocument();
         try {
@@ -106,19 +174,9 @@ public class MainActivity extends Activity {
                 view.draw(c);
                 doc.finishPage(page);
             }
-            ContentValues v = new ContentValues();
-            v.put(MediaStore.MediaColumns.DISPLAY_NAME, fileName + ".pdf");
-            v.put(MediaStore.MediaColumns.MIME_TYPE, "application/pdf");
-            v.put(MediaStore.MediaColumns.RELATIVE_PATH, "Download/TECEspring");
-            Uri uri = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
-            if (uri == null) throw new java.io.IOException("не удалось создать файл в «Загрузках»");
-            try (OutputStream out = getContentResolver().openOutputStream(uri)) { doc.writeTo(out); }
-            Intent send = new Intent(Intent.ACTION_SEND).setType("application/pdf")
-                    .putExtra(Intent.EXTRA_STREAM, uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
-            startActivity(Intent.createChooser(send, "Отправить документ"));
-            web.evaluateJavascript("onPdf(null," + JSONObject.quote(fileName + ".pdf") + ")", null);
+            publish(fileName, doc::writeTo);
         } catch (Exception e) {
-            web.evaluateJavascript("onPdf(" + JSONObject.quote(String.valueOf(e.getMessage())) + ",null)", null);
+            pdfError(e);
         } finally {
             doc.close();
             frame.removeView(view);
@@ -126,6 +184,12 @@ public class MainActivity extends Activity {
     }
 
     class Bridge {
+        /** Copies text (article, name) to the clipboard. */
+        @JavascriptInterface
+        public void copy(final String text) {
+            runOnUiThread(() -> ((ClipboardManager) getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText("TECEspring", text)));
+        }
+
         /** Opens the Android print dialog for an HTML page (there the user picks "Save as PDF" or a printer). */
         @JavascriptInterface
         public void print(final String html, final String title) {
@@ -164,12 +228,12 @@ public class MainActivity extends Activity {
                     public void onPageFinished(WebView view, String url) {
                         if (done) return;
                         done = true;
-                        // grow the view to the full document, give pictures a moment, then draw page by page
-                        view.postDelayed(() -> {
+                        // give pictures a moment; then a text PDF, or (fallback) grow the view and draw it page by page
+                        view.postDelayed(() -> vectorPdf(view, fileName, () -> {
                             int heightPx = Math.max(1, Math.round(view.getContentHeight() * density));
                             view.setLayoutParams(new FrameLayout.LayoutParams(widthPx, heightPx));
                             view.postDelayed(() -> writePdf(view, widthPx, heightPx, fileName), 400);
-                        }, 600);
+                        }), 600);
                     }
                 });
                 pv.loadDataWithBaseURL("file:///android_asset/", html, "text/html", "UTF-8", null);

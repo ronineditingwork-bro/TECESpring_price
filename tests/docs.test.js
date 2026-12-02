@@ -50,3 +50,13 @@ test('cp1251 matches the Windows-1251 table', () => {
   const sample = 'Оплата по счёту № 8 «Т» — Ёж';
   assert.strictEqual(new TextDecoder('windows-1251').decode(Uint8Array.from(cp1251(sample))), sample);
 });
+
+test('purchase request: purchaser, articles, quantities, pictures; no prices or bank block', () => {
+  const h = buildDoc({ kind: 'order', seller, lines, no: 5, date: '2026-12-02', opts: { photos: true, arts: false } });
+  assert.match(h, /Заявка на закупку<span>№ 5 от 2 декабря 2026/);
+  assert.match(h, /<h2>Заказчик<\/h2><div><b>ООО «Т»/);
+  assert.match(h, /XI1411CR/, 'article always shown');
+  assert.match(h, /<td class="ph"><img src="https:\/\/x\/y.jpg"/);
+  assert.match(h, /Всего наименований 1, количество 2/);
+  assert.doesNotMatch(h, /Цена|БИК|Покупатель|18\s330/);
+});
