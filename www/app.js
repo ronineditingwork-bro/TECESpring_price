@@ -8,6 +8,22 @@ const $ = (id) => document.getElementById(id);
 const DOCS = { quote: "Коммерческое предложение", invoice: "Счёт на оплату", order: "Заявка на закупку" };
 const SHORT = { quote: "КП", invoice: "Счёт", order: "Заявка" };
 const krd = (n) => "KRD-" + String(n).padStart(6, "0"); // номер счёта как в 1С (ПАУТ-000000), буквы KRD — заказы из приложения
+// общий счётчик номеров для всех телефонов и журнал счетов — веб-приложение Google Apps Script (scripts/krd_counter.gs);
+// пусто — номер ведёт каждый телефон сам
+const KRD_URL = "";
+
+// номер счёта: от общего счётчика (он же пишет счёт в журнал), без сети — со счётчика телефона
+async function krdNumber(typed, info) {
+  if (KRD_URL) {
+    try {
+      const r = await fetch(KRD_URL + "?" + new URLSearchParams({ ...info, no: typed }), { cache: "no-store" });
+      const { no } = await r.json();
+      if (/^KRD-\d{6,}$/.test(no)) return no;
+    } catch {}
+    toast("Нет связи с общим счётчиком — номер взят с телефона");
+  }
+  return typed || krd(store.get("no:krd", 1));
+}
 
 // копирование: в Android через приложение (надёжнее, чем буфер обмена WebView), в браузере — стандартно
 function copyText(t) {
@@ -255,7 +271,7 @@ function renderDoc(kind) {
   const si = allowed.includes(store.get(pick, -1)) ? store.get(pick) : allowed[0];
   const noKey = (i) => `no:${kind}:${SELLERS[i].inn}`;
   const order = kind === "order", invoice = kind === "invoice";
-  const startNo = (i) => invoice ? krd(store.get("no:krd", 1)) : store.get(noKey(i), 1); // счёт — сквозной номер KRD на все реквизиты
+  const startNo = (i) => invoice ? (KRD_URL ? "" : krd(store.get("no:krd", 1))) : store.get(noKey(i), 1); // счёт — сквозной номер KRD на все реквизиты
   const opts = store.get("docOpts", { photos: true, arts: true });
   const b = store.get("buyer", {});
   const n = Object.keys(cart).length;
@@ -270,7 +286,7 @@ function renderDoc(kind) {
       <label class="f" for="seller">${order ? "Кто закупает" : "Продавец"}</label>
       <select id="seller">${allowed.map((i) => [SELLERS[i], i]).map(([s, i]) => `<option value="${i}" ${i === si ? "selected" : ""}>${s.kpp ? "" : "ИП "}${esc(s.short)}${order ? "" : `, ${s.vatRate ? "НДС " + s.vatRate + "%" : "без НДС"}`}</option>`).join("")}</select>
       <div class="two">
-        <div><label class="f" for="docNo">Номер</label><input id="docNo" ${invoice ? 'type="text" autocapitalize="characters"' : 'type="number" inputmode="numeric" min="1"'} value="${startNo(si)}"></div>
+        <div><label class="f" for="docNo">Номер</label><input id="docNo" ${invoice ? `type="text" autocapitalize="characters" placeholder="${KRD_URL ? "KRD — автоматически" : ""}"` : 'type="number" inputmode="numeric" min="1"'} value="${startNo(si)}"></div>
         <div><label class="f" for="docDate">Дата</label><input id="docDate" type="date" value="${new Date().toLocaleDateString("sv")}"></div>
       </div>
       ${kind === "quote" ? `<label class="f" for="valid">Срок действия, дней</label><input id="valid" type="number" inputmode="numeric" min="1" value="${store.get("validDays", 14)}">` : ""}
@@ -298,12 +314,19 @@ function renderDoc(kind) {
   if ($("valid")) $("valid").oninput = () => store.set("validDays", parseInt($("valid").value) || 14);
   if ($("discount")) $("discount").oninput = () => store.set("discount", Math.min(Math.max(parseFloat($("discount").value) || 0, 0), 99));
   $("seller").onchange = () => { store.set(pick, +$("seller").value); if (!invoice) $("docNo").value = startNo(+$("seller").value); };
-  $("pdfBtn").onclick = () => {
+  $("pdfBtn").onclick = async () => {
     const i = +$("seller").value, seller = SELLERS[i];
-    const krdNo = invoice && parseInt(($("docNo").value.match(/(\d+)\s*$/) || [])[1]) || 0; // «KRD-000123» или просто «123»
-    const no = invoice ? krd(krdNo || store.get("no:krd", 1)) : parseInt($("docNo").value) || 1;
     // фото лежат внутри приложения, поэтому PDF собирается с картинками и без интернета
     const lines = cartLines().map((l) => ({ name: l.name, art: l.sku, qty: l.qty, unit: l.unit, price: l.rub, img: img(l.sku) }));
+    let no = parseInt($("docNo").value) || 1;
+    if (invoice) {
+      const typed = parseInt(($("docNo").value.match(/(\d+)\s*$/) || [])[1]) || 0; // «KRD-000123» или просто «123»
+      const d = store.get("discount", 0), b = store.get("buyer", {});
+      const sum = Math.round(lines.reduce((t, l) => t + Math.round(l.qty * l.price * (100 - d)) / 100, 0) * 100) / 100;
+      $("pdfBtn").disabled = true; $("pdfBtn").textContent = "Получаем номер…";
+      no = await krdNumber(typed ? krd(typed) : "", { date: $("docDate").value, seller: seller.short, buyer: b.name || "", inn: b.inn || "", sum, lines: lines.length });
+      $("pdfBtn").disabled = false; $("pdfBtn").textContent = "Создать PDF";
+    }
     const args = { kind, seller, buyer: store.get("buyer", {}), comment: $("b_comment").value.trim(), lines, no,
       date: $("docDate").value, validDays: $("valid") ? $("valid").value : 0, discount: order ? 0 : store.get("discount", 0), opts: store.get("docOpts", { photos: true, arts: true }) };
     const name = `${SHORT[kind]} ${no} от ${args.date} ${seller.short}`.replace(/[«»"]/g, "").replace(/[.\s]+$/, "");
@@ -312,7 +335,7 @@ function renderDoc(kind) {
       try { localStorage.setItem("docHtml", buildDoc({ ...args, opts: { ...args.opts, toolbar: true } })); } catch (e) { return toast("Документ не открылся: " + e.message); }
       location.href = "doc.html";
     }
-    if (invoice) { const next = (krdNo || store.get("no:krd", 1)) + 1; store.set("no:krd", next); $("docNo").value = krd(next); }
+    if (invoice) { const next = parseInt(no.slice(4)) + 1; store.set("no:krd", next); $("docNo").value = KRD_URL ? "" : krd(next); }
     else { store.set(noKey(i), no + 1); $("docNo").value = no + 1; }
   };
   return true;
